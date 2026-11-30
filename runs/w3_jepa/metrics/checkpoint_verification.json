@@ -1,0 +1,14 @@
+{
+  "path": "/autodl-fs/data/data/IN-WM/runs/week3/g3/jepa/training/jepa-latest.pth.tar",
+  "epoch": 1,
+  "keys": [
+    "predictor",
+    "opt",
+    "scaler",
+    "epoch",
+    "proprio_encoder"
+  ],
+  "tensor_count": 376,
+  "all_saved_tensors_finite": true,
+  "optimizer_state_entries": 94
+}

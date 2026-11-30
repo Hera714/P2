@@ -33,6 +33,15 @@ has an explicit exception for it).
 
 ## Notes
 
-Both code trees are clean snapshots; upstream git history is not retained.
+The DINO-WM and LeWM code trees are snapshots; upstream git history is not retained.
 Original sources: https://github.com/gaoyuezhou/dino_wm and
 https://github.com/lucas-maes/le-wm.
+
+## Week 3 — JEPA-WMs and data contracts
+
+- `jepa_wms/` — upstream JEPA-WMs source snapshot; see `jepa_wms/SNAPSHOT.md` for commit, exclusions and license.
+- `runs/w3_jepa/` — selected one-episode planning result, 200-step training and resume evidence, configs, and reproduction scripts. The state decoder was disabled with user approval for this planning run.
+- `docs/data_contract.md` — strict fairness feasibility and limits of cross-model comparisons; `benchmarks/throughput.md` — JEPA-WMs single-GPU training throughput and gate caveats.
+- `configs/experiment_registry.yaml` — recorded experiments and paths; `data/manifests/` — original dataset provenance and episode manifests. Large checkpoints, raw data, videos and intermediate logs are not included.
+
+Historical paths in these files point to the original AutoDL server layout, not necessarily to paths within this checkout.

@@ -1,0 +1,48 @@
+schema_version: 1
+project_root: /autodl-fs/data/data/IN-WM
+scope: JEPA-WMs
+gate_g3:
+  status: passed_engineering_smoke
+  training_200_steps_no_nonfinite: 200_per_step_losses_finite_and_checkpoint_tensors_finite
+  checkpoint_resume_training: optimizer_loaded_and_one_finite_update_completed
+  training_throughput_measured: true
+  caveat: Per-step gradients and all intermediate activations were not individually scanned; planned early exit produced worker cleanup warnings.
+dataset:
+  name: pusht_noise
+  root: data/pusht_noise
+  manifest: data/manifests/dino_wm/manifest.json
+  train_episodes: 18685
+  val_episodes: 21
+  frameskip: 5
+  raw_action: relative_xy
+  action_scale_divisor: 100
+eval_cases:
+  path: runs/week3/eval_cases.json
+  count: 10
+  cross_simulator_equivalence: unverified
+experiments:
+  jepa_week3_one_episode:
+    code_commit: 13cf1d9c7e476f53c17714d2e0f1dc239a883ce0
+    config: runs/week3/jepa/image_only_eval.yaml
+    checkpoint: runs/week3/jepa/pt_jepa-wm.pth.tar
+    result_summary: runs/week3/jepa/RESULTS.md
+    state_decoder: disabled_with_user_approval
+    image_decoder: enabled
+    episodes: 1
+    success: false
+  jepa_g3_train:
+    config: runs/week3/g3/jepa/train_config.yaml
+    logs: runs/week3/g3/jepa_train_retry.log
+    resume_log: runs/week3/g3/jepa_resume.log
+    step_metrics: runs/week3/g3/jepa/step_metrics.jsonl
+    checkpoint: runs/week3/g3/jepa/training/jepa-latest.pth.tar
+    checkpoint_verification: runs/week3/g3/jepa/checkpoint_verification.json
+    status: 200_steps_finite_resume_one_step_verified
+    target_optimizer_updates: 200
+    completed_optimizer_updates: 200
+    local_batch_size: 8
+    dtype: bfloat16
+    freeze_encoder: true
+    iterations_per_epoch: 200
+    mean_updates_per_second_including_first_step: 3.1515
+    gpu_peak_allocated_mib_approx: 8500

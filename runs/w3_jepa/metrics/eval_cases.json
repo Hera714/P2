@@ -1,0 +1,559 @@
+{
+  "schema_version": 1,
+  "simulator": "DINO-WM PushTWrapper",
+  "source_commit": "0a9492fa12044b852ae9e001cc74604b79c8bb0c",
+  "state_order": [
+    "agent_x",
+    "agent_y",
+    "block_x",
+    "block_y",
+    "block_angle_rad",
+    "velocity_x",
+    "velocity_y"
+  ],
+  "generation": "sample_random_init_goal_states(seed); prepare(seed, state); validated two independent resets",
+  "caveat": "Each simulator reproduces the supplied states and goals on repeated reset; cross-simulator image and transition equivalence are not assumed.",
+  "cases": [
+    {
+      "episode_id": 0,
+      "seed": 0,
+      "initial_state": [
+        222.0,
+        97.0,
+        217.0,
+        292.0,
+        3.0079994677219553,
+        0.0,
+        0.0
+      ],
+      "goal_state": [
+        59.0,
+        261.0,
+        377.0,
+        342.0,
+        10.938354570591464,
+        0.0,
+        0.0
+      ],
+      "reset_initial_state": [
+        222.0,
+        97.0,
+        217.0,
+        292.0,
+        3.0079994201660156,
+        0.0,
+        0.0
+      ],
+      "reset_goal_state": [
+        59.0,
+        261.0,
+        377.0,
+        342.0,
+        4.655169486999512,
+        0.0,
+        0.0
+      ],
+      "initial_visual_sha256": "4b0f5c4b02887f4429f591b31a901ecaddb5c79f4e6ccbfe9983385bf0f5b637",
+      "goal_visual_sha256": "9905cc717db79c873f4a77f78dfc9b20b42e11cbff461e90be13da92783c7372",
+      "lewm_reset_state": [
+        222.0,
+        97.0,
+        217.0,
+        292.0,
+        3.0079994677219553,
+        0.0,
+        0.0
+      ],
+      "lewm_initial_visual_sha256": "766e56694e4b0e1bd398beb320625d0956d0090cc05345b14a413e259924e40b",
+      "lewm_goal_visual_sha256": "ee41078b541de9e603ee42e9fa5905f658560dfdc8d57f166e8f1cca0cb45315",
+      "cross_simulator_state_max_abs_difference": 4.75559396306835e-08
+    },
+    {
+      "episode_id": 1,
+      "seed": 1,
+      "initial_state": [
+        87.0,
+        285.0,
+        172.0,
+        355.0,
+        -6.595749753457083,
+        0.0,
+        0.0
+      ],
+      "goal_state": [
+        121.0,
+        287.0,
+        381.0,
+        278.0,
+        -11.95610188538353,
+        0.0,
+        0.0
+      ],
+      "reset_initial_state": [
+        87.0,
+        285.0,
+        172.0,
+        355.0,
+        5.970620632171631,
+        0.0,
+        0.0
+      ],
+      "reset_goal_state": [
+        121.0,
+        287.0,
+        381.0,
+        278.0,
+        0.6102687120437622,
+        0.0,
+        0.0
+      ],
+      "initial_visual_sha256": "001e2a0399b49fff4d0d9d8eb7840a7ef9896d7e2c77bb56ff20512181f24dc5",
+      "goal_visual_sha256": "6b7cd152094025456a99aca1f75e6bbb21a11e7b151fed5aeb5d89a961a2f730",
+      "lewm_reset_state": [
+        87.0,
+        285.0,
+        172.0,
+        355.0,
+        5.970620860902089,
+        0.0,
+        0.0
+      ],
+      "lewm_initial_visual_sha256": "65df0606f9d6a3e3c75613fee0b581afe6fef800796751d3c9a7ec4c663d2dd0",
+      "lewm_goal_visual_sha256": "c44bd7caf7b04c2bc28c259b4cd8d1c1c9d949bba41c2607c929e194c77d3a2e",
+      "cross_simulator_state_max_abs_difference": 2.287304585735228e-07
+    },
+    {
+      "episode_id": 2,
+      "seed": 2,
+      "initial_state": [
+        218.0,
+        65.0,
+        172.0,
+        122.0,
+        -3.28337113063679,
+        0.0,
+        0.0
+      ],
+      "goal_state": [
+        313.0,
+        212.0,
+        195.0,
+        175.0,
+        1.020689627641235,
+        0.0,
+        0.0
+      ],
+      "reset_initial_state": [
+        218.0,
+        65.0,
+        172.0,
+        122.0,
+        2.99981427192688,
+        0.0,
+        0.0
+      ],
+      "reset_goal_state": [
+        313.0,
+        212.0,
+        195.0,
+        175.0,
+        1.020689606666565,
+        0.0,
+        0.0
+      ],
+      "initial_visual_sha256": "074af43f0b208d8bb592bc583d17a420fa757fc7a273bf420560ad4fccad7694",
+      "goal_visual_sha256": "f4f18afc412b4bd9ee81c7612bb94739d4cf141051473a6a5a01018e43b4cc16",
+      "lewm_reset_state": [
+        218.0,
+        65.0,
+        172.0,
+        122.0,
+        2.999814176542796,
+        0.0,
+        0.0
+      ],
+      "lewm_initial_visual_sha256": "276f846a851a9f9a4e6e1c11b61b4201cfdb064b4dea18a39ec58520f31589f3",
+      "lewm_goal_visual_sha256": "c0e7ab4b6b393c470be25e747608e9ecbcec8213cf7b449a40202f5ca8a05ba4",
+      "cross_simulator_state_max_abs_difference": 9.538408374254459e-08
+    },
+    {
+      "episode_id": 3,
+      "seed": 3,
+      "initial_state": [
+        412.0,
+        202.0,
+        349.0,
+        231.0,
+        -2.5352811800197173,
+        0.0,
+        0.0
+      ],
+      "goal_state": [
+        197.0,
+        252.0,
+        269.0,
+        238.0,
+        -14.850262627405929,
+        0.0,
+        0.0
+      ],
+      "reset_initial_state": [
+        412.0,
+        202.0,
+        349.0,
+        231.0,
+        3.747904062271118,
+        0.0,
+        0.0
+      ],
+      "reset_goal_state": [
+        197.0,
+        252.0,
+        269.0,
+        238.0,
+        3.999293327331543,
+        0.0,
+        0.0
+      ],
+      "initial_visual_sha256": "db8ad6c1e03ff48b6a2828a4ade2671d14867e4403cf7cc6a292ccb0e00fc646",
+      "goal_visual_sha256": "985c1d8ea1cd50bb8b75f5655fdb806b67030a53cac5354a03d2afe1131b654e",
+      "lewm_reset_state": [
+        412.0,
+        202.0,
+        349.0,
+        231.0,
+        3.747904127159869,
+        0.0,
+        0.0
+      ],
+      "lewm_initial_visual_sha256": "7ff9ffb322892a2a3389f5e3e17b18181d8d6a462bf8f513e4b4065ba9ebdaa8",
+      "lewm_goal_visual_sha256": "2ec48a407d227cba787d5517d018761434190fb4c5ba0db82e9a52199df61c0f",
+      "cross_simulator_state_max_abs_difference": 6.488875081700485e-08
+    },
+    {
+      "episode_id": 4,
+      "seed": 4,
+      "initial_state": [
+        172.0,
+        224.0,
+        297.0,
+        187.0,
+        6.147102491108365,
+        0.0,
+        0.0
+      ],
+      "goal_state": [
+        302.0,
+        409.0,
+        209.0,
+        194.0,
+        7.240099208743873,
+        0.0,
+        0.0
+      ],
+      "reset_initial_state": [
+        172.0,
+        224.0,
+        297.0,
+        187.0,
+        6.147102355957031,
+        0.0,
+        0.0
+      ],
+      "reset_goal_state": [
+        302.0,
+        409.0,
+        209.0,
+        194.0,
+        0.9569138884544373,
+        0.0,
+        0.0
+      ],
+      "initial_visual_sha256": "bca5b8666fee36819ae450ccc3464c26ddead4adeed6757fad1f983360ec7cf4",
+      "goal_visual_sha256": "4ba44a81916f86a839dae790faa783b89ea477ad35c4adb2d4f0209071f99dad",
+      "lewm_reset_state": [
+        172.0,
+        224.0,
+        297.0,
+        187.0,
+        6.147102491108365,
+        0.0,
+        0.0
+      ],
+      "lewm_initial_visual_sha256": "776f04193421a70d303f57c7ff4776b3bd62860b098195445bda07ecc1f335de",
+      "lewm_goal_visual_sha256": "2eaf047e5395b3225fe950eac6e7ee085fa80021421678760a540c22ddf5138b",
+      "cross_simulator_state_max_abs_difference": 1.3515133368002807e-07
+    },
+    {
+      "episode_id": 5,
+      "seed": 5,
+      "initial_state": [
+        405.0,
+        256.0,
+        289.0,
+        218.0,
+        -3.288014410885763,
+        0.0,
+        0.0
+      ],
+      "goal_state": [
+        281.0,
+        162.0,
+        258.0,
+        308.0,
+        2.1474524156907453,
+        0.0,
+        0.0
+      ],
+      "reset_initial_state": [
+        405.0,
+        256.0,
+        289.0,
+        218.0,
+        2.995170831680298,
+        0.0,
+        0.0
+      ],
+      "reset_goal_state": [
+        281.0,
+        162.0,
+        258.0,
+        308.0,
+        2.1474523544311523,
+        0.0,
+        0.0
+      ],
+      "initial_visual_sha256": "9c3960c77629f28dcd7a2d2a1ca16bcf53ba16608b7422c979254b56e945775d",
+      "goal_visual_sha256": "6585a051791d976cc5ee06efee8c6bf92c7b212214d386c5be55faf4045b9b71",
+      "lewm_reset_state": [
+        405.0,
+        256.0,
+        289.0,
+        218.0,
+        2.995170896293823,
+        0.0,
+        0.0
+      ],
+      "lewm_initial_visual_sha256": "6d11a8362e599ab4adc878ee70869a5eb1b14d4319538005e5046a4065844685",
+      "lewm_goal_visual_sha256": "622240d9c594f1a11e3693c1f9d4748fc9575e15fde3f9333682c776f641bccf",
+      "cross_simulator_state_max_abs_difference": 6.461352519693264e-08
+    },
+    {
+      "episode_id": 6,
+      "seed": 6,
+      "initial_state": [
+        444.0,
+        251.0,
+        327.0,
+        206.0,
+        -4.247959048284698,
+        0.0,
+        0.0
+      ],
+      "goal_state": [
+        368.0,
+        331.0,
+        101.0,
+        175.0,
+        -6.853131989000253,
+        0.0,
+        0.0
+      ],
+      "reset_initial_state": [
+        444.0,
+        251.0,
+        327.0,
+        206.0,
+        2.035226345062256,
+        0.0,
+        0.0
+      ],
+      "reset_goal_state": [
+        368.0,
+        331.0,
+        101.0,
+        175.0,
+        5.713238716125488,
+        0.0,
+        0.0
+      ],
+      "initial_visual_sha256": "df6b2d539c118d3d16013a0eff76bf6bb95a2a69672b49a72a09802b58f67d36",
+      "goal_visual_sha256": "86083416abfa50e597ee33a125f8daeb6892ad6f112b250cbd941188b7768744",
+      "lewm_reset_state": [
+        444.0,
+        251.0,
+        327.0,
+        206.0,
+        2.0352262588948884,
+        0.0,
+        0.0
+      ],
+      "lewm_initial_visual_sha256": "b2336a6fea534e2789c471fa13e96e80f5c1227436a3ee804a89f025bb20fc23",
+      "lewm_goal_visual_sha256": "5f121472caa3fa4fd45b86cc95816d80934195fac4618c113652299972564e1c",
+      "cross_simulator_state_max_abs_difference": 8.616736746347442e-08
+    },
+    {
+      "episode_id": 7,
+      "seed": 7,
+      "initial_state": [
+        225.0,
+        246.0,
+        125.0,
+        167.0,
+        -3.3747002418894607,
+        0.0,
+        0.0
+      ],
+      "goal_state": [
+        235.0,
+        448.0,
+        123.0,
+        172.0,
+        -0.631693550353833,
+        0.0,
+        0.0
+      ],
+      "reset_initial_state": [
+        225.0,
+        246.0,
+        125.0,
+        167.0,
+        2.908485174179077,
+        0.0,
+        0.0
+      ],
+      "reset_goal_state": [
+        235.0,
+        448.0,
+        123.0,
+        172.0,
+        5.651491641998291,
+        0.0,
+        0.0
+      ],
+      "initial_visual_sha256": "3a38fc473081378002cb968c9de80b828ffaaa8c13a0e398511625e93200e66e",
+      "goal_visual_sha256": "344e21f0d314765322e53981a5bd8231c017327743828b7f2a5b0688e077155d",
+      "lewm_reset_state": [
+        225.0,
+        246.0,
+        125.0,
+        167.0,
+        2.9084850652901255,
+        0.0,
+        0.0
+      ],
+      "lewm_initial_visual_sha256": "6e08e11266ad93f06ba0a50acc141f47f322185434f6e02337c36e250a5bfd24",
+      "lewm_goal_visual_sha256": "166c46ade87340986fe4ff9e13e4c328f6b32810b89aec95f4f39454ac734d31",
+      "cross_simulator_state_max_abs_difference": 1.0888895163319035e-07
+    },
+    {
+      "episode_id": 8,
+      "seed": 8,
+      "initial_state": [
+        390.0,
+        411.0,
+        233.0,
+        236.0,
+        -5.101080200386111,
+        0.0,
+        0.0
+      ],
+      "goal_state": [
+        415.0,
+        135.0,
+        215.0,
+        255.0,
+        4.844348649793932,
+        0.0,
+        0.0
+      ],
+      "reset_initial_state": [
+        390.0,
+        411.0,
+        233.0,
+        236.0,
+        1.1821050643920898,
+        0.0,
+        0.0
+      ],
+      "reset_goal_state": [
+        415.0,
+        135.0,
+        215.0,
+        255.0,
+        4.844348430633545,
+        0.0,
+        0.0
+      ],
+      "initial_visual_sha256": "f332c18c205b71cc751ad69e9a95491d3679c5a58c755cd2e957c81d848c3d03",
+      "goal_visual_sha256": "b16b6443f7fab23eb37aee10e932a430175a9111a9d312e053876ba3d2f50a3b",
+      "lewm_reset_state": [
+        390.0,
+        411.0,
+        233.0,
+        236.0,
+        1.1821051067934754,
+        0.0,
+        0.0
+      ],
+      "lewm_initial_visual_sha256": "edd195e8f283859f23eed54132d7a0248202c7f5cc8f0cc34342ea6f7389cdac",
+      "lewm_goal_visual_sha256": "1f4633bd969d71fb0fb77ae0e1d7110d8266d5512d09e4776f08848e33fb0da2",
+      "cross_simulator_state_max_abs_difference": 4.2401385513812784e-08
+    },
+    {
+      "episode_id": 9,
+      "seed": 9,
+      "initial_state": [
+        432.0,
+        398.0,
+        226.0,
+        156.0,
+        -5.696636415155741,
+        0.0,
+        0.0
+      ],
+      "goal_state": [
+        300.0,
+        291.0,
+        348.0,
+        217.0,
+        -11.965728678441721,
+        0.0,
+        0.0
+      ],
+      "reset_initial_state": [
+        432.0,
+        398.0,
+        226.0,
+        156.0,
+        0.5865488648414612,
+        0.0,
+        0.0
+      ],
+      "reset_goal_state": [
+        300.0,
+        291.0,
+        348.0,
+        217.0,
+        0.6006419062614441,
+        0.0,
+        0.0
+      ],
+      "initial_visual_sha256": "dd6a3800d6f58c5a3243a426fd38707d81bfc291acf22fc53c0cff5af85ca7ec",
+      "goal_visual_sha256": "7d9056b339a4a05437b80a85de6c2234f40ee869b7bddf704d7434dc169365c1",
+      "lewm_reset_state": [
+        432.0,
+        398.0,
+        225.69854171253866,
+        155.7880851744349,
+        0.6015980290033784,
+        0.0,
+        0.0
+      ],
+      "lewm_initial_visual_sha256": "8d76a3079a852679a36b5184cd103e62c5f6235af9d6d5ac47e862467a4a5796",
+      "lewm_goal_visual_sha256": "fd267ed79930edc5d63b966ddd50cdbb26740bb46f582910919459790f49d691",
+      "cross_simulator_state_max_abs_difference": 0.30145828746134384
+    }
+  ],
+  "lewm_validation": "PushT.reset(seed=seed, options={state,goal_state}) repeated twice; state and image hashes match across repeats."
+}
