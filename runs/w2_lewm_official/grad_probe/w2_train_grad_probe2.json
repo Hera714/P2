@@ -1,0 +1,298 @@
+{
+  "task": "explain zero init gradients / multi-step and pretrained control",
+  "device": "cuda",
+  "adaln_zero_init": [
+    {
+      "name": "predictor.transformer.layers.0.adaLN_modulation",
+      "weight_absmax": 0.0,
+      "bias_absmax": 0.0
+    },
+    {
+      "name": "predictor.transformer.layers.1.adaLN_modulation",
+      "weight_absmax": 0.0,
+      "bias_absmax": 0.0
+    },
+    {
+      "name": "predictor.transformer.layers.2.adaLN_modulation",
+      "weight_absmax": 0.0,
+      "bias_absmax": 0.0
+    },
+    {
+      "name": "predictor.transformer.layers.3.adaLN_modulation",
+      "weight_absmax": 0.0,
+      "bias_absmax": 0.0
+    },
+    {
+      "name": "predictor.transformer.layers.4.adaLN_modulation",
+      "weight_absmax": 0.0,
+      "bias_absmax": 0.0
+    },
+    {
+      "name": "predictor.transformer.layers.5.adaLN_modulation",
+      "weight_absmax": 0.0,
+      "bias_absmax": 0.0
+    }
+  ],
+  "multi_step": [
+    {
+      "tag": "scratch_step_1",
+      "loss": 0.31109678745269775,
+      "pred_loss": 0.18050765991210938,
+      "sigreg_loss": 1.4509902000427246,
+      "grads": {
+        "encoder": {
+          "grad_not_none": 198,
+          "nonzero": 198,
+          "total": 198,
+          "l2": 0.73713351
+        },
+        "predictor": {
+          "grad_not_none": 81,
+          "nonzero": 15,
+          "total": 81,
+          "l2": 0.02371521
+        },
+        "action_encoder": {
+          "grad_not_none": 6,
+          "nonzero": 0,
+          "total": 6,
+          "l2": 0.0
+        },
+        "projector": {
+          "grad_not_none": 6,
+          "nonzero": 6,
+          "total": 6,
+          "l2": 0.38102539
+        },
+        "pred_proj": {
+          "grad_not_none": 6,
+          "nonzero": 6,
+          "total": 6,
+          "l2": 0.89294502
+        }
+      }
+    },
+    {
+      "tag": "scratch_step_2",
+      "loss": 0.2539324164390564,
+      "pred_loss": 0.11696060746908188,
+      "sigreg_loss": 1.5219089984893799,
+      "grads": {
+        "encoder": {
+          "grad_not_none": 198,
+          "nonzero": 198,
+          "total": 198,
+          "l2": 0.25671048
+        },
+        "predictor": {
+          "grad_not_none": 81,
+          "nonzero": 81,
+          "total": 81,
+          "l2": 0.02108819
+        },
+        "action_encoder": {
+          "grad_not_none": 6,
+          "nonzero": 6,
+          "total": 6,
+          "l2": 0.00021213
+        },
+        "projector": {
+          "grad_not_none": 6,
+          "nonzero": 6,
+          "total": 6,
+          "l2": 0.19316398
+        },
+        "pred_proj": {
+          "grad_not_none": 6,
+          "nonzero": 6,
+          "total": 6,
+          "l2": 0.78751942
+        }
+      }
+    },
+    {
+      "tag": "scratch_step_3",
+      "loss": 0.2240162491798401,
+      "pred_loss": 0.08517282456159592,
+      "sigreg_loss": 1.5427048206329346,
+      "grads": {
+        "encoder": {
+          "grad_not_none": 198,
+          "nonzero": 198,
+          "total": 198,
+          "l2": 0.17595179
+        },
+        "predictor": {
+          "grad_not_none": 81,
+          "nonzero": 81,
+          "total": 81,
+          "l2": 0.01757594
+        },
+        "action_encoder": {
+          "grad_not_none": 6,
+          "nonzero": 6,
+          "total": 6,
+          "l2": 0.00034277
+        },
+        "projector": {
+          "grad_not_none": 6,
+          "nonzero": 6,
+          "total": 6,
+          "l2": 0.13418058
+        },
+        "pred_proj": {
+          "grad_not_none": 6,
+          "nonzero": 6,
+          "total": 6,
+          "l2": 0.67590067
+        }
+      }
+    },
+    {
+      "tag": "scratch_step_4",
+      "loss": 0.2027258425951004,
+      "pred_loss": 0.06380145251750946,
+      "sigreg_loss": 1.5436042547225952,
+      "grads": {
+        "encoder": {
+          "grad_not_none": 198,
+          "nonzero": 198,
+          "total": 198,
+          "l2": 0.15609552
+        },
+        "predictor": {
+          "grad_not_none": 81,
+          "nonzero": 81,
+          "total": 81,
+          "l2": 0.01461946
+        },
+        "action_encoder": {
+          "grad_not_none": 6,
+          "nonzero": 6,
+          "total": 6,
+          "l2": 0.00044414
+        },
+        "projector": {
+          "grad_not_none": 6,
+          "nonzero": 6,
+          "total": 6,
+          "l2": 0.11299346
+        },
+        "pred_proj": {
+          "grad_not_none": 6,
+          "nonzero": 6,
+          "total": 6,
+          "l2": 0.56985639
+        }
+      }
+    },
+    {
+      "tag": "scratch_step_5",
+      "loss": 0.18656307458877563,
+      "pred_loss": 0.04803640767931938,
+      "sigreg_loss": 1.5391851663589478,
+      "grads": {
+        "encoder": {
+          "grad_not_none": 198,
+          "nonzero": 198,
+          "total": 198,
+          "l2": 0.13780511
+        },
+        "predictor": {
+          "grad_not_none": 81,
+          "nonzero": 81,
+          "total": 81,
+          "l2": 0.01170943
+        },
+        "action_encoder": {
+          "grad_not_none": 6,
+          "nonzero": 6,
+          "total": 6,
+          "l2": 0.00047628
+        },
+        "projector": {
+          "grad_not_none": 6,
+          "nonzero": 6,
+          "total": 6,
+          "l2": 0.10372471
+        },
+        "pred_proj": {
+          "grad_not_none": 6,
+          "nonzero": 6,
+          "total": 6,
+          "l2": 0.47105105
+        }
+      }
+    }
+  ],
+  "pretrained_gates": [
+    {
+      "name": "predictor.transformer.layers.0.adaLN_modulation",
+      "weight_absmax": 0.09345970302820206,
+      "bias_absmax": 0.060411181300878525
+    },
+    {
+      "name": "predictor.transformer.layers.1.adaLN_modulation",
+      "weight_absmax": 0.10002008825540543,
+      "bias_absmax": 0.05377465859055519
+    },
+    {
+      "name": "predictor.transformer.layers.2.adaLN_modulation",
+      "weight_absmax": 0.1202755719423294,
+      "bias_absmax": 0.061335694044828415
+    },
+    {
+      "name": "predictor.transformer.layers.3.adaLN_modulation",
+      "weight_absmax": 0.13787974417209625,
+      "bias_absmax": 0.07407183945178986
+    },
+    {
+      "name": "predictor.transformer.layers.4.adaLN_modulation",
+      "weight_absmax": 0.12929362058639526,
+      "bias_absmax": 0.0926542803645134
+    },
+    {
+      "name": "predictor.transformer.layers.5.adaLN_modulation",
+      "weight_absmax": 0.12218735367059708,
+      "bias_absmax": 0.06865063309669495
+    }
+  ],
+  "pretrained_step": {
+    "tag": "official_pretrained_step_1",
+    "loss": 0.23337121307849884,
+    "pred_loss": 0.1765257567167282,
+    "sigreg_loss": 0.6316161155700684,
+    "grads": {
+      "encoder": {
+        "grad_not_none": 198,
+        "nonzero": 198,
+        "total": 198,
+        "l2": 4.26717019
+      },
+      "predictor": {
+        "grad_not_none": 81,
+        "nonzero": 81,
+        "total": 81,
+        "l2": 0.71775017
+      },
+      "action_encoder": {
+        "grad_not_none": 6,
+        "nonzero": 6,
+        "total": 6,
+        "l2": 0.14817221
+      },
+      "projector": {
+        "grad_not_none": 6,
+        "nonzero": 6,
+        "total": 6,
+        "l2": 1.56331612
+      },
+      "pred_proj": {
+        "grad_not_none": 6,
+        "nonzero": 6,
+        "total": 6,
+        "l2": 0.57331107
+      }
+    }
+  }
+}

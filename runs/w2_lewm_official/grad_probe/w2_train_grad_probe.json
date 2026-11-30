@@ -1,0 +1,354 @@
+{
+  "task": "W2-B-P1 one training batch gradient check",
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "cfg": {
+    "history_size": 3,
+    "num_preds": 1,
+    "img_size": 224,
+    "embed_dim": 192,
+    "frameskip": 5,
+    "num_steps": 4,
+    "sigreg_weight": 0.09,
+    "optimizer": {
+      "type": "AdamW",
+      "lr": 5e-05,
+      "weight_decay": 0.001
+    },
+    "official_loader": {
+      "batch_size": 4,
+      "num_workers": 0,
+      "persistent_workers": false,
+      "prefetch_factor": null,
+      "pin_memory": false
+    },
+    "official_trainer": {
+      "max_epochs": 100,
+      "devices": 1,
+      "accelerator": "gpu",
+      "precision": 32,
+      "gradient_clip_val": 1.0
+    },
+    "batch_size_used": 4,
+    "precision_used": "fp32 (bf16 autocast sanity check appended)"
+  },
+  "dataset": {
+    "class": "HDF5Dataset",
+    "path": "/autodl-fs/data/data/IN-WM/lewm_storage/datasets/pusht_expert_train.h5",
+    "num_clips": 1981721,
+    "columns": [
+      "pixels",
+      "action",
+      "proprio",
+      "state"
+    ],
+    "frameskip": 5,
+    "num_steps": 4,
+    "span": 20,
+    "action_dim_raw": 2,
+    "action_encoder_input_dim": 10
+  },
+  "batch": {
+    "indices": [
+      0,
+      500000,
+      1000000,
+      1500000
+    ],
+    "shapes": {
+      "pixels": [
+        4,
+        4,
+        3,
+        224,
+        224
+      ],
+      "action": [
+        4,
+        4,
+        10
+      ],
+      "proprio": [
+        4,
+        4,
+        4
+      ],
+      "state": [
+        4,
+        4,
+        7
+      ]
+    },
+    "dtypes": {
+      "pixels": "torch.float32",
+      "action": "torch.float32",
+      "proprio": "torch.float32",
+      "state": "torch.float32"
+    },
+    "nan_in_action_before": 0
+  },
+  "model": {
+    "class": "JEPA",
+    "target": "jepa.JEPA",
+    "total_params": 18034478,
+    "submodules": {
+      "encoder": 5501376,
+      "predictor": 10791360,
+      "action_encoder": 156206,
+      "projector": 792768,
+      "pred_proj": 792768
+    }
+  },
+  "spt_module": true,
+  "optimizer_config": {
+    "num_param_tensors": 297,
+    "model_param_tensors": 297
+  },
+  "losses": {
+    "pred_loss": 0.18050765991210938,
+    "sigreg_loss": 1.4509902000427246,
+    "loss": 0.31109678745269775
+  },
+  "losses_finite": true,
+  "loss_requires_grad": true,
+  "timing": {
+    "forward_s": 0.58,
+    "peak_mem_mb": 812.4
+  },
+  "grads": {
+    "encoder": {
+      "trainable_tensors": 198,
+      "grad_not_none": 198,
+      "grad_none": [],
+      "zero_grad_tensors": 0,
+      "nonzero_grad_tensors": 198,
+      "total_grad_elems": 5501376,
+      "nonzero_grad_elems": 5501367,
+      "nan_tensors": 0,
+      "inf_tensors": 0,
+      "l2_norm": 0.73713351,
+      "top": [
+        [
+          "embeddings.patch_embeddings.projection.weight",
+          0.34495226
+        ],
+        [
+          "layers.0.attention.v_proj.weight",
+          0.2060286
+        ],
+        [
+          "layers.0.attention.o_proj.weight",
+          0.19299419
+        ],
+        [
+          "layers.0.mlp.fc1.weight",
+          0.13794747
+        ],
+        [
+          "layers.0.mlp.fc2.weight",
+          0.13177052
+        ]
+      ],
+      "clean": true
+    },
+    "predictor": {
+      "trainable_tensors": 81,
+      "grad_not_none": 81,
+      "grad_none": [],
+      "zero_grad_tensors": 66,
+      "nonzero_grad_tensors": 15,
+      "total_grad_elems": 10791360,
+      "nonzero_grad_elems": 445624,
+      "nan_tensors": 0,
+      "inf_tensors": 0,
+      "l2_norm": 0.02371521,
+      "top": [
+        [
+          "transformer.norm.weight",
+          0.01457048
+        ],
+        [
+          "pos_embedding",
+          0.01442124
+        ],
+        [
+          "transformer.layers.2.adaLN_modulation.1.bias",
+          0.00409169
+        ],
+        [
+          "transformer.layers.1.adaLN_modulation.1.bias",
+          0.00408591
+        ],
+        [
+          "transformer.layers.4.adaLN_modulation.1.bias",
+          0.00404728
+        ]
+      ],
+      "clean": true
+    },
+    "action_encoder": {
+      "trainable_tensors": 6,
+      "grad_not_none": 6,
+      "grad_none": [],
+      "zero_grad_tensors": 6,
+      "nonzero_grad_tensors": 0,
+      "total_grad_elems": 156206,
+      "nonzero_grad_elems": 0,
+      "nan_tensors": 0,
+      "inf_tensors": 0,
+      "l2_norm": 0.0,
+      "top": [
+        [
+          "patch_embed.weight",
+          0.0
+        ],
+        [
+          "patch_embed.bias",
+          0.0
+        ],
+        [
+          "embed.0.weight",
+          0.0
+        ],
+        [
+          "embed.0.bias",
+          0.0
+        ],
+        [
+          "embed.2.weight",
+          0.0
+        ]
+      ],
+      "clean": false
+    },
+    "projector": {
+      "trainable_tensors": 6,
+      "grad_not_none": 6,
+      "grad_none": [],
+      "zero_grad_tensors": 0,
+      "nonzero_grad_tensors": 6,
+      "total_grad_elems": 792768,
+      "nonzero_grad_elems": 792706,
+      "nan_tensors": 0,
+      "inf_tensors": 0,
+      "l2_norm": 0.38102539,
+      "top": [
+        [
+          "net.3.weight",
+          0.36350313
+        ],
+        [
+          "net.0.weight",
+          0.10983521
+        ],
+        [
+          "net.3.bias",
+          0.02907154
+        ],
+        [
+          "net.1.bias",
+          0.00969938
+        ],
+        [
+          "net.1.weight",
+          0.00654331
+        ]
+      ],
+      "clean": true
+    },
+    "pred_proj": {
+      "trainable_tensors": 6,
+      "grad_not_none": 6,
+      "grad_none": [],
+      "zero_grad_tensors": 0,
+      "nonzero_grad_tensors": 6,
+      "total_grad_elems": 792768,
+      "nonzero_grad_elems": 792594,
+      "nan_tensors": 0,
+      "inf_tensors": 0,
+      "l2_norm": 0.89294502,
+      "top": [
+        [
+          "net.3.weight",
+          0.81114018
+        ],
+        [
+          "net.0.weight",
+          0.37185794
+        ],
+        [
+          "net.3.bias",
+          0.02733874
+        ],
+        [
+          "net.1.weight",
+          0.01433787
+        ],
+        [
+          "net.1.bias",
+          0.01308072
+        ]
+      ],
+      "clean": true
+    }
+  },
+  "nonzero_grad_tensors": {
+    "encoder": {
+      "nonzero": 198,
+      "total": 198
+    },
+    "predictor": {
+      "nonzero": 15,
+      "total": 81
+    },
+    "action_encoder": {
+      "nonzero": 0,
+      "total": 6
+    },
+    "projector": {
+      "nonzero": 6,
+      "total": 6
+    },
+    "pred_proj": {
+      "nonzero": 6,
+      "total": 6
+    }
+  },
+  "global_grad_l2_norm": 1.2192044,
+  "verdict": {
+    "encoder_has_grad": true,
+    "predictor_has_grad": true,
+    "all_trainable_tensors_receive_grad": true,
+    "all_finite": true,
+    "losses_finite": true,
+    "PASS": true
+  },
+  "step": {
+    "params_changed": 285,
+    "params_total": 297,
+    "max_abs_delta": 5.030632019042969e-05,
+    "per_module_max_abs_delta": {
+      "encoder": 5.0067901611328125e-05,
+      "predictor": 5.030632019042969e-05,
+      "action_encoder": 2.9802322387695312e-08,
+      "projector": 5.0067901611328125e-05,
+      "pred_proj": 5.0067901611328125e-05
+    }
+  },
+  "frozen_control": {
+    "requires_grad_any": false,
+    "loss_requires_grad": false,
+    "note": "eval.py sets model.requires_grad_(False): no gradient path at planning time"
+  },
+  "bf16_sanity": {
+    "loss": 0.27495768666267395,
+    "loss_finite": true,
+    "grad_not_none": 297,
+    "trainable": 297,
+    "nan_tensors": 0,
+    "inf_tensors": 0,
+    "encoder_l2": 0.50116559,
+    "predictor_l2": 0.01892673
+  }
+}

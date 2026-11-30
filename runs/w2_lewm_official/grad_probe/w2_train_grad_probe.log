@@ -1,0 +1,49 @@
+11:44:02 | INFO  | __init__.py | JAX version 0.6.2 available.
+11:44:03 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+DEVICE cuda NVIDIA GeForce RTX 4080 SUPER
+TORCH 2.14.1+cu130
+CFG {"history_size": 3, "num_preds": 1, "img_size": 224, "embed_dim": 192, "frameskip": 5, "num_steps": 4, "sigreg_weight": 0.09, "optimizer": {"type": "AdamW", "lr": 5e-05, "weight_decay": 0.001}, "official_loader": {"batch_size": 4, "num_workers": 0, "persistent_workers": false, "prefetch_factor": null, "pin_memory": false}, "official_trainer": {"max_epochs": 100, "devices": 1, "accelerator": "gpu", "precision": 32, "gradient_clip_val": 1.0}, "batch_size_used": 4, "precision_used": "fp32 (bf16 autocast sanity check appended)"}
+11:44:04 | INFO  | __init__.py | Cached 'action' from '/autodl-fs/data/data/IN-WM/lewm_storage/datasets/pusht_expert_train.h5'
+11:44:04 | INFO  | __init__.py | Cached 'proprio' from '/autodl-fs/data/data/IN-WM/lewm_storage/datasets/pusht_expert_train.h5'
+11:44:04 | INFO  | __init__.py | Cached 'state' from '/autodl-fs/data/data/IN-WM/lewm_storage/datasets/pusht_expert_train.h5'
+DATASET {'class': 'HDF5Dataset', 'path': '/autodl-fs/data/data/IN-WM/lewm_storage/datasets/pusht_expert_train.h5', 'num_clips': 1981721, 'columns': ['pixels', 'action', 'proprio', 'state'], 'frameskip': 5, 'num_steps': 4, 'span': 20, 'action_dim_raw': 2}
+BATCH {"indices": [0, 500000, 1000000, 1500000], "shapes": {"pixels": [4, 4, 3, 224, 224], "action": [4, 4, 10], "proprio": [4, 4, 4], "state": [4, 4, 7]}, "dtypes": {"pixels": "torch.float32", "action": "torch.float32", "proprio": "torch.float32", "state": "torch.float32"}, "nan_in_action_before": 0}
+DATA_LOAD_WALL_S 1.22
+11:44:05 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+MODEL {"class": "JEPA", "target": "jepa.JEPA", "total_params": 18034478, "submodules": {"encoder": 5501376, "predictor": 10791360, "action_encoder": 156206, "projector": 792768, "pred_proj": 792768}}
+11:44:06 | INFO  | utils.py    | ── Module ────────────────────────────────────────
+11:44:06 | WARN  | module.py   | ! No hyperparameters provided - hyperparameter logging is disabled.
+11:44:06 | INFO  | module.py   |   Setting custom forward method.
+11:44:06 | INFO  | module.py   |   Setting attribute: self.model = <class 'jepa.JEPA'>
+11:44:06 | INFO  | module.py   |   Setting attribute: self.sigreg = <class 'module.SIGReg'>
+11:44:06 | INFO  | module.py   |   Setting attribute: self.optim = <class 'dict'>
+11:44:06 | INFO  | module.py   |   No metrics configuration provided - automatic metric tracking is disabled.
+SPT_MODULE_OK Module
+11:44:06 | INFO  | utils.py    | ── Optimizers ────────────────────────────────────
+11:44:06 | INFO  | module.py   |   Optimizer specified by Dict with keys ['model_opt']
+11:44:06 | INFO  | module.py   | 
+┏━━━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Optimizer   ┃ Pattern   ┃   Matched Modules ┃   Param Tensors ┃   Total Params ┃   RequiresGrad Tensors ┃
+┣━━━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━━━━━━━━━╋━━━━━━━━━━━━━━━━━╋━━━━━━━━━━━━━━━━╋━━━━━━━━━━━━━━━━━━━━━━━━┫
+┃ model_opt   ┃ model     ┃               316 ┃             297 ┃       18034478 ┃                    297 ┃
+┗━━━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━━━━━━━━━┻━━━━━━━━━━━━━━━━━┻━━━━━━━━━━━━━━━━┻━━━━━━━━━━━━━━━━━━━━━━━━┛
+11:44:06 | INFO  | lr_schedule~| 	User provided a dict
+11:44:06 | INFO  | module.py   |   Configured optimizer 'model_opt' (modules=316, param_tensors=297, total_params=18034478) with LinearWarmupCosineAnnealingLR scheduler.
+OPTIMIZER_CONFIG {'num_param_tensors': 297, 'model_param_tensors': 297}
+/root/envs/lewm/lib/python3.10/site-packages/lightning/pytorch/core/module.py:451: You are trying to `self.log()` but the `self.trainer` reference is not registered on the model yet. This is most likely because the model hasn't been passed to the `Trainer`
+LOSSES {"pred_loss": 0.18050765991210938, "sigreg_loss": 1.4509902000427246, "loss": 0.31109678745269775} finite True
+LOSS_REQUIRES_GRAD True grad_fn <AddBackward0 object at 0x7f4a361863e0>
+BACKWARD_OK {'forward_s': 0.58, 'peak_mem_mb': 812.4}
+NONZERO_GRAD_TENSORS {"encoder": {"nonzero": 198, "total": 198}, "predictor": {"nonzero": 15, "total": 81}, "action_encoder": {"nonzero": 0, "total": 6}, "projector": {"nonzero": 6, "total": 6}, "pred_proj": {"nonzero": 6, "total": 6}}
+GRAD encoder trainable 198 with_grad 198 grad_none 0 nonzero_tensors 198 nonzero_elems 5501367 / 5501376 nan 0 inf 0 l2 0.73713351 clean True top [('embeddings.patch_embeddings.projection.weight', 0.34495226), ('layers.0.attention.v_proj.weight', 0.2060286), ('layers.0.attention.o_proj.weight', 0.19299419), ('layers.0.mlp.fc1.weight', 0.13794747), ('layers.0.mlp.fc2.weight', 0.13177052)]
+GRAD predictor trainable 81 with_grad 81 grad_none 0 nonzero_tensors 15 nonzero_elems 445624 / 10791360 nan 0 inf 0 l2 0.02371521 clean True top [('transformer.norm.weight', 0.01457048), ('pos_embedding', 0.01442124), ('transformer.layers.2.adaLN_modulation.1.bias', 0.00409169), ('transformer.layers.1.adaLN_modulation.1.bias', 0.00408591), ('transformer.layers.4.adaLN_modulation.1.bias', 0.00404728)]
+GRAD action_encoder trainable 6 with_grad 6 grad_none 0 nonzero_tensors 0 nonzero_elems 0 / 156206 nan 0 inf 0 l2 0.0 clean False top [('patch_embed.weight', 0.0), ('patch_embed.bias', 0.0), ('embed.0.weight', 0.0), ('embed.0.bias', 0.0), ('embed.2.weight', 0.0)]
+GRAD projector trainable 6 with_grad 6 grad_none 0 nonzero_tensors 6 nonzero_elems 792706 / 792768 nan 0 inf 0 l2 0.38102539 clean True top [('net.3.weight', 0.36350313), ('net.0.weight', 0.10983521), ('net.3.bias', 0.02907154), ('net.1.bias', 0.00969938), ('net.1.weight', 0.00654331)]
+GRAD pred_proj trainable 6 with_grad 6 grad_none 0 nonzero_tensors 6 nonzero_elems 792594 / 792768 nan 0 inf 0 l2 0.89294502 clean True top [('net.3.weight', 0.81114018), ('net.0.weight', 0.37185794), ('net.3.bias', 0.02733874), ('net.1.weight', 0.01433787), ('net.1.bias', 0.01308072)]
+GLOBAL_GRAD_L2_NORM 1.2192044
+VERDICT {"encoder_has_grad": true, "predictor_has_grad": true, "all_trainable_tensors_receive_grad": true, "all_finite": true, "losses_finite": true, "PASS": true}
+STEP {"params_changed": 285, "params_total": 297, "max_abs_delta": 5.030632019042969e-05, "per_module_max_abs_delta": {"encoder": 5.0067901611328125e-05, "predictor": 5.030632019042969e-05, "action_encoder": 2.9802322387695312e-08, "projector": 5.0067901611328125e-05, "pred_proj": 5.0067901611328125e-05}}
+FROZEN_CONTROL {"requires_grad_any": false, "loss_requires_grad": false, "note": "eval.py sets model.requires_grad_(False): no gradient path at planning time"}
+BF16_SANITY {"loss": 0.27495768666267395, "loss_finite": true, "grad_not_none": 297, "trainable": 297, "nan_tensors": 0, "inf_tensors": 0, "encoder_l2": 0.50116559, "predictor_l2": 0.01892673}
+JSON_OUT /root/inwm-migration/w2_train_grad_probe.json
+PROBE_DONE
