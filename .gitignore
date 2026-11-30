@@ -16,3 +16,6 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 *.egg-info/
+
+# Week-2 LeWM: keep exactly one representative episode video
+!runs/w2_lewm_official/official/env_0.mp4

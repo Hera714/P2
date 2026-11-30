@@ -1,0 +1,19 @@
+Only one episode video is committed: env_0.mp4 (official 50-episode run,
+episode index 0, a successful episode, 19,588 bytes).
+
+The remaining 49 official videos (env_1.mp4 ... env_49.mp4) and the 2 smoke
+videos are NOT in this repository. They are kept on the AutoDL server at:
+
+  $STABLEWM_HOME/pusht/env_*.mp4
+  $STABLEWM_HOME/runs/w2_lewm_official/official/env_*.mp4
+  $STABLEWM_HOME/runs/w2_lewm_official/smoke/env_*.mp4
+
+with $STABLEWM_HOME = /autodl-fs/data/data/IN-WM/lewm_storage.
+
+They are regenerated automatically by `python eval.py --config-name=pusht.yaml
+policy=pusht/lewm` (see scripts/lewm_official_eval.sh). The repo keeps just one
+sample to stay lean; `.gitignore` excludes *.mp4 globally with a single
+explicit exception for this file.
+
+Full per-episode outcomes are in official/pusht_results.txt
+(46/50 successful; failed indices 14, 15, 47, 48).

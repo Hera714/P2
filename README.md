@@ -1,17 +1,38 @@
-# P2 — DINO-WM Reproduction on AutoDL
+# P2 — DINO-WM / LeWM Reproduction on AutoDL
 
-Reproduction of DINO-WM (goal-conditioned planning with a frozen DINOv2 world model)
-on an AutoDL single-GPU server (RTX 4080 SUPER).
+Reproduction of **DINO-WM** (frozen DINOv2 world model + CEM planning) and
+**LeWM** (end-to-end trainable JEPA world model + latent MPC) on an AutoDL
+single-GPU server (RTX 4080 SUPER).
 
 ## Layout
 
-- `dino_wm/` — project source code (adapted from gaoyuezhou/dino_wm, commit 0a9492fa).
+- `dino_wm/` — DINO-WM source snapshot (upstream `gaoyuezhou/dino_wm`, commit `0a9492fa`).
   Local-only adaptations: `conf/plan_pusht_local.yaml` (local Hydra launcher),
-  `models/dino.py` (loads DINOv2 from local cache to avoid GitHub network checks).
-- `runs/` — task-by-task evaluation logs and artifacts (uploaded selectively;
-  large weights / datasets / videos are kept on the server only).
+  `models/dino.py` (loads DINOv2 from a local cache to avoid network checks).
+- `le_wm/` — LeWM official source snapshot (upstream `lucas-maes/le-wm`, commit
+  `8edfeb3`). See `le_wm/SNAPSHOT.md` for contents and exclusions.
+- `runs/` — task-by-task metrics, resolved Hydra configs, logs and **one**
+  representative episode video, uploaded selectively:
+  - `runs/w1_dino_official/`, `runs/w1_results_summary.md` — Week 1 baseline.
+  - `runs/w2_lewm_official/` — Week 2 LeWM: smoke (2 ep), official (50 ep),
+    `config/`, `scripts/`, and `grad_probe/` (single training-batch gradient check).
+    Start at `runs/w2_lewm_official/README.md`.
+- `notes/` — `data_contract.md` (field/task comparison between the two repos),
+  `w2_lewm_grad_check.md` (P1 gradient check report).
+
+## Large assets (NOT in this repository)
+
+Datasets (`pusht_expert_train.h5` 46.3 GB and its 13.1 GB `.zst` archive),
+checkpoints (about 207 MB across three copies), conda environments (8.4 GB) and
+49 of the 50 official episode videos are kept on the AutoDL server only.
+
+Exact byte sizes, server paths, official download URLs and regeneration steps
+are documented in **`runs/w2_lewm_official/README.md` §4**. The single
+`official/env_0.mp4` is committed as a representative episode (`.gitignore`
+has an explicit exception for it).
 
 ## Notes
 
-Code is a clean snapshot (upstream git history not retained). Original source:
-https://github.com/gaoyuezhou/dino_wm
+Both code trees are clean snapshots; upstream git history is not retained.
+Original sources: https://github.com/gaoyuezhou/dino_wm and
+https://github.com/lucas-maes/le-wm.

@@ -1,0 +1,9 @@
+=== LeWM code ===
+commit 8edfeb336732b5f3ce7b8b210d0ba370a09e2cac
+short 8edfeb3
+subject fix data config
+date 2026-05-22 17:32:57 -0400
+upstream: https://github.com/lucas-maes/le-wm
+snapshot: /root/P2/le_wm/ (see le_wm/SNAPSHOT.md)
+=== P2 previous HEAD ===
+88a49fa
