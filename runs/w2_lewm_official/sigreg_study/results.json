@@ -1,0 +1,61 @@
+{
+  "torch": "2.14.1+cu130",
+  "device": "cpu",
+  "dtype": "float32",
+  "shape": [
+    4,
+    128,
+    192
+  ],
+  "seed": 42,
+  "projection_seed": 123,
+  "distributions": {
+    "gaussian": {
+      "loss": 1.043533205986023,
+      "grad_norm": 0.044417332857847214,
+      "finite": true
+    },
+    "collapse": {
+      "loss": 51.462093353271484,
+      "grad_norm": 0.0,
+      "finite": true
+    },
+    "near_collapse": {
+      "loss": 51.44227600097656,
+      "grad_norm": 0.013817725703120232,
+      "finite": true
+    },
+    "correlated": {
+      "loss": 23.488405227661133,
+      "grad_norm": 0.1269543170928955,
+      "finite": true
+    },
+    "large_variance": {
+      "loss": 67.92027282714844,
+      "grad_norm": 0.17138920724391937,
+      "finite": true
+    }
+  },
+  "optimization": [
+    {
+      "step": 0,
+      "loss": 50.97083282470703,
+      "mean_std": 0.04989003390073776
+    },
+    {
+      "step": 20,
+      "loss": 1.2098784446716309,
+      "mean_std": 0.9033945798873901
+    },
+    {
+      "step": 50,
+      "loss": 0.7035658955574036,
+      "mean_std": 1.013707160949707
+    },
+    {
+      "step": 100,
+      "loss": 0.3945279121398926,
+      "mean_std": 0.9845657348632812
+    }
+  ]
+}
