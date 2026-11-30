@@ -19,3 +19,7 @@ __pycache__/
 
 # Week-2 LeWM: keep exactly one representative episode video
 !runs/w2_lewm_official/official/env_0.mp4
+
+# LeWM snapshot: keep training data configs (generic data/ rule above would hide them)
+!le_wm/config/train/data/
+!le_wm/config/train/data/*.yaml
