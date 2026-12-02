@@ -1,0 +1,6 @@
+{
+  "archived_commit": "445ed8c7b1ce0cadc5ac84fff829bcc1e4ddf3bb",
+  "removed_files": 23,
+  "removed_bytes": 380365,
+  "preserved": "All training weights/data, W4 metrics/configs/analysis and every W5 file"
+}
