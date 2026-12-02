@@ -1,0 +1,7 @@
+{
+  "removed_files": 5148,
+  "removed_bytes": 349330419,
+  "skipped_files": [],
+  "preserved": "All checkpoints, datasets, JSON/JSONL/configs, training logs and state/action trajectory.npz; deletion scope only listed evaluation media/log/pkl intermediates",
+  "github_archive_commit": "8295e10bc5417e43fe7c9452e6889e4952d9c0ee"
+}
