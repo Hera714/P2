@@ -1,0 +1,24 @@
+{
+  "seed": 3072,
+  "optimizer_updates": 10000,
+  "checkpoints": {
+    "best": {
+      "server_path": "/autodl-fs/data/data/IN-WM/runs/reproduction/lewm/checkpoints/completed_step10000/best.ckpt",
+      "bytes": 216821224,
+      "optimizer_step": 9500
+    },
+    "last": {
+      "server_path": "/autodl-fs/data/data/IN-WM/runs/reproduction/lewm/checkpoints/completed_step10000/last.ckpt",
+      "bytes": 216821352,
+      "optimizer_step": 10000
+    }
+  },
+  "actual_trainer_overrides": {
+    "max_steps": 10000,
+    "val_check_interval": 500,
+    "check_val_every_n_epoch": null
+  },
+  "loss_source": "Previously downloaded intact CSV archives, 3 resume segments; repaired-server originals contain NUL and are retained unmodified",
+  "loss_stitching": "steps1-6500 initial;6501-7000 first resume;7001-10000 final resume; dropped rolled-back duplicates",
+  "limitation": "config.yaml is base config; runtime overrides recorded separately"
+}

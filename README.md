@@ -55,3 +55,7 @@ Historical paths in these files point to the original AutoDL server layout, not 
 - [Evaluation scripts](week5_dino/README.md)
 
 10,000-update self-trained predictor; frozen DINOv2, image+proprio, no decoder. Results use custom MPC<=3, with upstream simulator-assisted early stopping. Official/self-trained success: smoke 15/20 vs 14/20; validation 45/50 vs 42/50; formal 87/100 vs 76/100. These are correlated windows, not independent episode counts. Large weights, datasets and intermediate media remain outside GitHub.
+
+## Week 4 Gate G4
+
+Both self-trained models completed environment planning with successful cases. [Gate checklist](docs/w4_gate_g4.md) and [LeWM fidelity](reports/lewm_w4_fidelity.md) document evidence and limits. LeWM official/self-trained: 19/20 vs 5/20 on matched training-source windows; protocols differ from DINO, so no cross-model ranking.
