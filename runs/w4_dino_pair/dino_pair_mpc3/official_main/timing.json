@@ -1,0 +1,5 @@
+{
+  "planning_and_final_evaluation_seconds": 570.2392722399672,
+  "case_count": 10,
+  "note": "Whole batch wall time; includes evaluator and video overhead, not per-episode latency."
+}

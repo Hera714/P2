@@ -1,0 +1,29 @@
+{
+  "models": {
+    "official": {
+      "attempted": 20,
+      "valid": 20,
+      "successes": 15,
+      "success_rate": 0.75,
+      "mean_plan_and_final_eval_seconds": 120.55918273869028,
+      "mean_mpc_iterations": 1.5,
+      "mean_cem_rollout_calls": 26.8,
+      "mean_candidate_sequences": 8040.0
+    },
+    "trained": {
+      "attempted": 20,
+      "valid": 20,
+      "successes": 14,
+      "success_rate": 0.7,
+      "mean_plan_and_final_eval_seconds": 136.80413278134657,
+      "mean_mpc_iterations": 1.6,
+      "mean_cem_rollout_calls": 31.65,
+      "mean_candidate_sequences": 9495.0
+    }
+  },
+  "pair_check": {
+    "paired_cases": 20,
+    "state_mismatch_cases": []
+  },
+  "note": "Window-level descriptive statistics; windows within one source episode are dependent."
+}

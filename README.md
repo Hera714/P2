@@ -45,3 +45,13 @@ https://github.com/lucas-maes/le-wm.
 - `configs/experiment_registry.yaml` — recorded experiments and paths; `data/manifests/` — original dataset provenance and episode manifests. Large checkpoints, raw data, videos and intermediate logs are not included.
 
 Historical paths in these files point to the original AutoDL server layout, not necessarily to paths within this checkout.
+
+## DINO-WM W4/W5 update (2026-12-02)
+
+- [Training fidelity and protocol](reports/reproduction_fidelity.md)
+- [Core evaluation metrics](reports/dino_w5_metrics.csv)
+- [Paired case analysis](docs/dino_failure_analysis.md)
+- [Week 5 planning and boundaries](docs/w5_dino_protocol_plan.md)
+- [Evaluation scripts](week5_dino/README.md)
+
+10,000-update self-trained predictor; frozen DINOv2, image+proprio, no decoder. Results use custom MPC<=3, with upstream simulator-assisted early stopping. Official/self-trained success: smoke 15/20 vs 14/20; validation 45/50 vs 42/50; formal 87/100 vs 76/100. These are correlated windows, not independent episode counts. Large weights, datasets and intermediate media remain outside GitHub.

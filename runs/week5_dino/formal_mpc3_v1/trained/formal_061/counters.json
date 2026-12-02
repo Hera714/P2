@@ -1,0 +1,8 @@
+{
+  "cem_optimizations": 2,
+  "cem_rollout_calls": 38,
+  "predict_forward_calls": 190,
+  "candidate_sequences": 11400,
+  "plan_and_final_eval_seconds": 163.63219728600234,
+  "mpc_iterations": 2
+}

@@ -1,0 +1,149 @@
+{
+  "comparison": "same initial observation; dataset action sequence vs another case sequence; no ground-truth counterfactual",
+  "results": {
+    "official": [
+      {
+        "case_id": 0,
+        "normalized_action_l2": 9.47829532623291,
+        "visual_latent_l2": 166.1934814453125,
+        "visual_latent_relative_l2": 0.2444104254245758,
+        "proprio_latent_l2": 1.309374213218689
+      },
+      {
+        "case_id": 1,
+        "normalized_action_l2": 10.088295936584473,
+        "visual_latent_l2": 246.7248077392578,
+        "visual_latent_relative_l2": 0.3646927773952484,
+        "proprio_latent_l2": 3.6380560398101807
+      },
+      {
+        "case_id": 2,
+        "normalized_action_l2": 12.486644744873047,
+        "visual_latent_l2": 286.969970703125,
+        "visual_latent_relative_l2": 0.42441362142562866,
+        "proprio_latent_l2": 7.195855140686035
+      },
+      {
+        "case_id": 3,
+        "normalized_action_l2": 10.764778137207031,
+        "visual_latent_l2": 203.8612823486328,
+        "visual_latent_relative_l2": 0.30090877413749695,
+        "proprio_latent_l2": 4.544185161590576
+      },
+      {
+        "case_id": 4,
+        "normalized_action_l2": 8.865713119506836,
+        "visual_latent_l2": 283.481689453125,
+        "visual_latent_relative_l2": 0.4161277115345001,
+        "proprio_latent_l2": 5.96002721786499
+      },
+      {
+        "case_id": 5,
+        "normalized_action_l2": 12.613401412963867,
+        "visual_latent_l2": 267.8737487792969,
+        "visual_latent_relative_l2": 0.3911649286746979,
+        "proprio_latent_l2": 6.013939380645752
+      },
+      {
+        "case_id": 6,
+        "normalized_action_l2": 12.049798011779785,
+        "visual_latent_l2": 206.39634704589844,
+        "visual_latent_relative_l2": 0.3004690706729889,
+        "proprio_latent_l2": 5.675164699554443
+      },
+      {
+        "case_id": 7,
+        "normalized_action_l2": 10.818483352661133,
+        "visual_latent_l2": 290.4634094238281,
+        "visual_latent_relative_l2": 0.42056384682655334,
+        "proprio_latent_l2": 3.423307418823242
+      },
+      {
+        "case_id": 8,
+        "normalized_action_l2": 6.591222286224365,
+        "visual_latent_l2": 201.30984497070312,
+        "visual_latent_relative_l2": 0.30097755789756775,
+        "proprio_latent_l2": 3.008479118347168
+      },
+      {
+        "case_id": 9,
+        "normalized_action_l2": 8.788786888122559,
+        "visual_latent_l2": 260.4263916015625,
+        "visual_latent_relative_l2": 0.3763645887374878,
+        "proprio_latent_l2": 3.3051722049713135
+      }
+    ],
+    "trained": [
+      {
+        "case_id": 0,
+        "normalized_action_l2": 9.47829532623291,
+        "visual_latent_l2": 245.8918914794922,
+        "visual_latent_relative_l2": 0.36003220081329346,
+        "proprio_latent_l2": 1.5735461711883545
+      },
+      {
+        "case_id": 1,
+        "normalized_action_l2": 10.088295936584473,
+        "visual_latent_l2": 243.80633544921875,
+        "visual_latent_relative_l2": 0.3601219654083252,
+        "proprio_latent_l2": 3.8162248134613037
+      },
+      {
+        "case_id": 2,
+        "normalized_action_l2": 12.486644744873047,
+        "visual_latent_l2": 260.5704040527344,
+        "visual_latent_relative_l2": 0.38879573345184326,
+        "proprio_latent_l2": 8.569552421569824
+      },
+      {
+        "case_id": 3,
+        "normalized_action_l2": 10.764778137207031,
+        "visual_latent_l2": 235.58140563964844,
+        "visual_latent_relative_l2": 0.35005587339401245,
+        "proprio_latent_l2": 5.5027875900268555
+      },
+      {
+        "case_id": 4,
+        "normalized_action_l2": 8.865713119506836,
+        "visual_latent_l2": 246.88531494140625,
+        "visual_latent_relative_l2": 0.3638191521167755,
+        "proprio_latent_l2": 6.472094535827637
+      },
+      {
+        "case_id": 5,
+        "normalized_action_l2": 12.613401412963867,
+        "visual_latent_l2": 250.276611328125,
+        "visual_latent_relative_l2": 0.367353618144989,
+        "proprio_latent_l2": 6.820467472076416
+      },
+      {
+        "case_id": 6,
+        "normalized_action_l2": 12.049798011779785,
+        "visual_latent_l2": 184.48475646972656,
+        "visual_latent_relative_l2": 0.2710207402706146,
+        "proprio_latent_l2": 6.958858966827393
+      },
+      {
+        "case_id": 7,
+        "normalized_action_l2": 10.818483352661133,
+        "visual_latent_l2": 283.7249755859375,
+        "visual_latent_relative_l2": 0.41522789001464844,
+        "proprio_latent_l2": 4.084674835205078
+      },
+      {
+        "case_id": 8,
+        "normalized_action_l2": 6.591222286224365,
+        "visual_latent_l2": 186.28892517089844,
+        "visual_latent_relative_l2": 0.2745122015476227,
+        "proprio_latent_l2": 2.790966749191284
+      },
+      {
+        "case_id": 9,
+        "normalized_action_l2": 8.788786888122559,
+        "visual_latent_l2": 242.15626525878906,
+        "visual_latent_relative_l2": 0.3526560068130493,
+        "proprio_latent_l2": 4.160273551940918
+      }
+    ]
+  }
+}

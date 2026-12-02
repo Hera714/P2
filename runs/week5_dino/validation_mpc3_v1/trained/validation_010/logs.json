@@ -1,0 +1,2 @@
+{"mpc/success_rate": 1.0, "mpc/mean_state_dist": 35.464176177978516, "mpc/mean_visual_dist": 0.41410900297619047, "mpc/mean_proprio_dist": 13.708849906921387, "mpc/mean_div_visual_emb": 105.21788787841797, "mpc/mean_div_proprio_emb": 0.25564005970954895, "step": 1}
+{"final_eval/success_rate": 1.0, "final_eval/mean_state_dist": 35.464176177978516, "final_eval/mean_visual_dist": 0.41410900297619047, "final_eval/mean_proprio_dist": 13.708849906921387, "final_eval/mean_div_visual_emb": 105.21788787841797, "final_eval/mean_div_proprio_emb": 0.25564005970954895}

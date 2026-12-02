@@ -1,0 +1,7 @@
+split,model,n,successes,mean_mpc_iterations,mean_cem_rollout_calls,mean_candidate_sequences,mean_predict_forward_calls,mean_plan_and_final_eval_seconds
+smoke_mpc3_v1,official,20,15,1.5,26.8,8040.0,134.0,120.55918273869028
+smoke_mpc3_v1,trained,20,14,1.6,31.65,9495.0,158.25,136.80413278134657
+validation_mpc3_v1,official,50,45,1.24,14.22,4266.0,71.1,64.93617350219982
+validation_mpc3_v1,trained,50,42,1.48,24.0,7200.0,120.0,103.85720647758222
+formal_mpc3_v1,official,100,87,1.32,19.51,5853.0,97.55,88.58479512036138
+formal_mpc3_v1,trained,100,76,1.66,33.16,9948.0,165.8,143.1883818461583
