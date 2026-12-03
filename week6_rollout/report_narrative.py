@@ -55,4 +55,10 @@ def readable(text):
         '- [时间与代码元数据](measurement_metadata.json)、[运行契约核验](contract_checks.json)、[权重与归一化](model_provenance.json)、[Gate边界](gate_g6.json)。')
     inventory+='\n- [W6任务验收清单](../../docs/w6_status.md)、[数据审计](../w6_data_audit.md)、[失败分析](../w6_failure_analysis.md)、[运行手册](../../week6_rollout/RUNBOOK.md)。\n'
     inventory+='- [Gate G6逐项核对单](gate_g6_checklist.json)；[完整Probe真实/预测误差表](../probe_metrics.csv)含208行，开发集读出与主评测各horizon、free/teacher-forced分别标识；[短序列补充状态](supplementary_rollout_status.json)不把未运行项当成20步结果。\n'
+    receipt_path=Path(__file__).resolve().parents[1]/'reports/week6/cleanup_result.json'
+    if receipt_path.exists():
+        import json
+        receipt=json.loads(receipt_path.read_text(encoding='utf-8'))
+        if 'post_cleanup_metric_reproduction' in receipt:
+            inventory+=f'\n**推送后清理记录**：核心归档提交`{receipt["archive_commit"][:7]}`确认推送后，精简60份完整视觉token缓存并删除4份冗余smoke NPZ，释放{receipt["bytes_freed"]/1024**3:.3f} GiB。保留池化特征及逐模型步误差，CPU重建的horizon汇总、逐窗口数值和Probe开发集baseline与归档数值差异均为0。完整记录见[cleanup_result.json](cleanup_result.json)。\n'
     return text+'\n\n'+inventory+'\n'

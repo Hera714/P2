@@ -23,3 +23,5 @@
 最终逐项证据见[gate_g6_checklist.json](../reports/week6/gate_g6_checklist.json)。DINO与LeWM分别通过局部诊断，跨模型验收指两套证据均已补齐，不指严格公平排名。
 
 固定清单另提供`data/manifests/w6_rollout_*.json`验收入口，与原canonical案例完全一致，包含长度筛选及排除ID。完整推理结构、原始DINO配置、实际测量覆盖项和动作归一化保存到`configs/rollout/`。根目录`reports/probe_metrics.csv`汇集208行真实/预测读出结果；开发集baseline仍在`reports/week6/probe_metrics.csv`单列。短离线补充未运行，80条短闭环诊断单列，不伪装完整20步。
+
+核心归档已推送后执行缓存精简：保留池化特征和逐步误差，释放约1.0 GiB。CPU重建288行horizon汇总、8640行逐窗口记录及16行Probe开发集baseline，数值差异均为0；完整回执见[cleanup_result.json](../reports/week6/cleanup_result.json)。208行统一Probe表包含该16行baseline及192行评测真实/预测编码结果。

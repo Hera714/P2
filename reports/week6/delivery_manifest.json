@@ -69,8 +69,8 @@
       "sha256": "8a6c1e0a0b653ee911ecc754d1d8ca70695ca3320372c00af59c22d90f4799cc"
     },
     "docs/w6_status.md": {
-      "bytes": 3464,
-      "sha256": "95168853cd0eb2e99cb6f167dbf3b922a57b37d72d56ad05c7ca1a127071ff47"
+      "bytes": 3836,
+      "sha256": "b3c89421496068af6fae684b9698007ebbeec504672bcc343ec30d4f22ede20a"
     },
     "figures/candidate_cost_diagnostic.alignment.json": {
       "bytes": 1603,
@@ -455,6 +455,10 @@
     "reports/week6/cleanup_plan.json": {
       "bytes": 6494,
       "sha256": "e69660500d3b4176296f497bc9000b7f686b37eeb4c85b6a2227f283c8923f3f"
+    },
+    "reports/week6/cleanup_result.json": {
+      "bytes": 21068,
+      "sha256": "22d8bc0c9506630ddf51358b4e2c8a3e6a0fb6e86fb01df9e7b95f26b9158706"
     },
     "reports/week6/contact_event_detail.csv": {
       "bytes": 2135,
@@ -933,8 +937,8 @@
       "sha256": "240c3e1d34c0adced1a8bc627160b9ebd49850a7fb9f101fbe3eb240220814af"
     },
     "reports/week6/README.md": {
-      "bytes": 25881,
-      "sha256": "7ba63d2efd510ef7212d69655d1360ae7d4092b2b655fdbf9c439705389cc770"
+      "bytes": 26240,
+      "sha256": "8851bde1e938e5c346adcd426d3f0c6fc3d94c1014caeef6742ff7aacb9ed74d"
     },
     "reports/week6/rollout_horizon.csv": {
       "bytes": 33348,
@@ -1053,8 +1057,8 @@
       "sha256": "68eef60e85884e6b88b0d02702af7cb62f06b168196d362daac352313c920544"
     },
     "week6_rollout/report_narrative.py": {
-      "bytes": 6785,
-      "sha256": "c601d35d1591f31d876c9675504e72dfb5c24eec49e063200b57956b7126bc40"
+      "bytes": 7494,
+      "sha256": "fdea5d3b1406e734a81b412e5368fd2fd897780f2a5ce5edc48bdbf8b188e0d7"
     },
     "week6_rollout/research_analysis.py": {
       "bytes": 6389,
@@ -1075,6 +1079,10 @@
     "week6_rollout/verify.py": {
       "bytes": 3101,
       "sha256": "219c333ec7951b06507720c05021890e31ee94c4b4693faef49132fa7a6f751e"
+    },
+    "week6_rollout/verify_cleanup.py": {
+      "bytes": 2659,
+      "sha256": "4d7817086e521298c632eac0f5c50b3a8ec42534204d9d9c6806afc6d1256782"
     },
     "week6_rollout/verify_delivery.py": {
       "bytes": 3833,

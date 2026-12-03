@@ -1,0 +1,403 @@
+{
+  "archive_commit": "6cba1a69ae71d5c4d058f9147bfbafa6856a75f5",
+  "compacted": [
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_002_000.npz",
+      "old_sha256": "85abff99512948c169132e8ff3f50279c34eeb7d76002812a9c243a9ca78c9a7",
+      "new_sha256": "ab7a55a44073da3c643c0035e210a262bd4b10f6aa197d23136620d3e6833253",
+      "bytes_freed": 16772467
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_002_023.npz",
+      "old_sha256": "f70ea3e0f93fbd390f951a8176604d2a828146da31ba7ab67199dab28a258c94",
+      "new_sha256": "858963fde9580043ff4b0442adc0f019120fcf5526deecb0d821156b2cd385f4",
+      "bytes_freed": 16770974
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_002_046.npz",
+      "old_sha256": "baa53414acd1b78bec9df9bcb67f9efaf22deff61bb0356d7cd8e0839fc67ac9",
+      "new_sha256": "b9ba6f4c1228c28fb9c3f91e0c40dd4d9c225f6c7efbaf7ea3af81c26aed0d92",
+      "bytes_freed": 16771079
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_004_000.npz",
+      "old_sha256": "ca1d86980193faf88dd49c07f4277703ff41219a6dda10a42bd12341e2ed5817",
+      "new_sha256": "22f9d608a894687cbe8b70d27d4ab27f8666959442fd431696d3aa6a16163df5",
+      "bytes_freed": 16773202
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_004_017.npz",
+      "old_sha256": "109671a819041533615059e11e75342bc9e6e4bdfa951faba4c5538975e6fb2f",
+      "new_sha256": "8a116057600fde09ee2bb71c76c43eb2851197cfb87561b13aa03f1301352a0f",
+      "bytes_freed": 16771957
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_004_035.npz",
+      "old_sha256": "399588b8fa1a22bd6f1595a97960b0dd0ac1e9617bd9e7b4c2e7768ddfee196d",
+      "new_sha256": "cb79b896318fd6552da71c7894c6335f4a8638c3a8d287fb4879cbc00b0a2853",
+      "bytes_freed": 16772068
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_007_000.npz",
+      "old_sha256": "67bad264cb61cc57906d18c571f0a364492d67cf3a49fffbf2f7d8dea30b5efe",
+      "new_sha256": "ba7682ce41fd36213cba734101ab415b8343953298997abc1a3fabb16a5b8902",
+      "bytes_freed": 16772555
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_007_003.npz",
+      "old_sha256": "4c9c4320ce2566dca51dafb1e4e724f106fda3d89095f383df452db7bbb22962",
+      "new_sha256": "455757f8fd1fe3ca3e5440f7ad936b357dfb557f8d5bd9e1499cbf9e75b9fed1",
+      "bytes_freed": 16771872
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_007_007.npz",
+      "old_sha256": "8c1a97957fe999ec60024c5cf29cd8de48fbdb7678d03974490a3f5365d62ae3",
+      "new_sha256": "74031223dea721026770afc901f3a7665cd1cab4d70dfb2bbea2c1242c1f3852",
+      "bytes_freed": 16771436
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_009_000.npz",
+      "old_sha256": "11661050c12cc5deffaee306d8acc134861b800e67118f04a12d7d1f5132ad3c",
+      "new_sha256": "58561b3fba7ea4fed89e351246a926400818976500f57d75ac8bc82f0909f291",
+      "bytes_freed": 16773572
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_009_005.npz",
+      "old_sha256": "f51fc6e44264570f7dc718a456fbdfd5bd8e5574732e338a8727eb1281109693",
+      "new_sha256": "89774a47812dc24cda9c1fb5256d1c50758f55028701c7a50e47f5a3212b2e20",
+      "bytes_freed": 16773465
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_009_011.npz",
+      "old_sha256": "9c1dc7dabab17f8733479b5a820a3045ec57fab80d7de622a9acf8bb75364e16",
+      "new_sha256": "0ff409b6fa6679263180ca77a40771769371a96ef74215dc68726811ff713fd3",
+      "bytes_freed": 16773089
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_012_000.npz",
+      "old_sha256": "12d69c8e666b95f6c06c42dae22de79912fd97bb1a97a887d8313e0f8a32cd27",
+      "new_sha256": "ec1c5fc9d0c558095cbcab1489a15ae1b8dbf416e7ff9e1aeaa182703f987d54",
+      "bytes_freed": 16772041
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_012_026.npz",
+      "old_sha256": "218f4ed453da4cd4e35f298c297c1f51f4683c0fdcbabdf78369f438aabeb9f8",
+      "new_sha256": "8327ce4da6a6973ee5bf139cc861fd5b8e8911c9d141be66c5d1c40f31678079",
+      "bytes_freed": 16773376
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_012_052.npz",
+      "old_sha256": "be0b0cfd91e1cab722c814ea97499876ec68a7e065957bb8cdc22c059c0d6393",
+      "new_sha256": "6832044276ff20467d47f9a84894dc646e216bca22abb36fe6311780c282b87b",
+      "bytes_freed": 16772815
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_013_000.npz",
+      "old_sha256": "2d83940890096f5135affe96dc24e363d4aa2cb705f42cdf2723b0ba0f68f103",
+      "new_sha256": "faea2813a41443f273eac0cfb3c9f28b12c41573c047bbc2d7aedadd319de58e",
+      "bytes_freed": 16776305
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_013_001.npz",
+      "old_sha256": "b78e21c9884b93425df7789fe9f7d06e4c77244d175e067beafdaea30fc989f2",
+      "new_sha256": "86c6f97b642c9d11be74d69fa9ac776a5ff59211b769b9f1c2bd049c00c40973",
+      "bytes_freed": 16776676
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_013_003.npz",
+      "old_sha256": "536a51bdab94da2cd47be567873e724eda95f4bb9d02c907ca648322168d14ed",
+      "new_sha256": "63fdff918abd6f77303e1eecae414862033bdb16a4d0337aa7c06b7316870560",
+      "bytes_freed": 16775918
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_014_000.npz",
+      "old_sha256": "1fab170beafaecc7db27c5fd5fb947cc7d3ba67d2286eba3827f43cbe0ccd8be",
+      "new_sha256": "87bbf337457fcff38e36fbaaff0088eb23205e787e7843351b616270e6ed91d2",
+      "bytes_freed": 16774298
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_014_026.npz",
+      "old_sha256": "c8049df5aee8c476d616b4fc5008628e192fe5f3e14a65fe5009e8b98ab91f35",
+      "new_sha256": "a8bce9e4b55e7477d2938bbaa38fecc1530b0f2a8fd4de100de01f0631e65664",
+      "bytes_freed": 16775272
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_014_052.npz",
+      "old_sha256": "0e132d53ee9d267c65b2040a0e8e5665359ddcb5c3c630956025643ff370243e",
+      "new_sha256": "f68eda1b0ff9a88d178a76a187f33b4ccc4908b896ab38d81bffe7685e5db5b4",
+      "bytes_freed": 16776145
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_015_000.npz",
+      "old_sha256": "9c4c455b36d064d7efe0a1537b5829128fc6470beb7adbc2ad17a5f3efe52214",
+      "new_sha256": "a3c8bb9ccebcce525854b3bd3123b6984828d53a0a8eb30db66fae3c8aff88d9",
+      "bytes_freed": 16776134
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_015_009.npz",
+      "old_sha256": "5005f79cf3fc7ae5814b2d9582ccea168bef43b7f3ece3376b7f7792708f1600",
+      "new_sha256": "a3c20c83514fb16b3476205762ab7660573e97f0c83f296b15040427ea5b2643",
+      "bytes_freed": 16774556
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_015_019.npz",
+      "old_sha256": "58176dc821b43552c680301d32e3dea7e71799be0d74ba64fea669947717fe20",
+      "new_sha256": "62dbe024f255393183c803baa0fb468854f5317e6f4c2ea3423833d96373db7d",
+      "bytes_freed": 16773368
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_018_000.npz",
+      "old_sha256": "bb965d8c36cdf52235d0d2b9cb5a1f48abeb2b288e485f02ab43ead6ca29d61d",
+      "new_sha256": "ee7363fa807f7d7eadd29d5ef554f139c9eeb8f33e8a38f277a0e082328e009d",
+      "bytes_freed": 16772762
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_018_009.npz",
+      "old_sha256": "7ef87245924fd71015abc277fdb4cd4796a0a7bcc36ca3b56ede9598f51d67d4",
+      "new_sha256": "9535747ea14437d8f746790fd6a3f166be1e3e8fe6893587bc7a2258927714d4",
+      "bytes_freed": 16774266
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_018_018.npz",
+      "old_sha256": "844f4f9ae1f67f7ff17ded66af05f3608eacee80372a6b05c873d3ca8ff4a277",
+      "new_sha256": "30680e647c1afeb2231d867e87e14aba7ef96cb62ffc2fadb245841dcd1cc977",
+      "bytes_freed": 16774558
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_020_000.npz",
+      "old_sha256": "6209573a5c8a8c4823512fd5402a6fe0efc01b32a9971b32cc70ad41fb00ed76",
+      "new_sha256": "c8852f12eb38b45390f63feaa94b1c53b18319278a59be04d625898b384deafe",
+      "bytes_freed": 16772463
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_020_020.npz",
+      "old_sha256": "429ef10143c4c7b48948a7bdc2239a941ec04c4568e83d35a3452b382989b0b4",
+      "new_sha256": "26b7149d03f9af5210a37265fe5d15ce8c15afdb95a60486fb50b1e3f98e5e6f",
+      "bytes_freed": 16771592
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/official/val_020_040.npz",
+      "old_sha256": "99ea21f989e738313439fe8e572692aafae2839694c55a5825f2ba8d6d41476b",
+      "new_sha256": "88c6125642ca39819ccf450c37747a07d6e2eb8188bc614e454306f93685f02f",
+      "bytes_freed": 16773066
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_002_000.npz",
+      "old_sha256": "f422f2c3a1be3528309461fc6be743fe4830dae745a1543f6cc76ca73b3a3f31",
+      "new_sha256": "f15820c75c06d46574ade5477eb5e4050a9e8e05579e2e2d61969a0a13fc9cc4",
+      "bytes_freed": 16773214
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_002_023.npz",
+      "old_sha256": "2d341f0bdc3325b46cb130205542e139da9bb2187b3cec8f0d62dc9a66389b37",
+      "new_sha256": "a4d2569ddcec07fb2aaf3784e96243b8cf2e7af914926c1c503cec557b4da303",
+      "bytes_freed": 16771218
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_002_046.npz",
+      "old_sha256": "19b7f8af618224b27c5750f0d7d306480dd2253682dc047516170fb4ecf4a4a5",
+      "new_sha256": "f37af56ea5777d1db5d9627f38f7612768926f0ec51a92ead5d687e1d4d860fd",
+      "bytes_freed": 16771529
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_004_000.npz",
+      "old_sha256": "1fd5faaa115a1580020a346dfd5ae9ef6d35e56035e27029c1cdbf774005627f",
+      "new_sha256": "c884d4c4d7e1041cbcef442f1421272396ba6e4b17f93b8746a6077f01104675",
+      "bytes_freed": 16771742
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_004_017.npz",
+      "old_sha256": "464582dc8263366a8d3a5584a30647109f48594fd11e331e6d49836e0eeada98",
+      "new_sha256": "8b911e6545f01489d7a6e095ef7b38507c05fb0490c49edb7d509ac04c874cbd",
+      "bytes_freed": 16771763
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_004_035.npz",
+      "old_sha256": "1ab879bbf5703aa296b67d614a3a7695486d9bf3588f2a44ed7978e6c360194b",
+      "new_sha256": "e9997eb40e51cfe2133df8d4d537b8f4e3abb32194739e818dd62727b1cf93d6",
+      "bytes_freed": 16772272
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_007_000.npz",
+      "old_sha256": "2dc567879823af5556d804a5d5dc192ab6e287a9473594c48c061571ddd5a609",
+      "new_sha256": "776dfa36091930e8bc51e9280a48fd6998572d6ee30854cdc5745a5610537ede",
+      "bytes_freed": 16772188
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_007_003.npz",
+      "old_sha256": "318a5a28dc97cca14237ed0f08d0dca70bb68bb04759c1965f0f8d708154942a",
+      "new_sha256": "b34a7292151dc8511b433a055f465c4df1b180527d0cef19e37527d2ab30b18a",
+      "bytes_freed": 16772354
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_007_007.npz",
+      "old_sha256": "412b5594cdbf9c7c3e6f7bc360ddfbbf459af316bade34efbeca55f3dc74888e",
+      "new_sha256": "153e0ff9d966628669b7cf5dcba4c16b1511652e8e2d305d3bb64b7f31bf213b",
+      "bytes_freed": 16771976
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_009_000.npz",
+      "old_sha256": "7e0da117d13d7b4ddbc4b6c9a5eb65202ae104b28cbe0502cdd353db9f82a71f",
+      "new_sha256": "0f66fb7804fb521fd7556939cee1ab640301053bb37f63a5d6a0c8d9fc462392",
+      "bytes_freed": 16773384
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_009_005.npz",
+      "old_sha256": "7c9eb6ea5329a831d1fcf09a37d39f9f29085b993fe39efe6039301f174c401e",
+      "new_sha256": "4e05a833accaecba577b0b16735bde3f15eb75a6e02d2d3e8d379694f1bd0cbc",
+      "bytes_freed": 16773010
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_009_011.npz",
+      "old_sha256": "42dc6912ee4756ea94ea57261863fc7828f90c049d8fb5feef1f2dde9a3db722",
+      "new_sha256": "c8e79072419a24e21005ad3d62e30689243185eca38ce81f4961bf5c89769bff",
+      "bytes_freed": 16772808
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_012_000.npz",
+      "old_sha256": "e0860c3c0b42c408b089cdb36f2ca3cd05cf0c82408da1f3f157870fcbe83e34",
+      "new_sha256": "ed951e607a85bcae69c9cf9bfda9624ff2ba664cbddf2aa57b3cbe0e492c52f5",
+      "bytes_freed": 16771265
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_012_026.npz",
+      "old_sha256": "121d37a9f30785c116bca86f358bf062795179ddd11f87b552bbd374330a9252",
+      "new_sha256": "c6b505605b84cd564ea853b7552d0e14ea5b4d4f48fec8c971e9c370615d6bae",
+      "bytes_freed": 16772861
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_012_052.npz",
+      "old_sha256": "f54254b4967938b940b49b79cb4f30b672679088fa3e8b9c9e13795450c5d7ce",
+      "new_sha256": "938bd765caf0e60ca4dd92866537a0b1bc1b15b294dcc43a7d1b95d08addf1b8",
+      "bytes_freed": 16772979
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_013_000.npz",
+      "old_sha256": "11064879274af0a4d91190219f1fd136f872831fa36af187dedf61b8cd08a3ca",
+      "new_sha256": "51166ba456ce997c3628c56ed474044af5f31c9f7133aba4cca8f257dd612db6",
+      "bytes_freed": 16775382
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_013_001.npz",
+      "old_sha256": "4b3cfb93fdd422950dbd5e75fd446ff787ff972e77c1e2c3464e4a98a0ecb29f",
+      "new_sha256": "df5177d3c8f577aad3fd58570d1de166608a3de30c2bb0666c855f7589ad8374",
+      "bytes_freed": 16775534
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_013_003.npz",
+      "old_sha256": "2787d69c9f439825efcb51c85f3be2a2d3105d86bd1e6e179364c98329097d3d",
+      "new_sha256": "77b2456cfe84cfd6061994243b76fb96414d43f6e2c136a5d0e77f6ea551539d",
+      "bytes_freed": 16776151
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_014_000.npz",
+      "old_sha256": "f736d43c23d6a197ed19fc9080bfbd054f0c6a36d1c078b7eb2c236c99fc44be",
+      "new_sha256": "c5fc03d2d9d3e2ea3aace9cb3d54a93d285511c44105eb11e7ae98286d21a95d",
+      "bytes_freed": 16773590
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_014_026.npz",
+      "old_sha256": "09aa8ac5168e00d2ff5d8f18290c76b77a64bf3e0f0fc1c27ef5e43c6319400b",
+      "new_sha256": "0b6b32e7644e45127d53628803f6c0f709553ba9ce214896786655d0a0f861da",
+      "bytes_freed": 16773163
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_014_052.npz",
+      "old_sha256": "693158c827c9810a935817d6b74b9560161c767d2790e849e88bfcb1530f6e8d",
+      "new_sha256": "3f053cc9a0c1ac9c4df312bad3da8825b1cd503598217e41f2dece8b78a935e3",
+      "bytes_freed": 16774349
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_015_000.npz",
+      "old_sha256": "1f334331f145986a27a50867f65641b695d9d11b5814528d40106973bbac00c6",
+      "new_sha256": "80d228c4c001752f32ef3aca47daa174244509c4b21217945b627a2e0b79ab33",
+      "bytes_freed": 16775120
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_015_009.npz",
+      "old_sha256": "d933a9b934c9fbcdf2c96c3420d3b78201682c387a5a05a949d5c84806768eaf",
+      "new_sha256": "ff7d918365bc8f346d0b7cc9873b927044fe808ed276ed218d2a7ab3bc7d9120",
+      "bytes_freed": 16774584
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_015_019.npz",
+      "old_sha256": "1ac05b905f2274b4f63105e87b9216afe37d0d6ee4c25e7d7f634063d3ee6b94",
+      "new_sha256": "94c6233bfe03e10847b14fd0b2bb6f111ce8d735c9348ba2099913362a83609e",
+      "bytes_freed": 16772957
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_018_000.npz",
+      "old_sha256": "3b6f654ba805a6434014dd77056df3953c70ec4a62a19f7dfacb1058b181ead5",
+      "new_sha256": "5f601ce8be74a5640153a01639788306c29f0faa36f7370dc5a2046b09418afe",
+      "bytes_freed": 16772973
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_018_009.npz",
+      "old_sha256": "a9fe50630e97b90f01671bb5bf255fc599207f9bc5e79623c9ff2017d6e04d6c",
+      "new_sha256": "54c4e2c857f93170d64f060090347affe07d1f49ed47aafa2d7e64044994223c",
+      "bytes_freed": 16774160
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_018_018.npz",
+      "old_sha256": "8744e3f1e8af51f9fb8f839d6bf49909133110912ce93e2544f01f6fe9b461eb",
+      "new_sha256": "4f9c901066dc1d556cac7eb0ad30d76f7cf9d014d5c5b3d736253ab7de7f9ac9",
+      "bytes_freed": 16774015
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_020_000.npz",
+      "old_sha256": "4321cf42fc53b5df4f48ca18bcb1bd6e30e7224a5ab5621f8eaf54cf41b58af0",
+      "new_sha256": "a7182503efc77c4b1cd2294a9a3690604c17c0a71a77fdbe467e3c7e0a9a7e5e",
+      "bytes_freed": 16774015
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_020_020.npz",
+      "old_sha256": "85452cdca26275905768406e3556543a345491cf338a9e18013f2325c60ad46c",
+      "new_sha256": "cee4ce23a1c9ca72365807b8df168cc8edd1d97188d6a190d42eda9f6861a992",
+      "bytes_freed": 16772619
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/extraction_v1/dino/trained/val_020_040.npz",
+      "old_sha256": "964ad967b9f768398c3f5a7c832fc9d13b295ab78af5a17543e77b3f7da4f60a",
+      "new_sha256": "441e51ea5cb6ff936a91760789ae988778a7166c2d882cca137152393770cdd5",
+      "bytes_freed": 16772871
+    }
+  ],
+  "removed": [
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/dino_smoke_v1/official_002.npz",
+      "sha256": "e50b737cc0457f9452eb6ceaf374901f6314dc9728bdab403249bef80ceee31b",
+      "bytes": 16778905
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/dino_smoke_v1/official_004.npz",
+      "sha256": "d4406987d491931d08ea342b393f078ce13d2a87d0d7f20fad06adfabbfc3e97",
+      "bytes": 16779689
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/dino_smoke_v1/trained_002.npz",
+      "sha256": "ba4930715bf60580bb534a79483cd1f45102f92ca2fd04bbc8ecdbd2638515a1",
+      "bytes": 16779649
+    },
+    {
+      "path": "/autodl-fs/data/data/IN-WM/runs/week6_rollout/dino_smoke_v1/trained_004.npz",
+      "sha256": "11a9c2c50f961d580fc832d79c45b947f2ad5818ebe2f8b72a654d7e01e4551b",
+      "bytes": 16778226
+    }
+  ],
+  "bytes_freed": 1073515862,
+  "post_cleanup_metric_reproduction": {
+    "rollout_horizon.csv": {
+      "rows": 288,
+      "max_absolute_numeric_difference": 0
+    },
+    "probe_metrics.csv": {
+      "rows": 16,
+      "max_absolute_numeric_difference": 0
+    },
+    "rollout_per_window.csv": {
+      "rows": 8640,
+      "max_absolute_numeric_difference": 0
+    }
+  },
+  "retained": "All world-model weights/data/W5 trajectories, W6 pooled features, every-step metrics, native configs, probes, physical trajectories, contact records, figures and historical tensor checks."
+}
