@@ -1,0 +1,444 @@
+{
+  "schema_version": 2,
+  "manifest": {
+    "schema_version": 1,
+    "split": "smoke",
+    "selection_seed": 20261201,
+    "source_split": "pusht_noise/val",
+    "source_lengths_sha256": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f",
+    "episode_ids_reserved": [
+      12,
+      13,
+      16,
+      8,
+      9,
+      10,
+      18
+    ],
+    "num_unique_episodes": 7,
+    "cases": [
+      {
+        "case_id": "smoke_000",
+        "episode_id": 18,
+        "start_offset": 85,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261201,
+        "planner_seed": 20271201
+      },
+      {
+        "case_id": "smoke_001",
+        "episode_id": 18,
+        "start_offset": 39,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261202,
+        "planner_seed": 20271202
+      },
+      {
+        "case_id": "smoke_002",
+        "episode_id": 16,
+        "start_offset": 23,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261203,
+        "planner_seed": 20271203
+      },
+      {
+        "case_id": "smoke_003",
+        "episode_id": 9,
+        "start_offset": 29,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261204,
+        "planner_seed": 20271204
+      },
+      {
+        "case_id": "smoke_004",
+        "episode_id": 10,
+        "start_offset": 2,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261205,
+        "planner_seed": 20271205
+      },
+      {
+        "case_id": "smoke_005",
+        "episode_id": 18,
+        "start_offset": 100,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261206,
+        "planner_seed": 20271206
+      },
+      {
+        "case_id": "smoke_006",
+        "episode_id": 18,
+        "start_offset": 66,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261207,
+        "planner_seed": 20271207
+      },
+      {
+        "case_id": "smoke_007",
+        "episode_id": 18,
+        "start_offset": 73,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261208,
+        "planner_seed": 20271208
+      },
+      {
+        "case_id": "smoke_008",
+        "episode_id": 12,
+        "start_offset": 108,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261209,
+        "planner_seed": 20271209
+      },
+      {
+        "case_id": "smoke_009",
+        "episode_id": 10,
+        "start_offset": 47,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261210,
+        "planner_seed": 20271210
+      },
+      {
+        "case_id": "smoke_010",
+        "episode_id": 8,
+        "start_offset": 65,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261211,
+        "planner_seed": 20271211
+      },
+      {
+        "case_id": "smoke_011",
+        "episode_id": 18,
+        "start_offset": 36,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261212,
+        "planner_seed": 20271212
+      },
+      {
+        "case_id": "smoke_012",
+        "episode_id": 9,
+        "start_offset": 75,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261213,
+        "planner_seed": 20271213
+      },
+      {
+        "case_id": "smoke_013",
+        "episode_id": 12,
+        "start_offset": 28,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261214,
+        "planner_seed": 20271214
+      },
+      {
+        "case_id": "smoke_014",
+        "episode_id": 16,
+        "start_offset": 37,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261215,
+        "planner_seed": 20271215
+      },
+      {
+        "case_id": "smoke_015",
+        "episode_id": 8,
+        "start_offset": 11,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261216,
+        "planner_seed": 20271216
+      },
+      {
+        "case_id": "smoke_016",
+        "episode_id": 13,
+        "start_offset": 44,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261217,
+        "planner_seed": 20271217
+      },
+      {
+        "case_id": "smoke_017",
+        "episode_id": 9,
+        "start_offset": 59,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261218,
+        "planner_seed": 20271218
+      },
+      {
+        "case_id": "smoke_018",
+        "episode_id": 12,
+        "start_offset": 35,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261219,
+        "planner_seed": 20271219
+      },
+      {
+        "case_id": "smoke_019",
+        "episode_id": 9,
+        "start_offset": 34,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261220,
+        "planner_seed": 20271220
+      }
+    ],
+    "limitations": "Cases from the same episode are dependent; only seven source episodes reserved for this split. Goal is reconstructed by replay of the recorded 25-step action sequence. Simulator/version must be pinned and reconstruction verified."
+  },
+  "selected_cases": [
+    {
+      "case_id": "smoke_000",
+      "episode_id": 18,
+      "start_offset": 85,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261201,
+      "planner_seed": 20271201
+    }
+  ],
+  "base_config": {
+    "nodes": 1,
+    "tasks_per_node": 8,
+    "cpus_per_task": 16,
+    "mem_per_gpu": "210G",
+    "copy_code": false,
+    "folder": "${JEPAWM_LOGS}/pt_sweep/pt_4f_fsk5_ask1_r224_vjtranoaug_predAdaLN_ftprop_depth6_repro_2roll_save",
+    "tag": "week3_single_episode_image_decoder_no_state_decoder",
+    "eval_name": "simu_env_planning",
+    "meta": {
+      "quick_debug": false,
+      "seed": 1,
+      "eval_episodes": 1
+    },
+    "distributed": {
+      "distribute_multitask_eval": true,
+      "local_rng_samplers": true,
+      "seed_shift": "horizon_1000"
+    },
+    "logging": {
+      "exp_name": "gc_zeroshot_dist",
+      "save_csv": true,
+      "tqdm_silent": false,
+      "optional_plots": true
+    },
+    "model_kwargs": {
+      "module_name": "app.vjepa_wm.modelcustom.simu_env_planning.vit_enc_preds",
+      "checkpoint": "/autodl-fs/data/data/IN-WM/runs/week3/jepa/pt_jepa-wm.pth.tar",
+      "pretrain_kwargs": {
+        "grid_size": 16,
+        "tubelet_size_enc": 1,
+        "use_activation_checkpointing": false,
+        "action_conditioning": "token",
+        "proprio_encoding": "feature",
+        "num_frames_pred": 4,
+        "visual_encoder": {
+          "enc_type": "dino",
+          "enc_version": "dinov2_vits14",
+          "pretrain_enc_path": null,
+          "pretrain_enc_ckpt_key": "target_encoder",
+          "embed_dim": 384,
+          "enc_use_rope": null,
+          "enc_name": null,
+          "use_sdpa_enc": null,
+          "num_frames_enc": null
+        },
+        "action_encoder": {
+          "action_tokens": 1,
+          "action_emb_dim": 0,
+          "act_mlp": false,
+          "action_encoder_inpred": true
+        },
+        "proprio_encoder": {
+          "proprio_tokens": 0,
+          "proprio_emb_dim": 16,
+          "prop_mlp": false,
+          "proprio_encoder_inpred": false
+        },
+        "predictor": {
+          "tubelet_size": 1,
+          "pred_num_heads": 16,
+          "pred_depth": 6,
+          "pred_embed_dim": 384,
+          "pred_use_extrinsics": false,
+          "pred_type": "AdaLN",
+          "act_pred_projector": false,
+          "uniform_power": true,
+          "use_SiLU": false,
+          "use_rope": true
+        },
+        "wm_encoding": {
+          "batchify_video": true,
+          "dup_image": false,
+          "normalize_reps": false
+        },
+        "rollout_cfg": {
+          "rollout_steps": 2,
+          "train_rollout_prefixes": "random",
+          "rollout_stop_gradient": true,
+          "ctxt_window_train_rollout": 3,
+          "do_parallel_rollout": false,
+          "do_sequential_rollout": true,
+          "prepend_gt": false,
+          "sampling_scheduler": {
+            "type": "linear",
+            "start": 0.0,
+            "end": 0.0
+          }
+        },
+        "attn": {
+          "local_window_time": 3,
+          "local_window_h": -1,
+          "local_window_w": -1
+        },
+        "heads_cfg": {
+          "architectures": {
+            "image_head": {
+              "kind": "vit",
+              "config": {
+                "patch_size": 8,
+                "in_chans": 3,
+                "img_size": [
+                  224,
+                  224
+                ],
+                "embed_dim": 384,
+                "decoder_embed_dim": 1024,
+                "depth": 24,
+                "num_heads": 16,
+                "mlp_ratio": 4.0,
+                "num_views": 1,
+                "use_activation_checkpointing": false
+              }
+            }
+          },
+          "pretrain_dec_path": {
+            "image_head": "https://dl.fbaipublicfiles.com/jepa-wms/vm2m_lpips_dv2vits_vitldec_224_INet.pth.tar"
+          }
+        }
+      },
+      "data": {
+        "dataset_type": "custom",
+        "datasets": [
+          "PushT"
+        ],
+        "datasets_weights": null,
+        "seed": 234,
+        "img_size": 224,
+        "validation": {
+          "val_datasets": [],
+          "val_datasets_1": null,
+          "num_frames_val": 8,
+          "val_dataset_batch_size": 4,
+          "val_dataset_drop_last": false,
+          "val_dataset_fpcs": [
+            8
+          ],
+          "val_dataset_camera_views": null,
+          "val_viz_rank0_loader": false
+        },
+        "loader": {
+          "batch_size": 8,
+          "num_workers": 16,
+          "pin_mem": true,
+          "persistent_workers": true
+        },
+        "custom": {
+          "split_ratio": 0.9,
+          "frameskip": 5,
+          "action_skip": 1,
+          "state_skip": 1,
+          "normalize_action": true,
+          "traj_subset": true,
+          "filter_first_episodes": null,
+          "filter_tasks": null,
+          "num_hist": 3,
+          "num_pred": 1,
+          "with_reward": false,
+          "custom_teleop_dset": null
+        },
+        "droid": {
+          "camera_frame": false,
+          "camera_views": [
+            2
+          ],
+          "droid_to_rcasa_action_format": 1,
+          "rcasa_to_droid_action_format": false,
+          "fps": 4,
+          "dataset_fpcs": [
+            8
+          ],
+          "mpk_manifest_patterns": []
+        }
+      },
+      "data_aug": {
+        "auto_augment": false,
+        "random_horizontal_flip": false,
+        "motion_shift": false,
+        "random_resize_aspect_ratio": [
+          1.0,
+          1.0
+        ],
+        "random_resize_scale": [
+          1.777,
+          1.777
+        ],
+        "reprob": 0.0,
+        "normalize": [
+          [
+            0.485,
+            0.456,
+            0.406
+          ],
+          [
+            0.229,
+            0.224,
+            0.225
+          ]
+        ]
+      },
+      "wrapper_kwargs": {
+        "ctxt_window": 2
+      }
+    },
+    "task_specification": {
+      "task": "pusht-base",
+      "obs": "rgb_state",
+      "obs_concat_channels": false,
+      "goal_source": "dset",
+      "succ_def": "simu",
+      "done_at_succ": false,
+      "goal_H": 6,
+      "num_frames": 1,
+      "num_proprios": 1,
+      "img_size": 224,
+      "env": {
+        "with_target": true,
+        "with_velocity": true,
+        "freeze_rand_vec": false
+      }
+    },
+    "planner": {
+      "planner_name": "cem",
+      "iterations": 30,
+      "num_samples": 300,
+      "num_elites": 10,
+      "horizon": 6,
+      "var_scale": 1.0,
+      "num_act_stepped": 6,
+      "repeat_actskip": false,
+      "decode_each_iteration": true,
+      "distribute_planner": false,
+      "planning_objective": {
+        "objective_type": "L2",
+        "sum_all_diffs": false,
+        "alpha": 0.1
+      }
+    }
+  },
+  "checkpoint": "/autodl-fs/data/data/IN-WM/runs/week3/jepa/pt_jepa-wm.pth.tar",
+  "checkpoint_sha256": "9beca3eafe0739c3b3adb5d734fa435ccbda0fea8a65d53d4cccec176aaaa0eb",
+  "protocol": "jepa_taskaligned_goal25_budget75_nativeplanner",
+  "checkpoint_source": "official-pretrained",
+  "training_data_comparability": "different-training-data",
+  "differences_from_week3": [
+    "fixed_source_cases_and_seeds",
+    "goal_H_6_to_5",
+    "execution_budget_30_to_75_basic_control_steps"
+  ],
+  "comparison_limit": "Task-level reference only. Native H6/topk10/replan6/no-success-stop/decoder differ from DINO. Reset/goal equivalence must be verified after execution.",
+  "git_commit": "13cf1d9c7e476f53c17714d2e0f1dc239a883ce0"
+}

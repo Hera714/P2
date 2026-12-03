@@ -1,0 +1,30 @@
+{
+  "protocol": "lewm_native_algorithms_single_case_seeded_v1",
+  "status": "completed_W5_scope_2026-12-03",
+  "entry": "week5_lewm/run.py",
+  "models": [
+    "w4_pair_v1/official",
+    "w4_pair_v1/trained"
+  ],
+  "case_source": "week5_lewm/manifests/{smoke,validation,formal}.json",
+  "source_role": "training_source_eval_not_heldout_generalization",
+  "evaluation_sizes": {
+    "smoke": 20,
+    "validation": 50,
+    "formal": 100
+  },
+  "source_grouping": "one_window_per_distinct_episode; disjoint_across_eval_splits; excludes_W4_sources",
+  "goal_offset_steps": 25,
+  "eval_budget": 50,
+  "world_max_episode_steps": 100,
+  "cem_samples": 300,
+  "cem_topk": 30,
+  "cem_iterations": 30,
+  "plan_horizon": 5,
+  "receding_horizon": 5,
+  "action_block": 5,
+  "policy_history_len": 1,
+  "native_preprocessing": true,
+  "video": false,
+  "notes": "Single case execution gives per-episode timing/flags/trajectories. Do not merge with W4 parallel-run metrics; raw actual reset and goal compared across checkpoints."
+}

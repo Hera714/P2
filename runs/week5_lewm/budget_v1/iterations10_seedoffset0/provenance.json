@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "split": "validation",
+  "protocol": "lewm_native_algorithms_single_case_seeded_v1",
+  "cases": [
+    {
+      "case_id": "lewm_validation_000",
+      "episode_id": 17624,
+      "start_step": 24,
+      "row_index": 2213871,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424220,
+      "planner_sample_seed": 62,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_001",
+      "episode_id": 12475,
+      "start_step": 54,
+      "row_index": 1564315,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424221,
+      "planner_sample_seed": 63,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_002",
+      "episode_id": 9092,
+      "start_step": 54,
+      "row_index": 1121883,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424222,
+      "planner_sample_seed": 64,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_003",
+      "episode_id": 9333,
+      "start_step": 3,
+      "row_index": 1148159,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424223,
+      "planner_sample_seed": 65,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_004",
+      "episode_id": 17245,
+      "start_step": 45,
+      "row_index": 2161906,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424224,
+      "planner_sample_seed": 66,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_005",
+      "episode_id": 8744,
+      "start_step": 21,
+      "row_index": 1080410,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424225,
+      "planner_sample_seed": 67,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_006",
+      "episode_id": 5713,
+      "start_step": 26,
+      "row_index": 714086,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424226,
+      "planner_sample_seed": 68,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_007",
+      "episode_id": 17391,
+      "start_step": 68,
+      "row_index": 2187747,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424227,
+      "planner_sample_seed": 69,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_008",
+      "episode_id": 1676,
+      "start_step": 66,
+      "row_index": 206751,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424228,
+      "planner_sample_seed": 70,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_009",
+      "episode_id": 4825,
+      "start_step": 40,
+      "row_index": 596879,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424229,
+      "planner_sample_seed": 71,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_010",
+      "episode_id": 17439,
+      "start_step": 2,
+      "row_index": 2192577,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424230,
+      "planner_sample_seed": 72,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_011",
+      "episode_id": 9569,
+      "start_step": 26,
+      "row_index": 1172231,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424231,
+      "planner_sample_seed": 73,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_012",
+      "episode_id": 12889,
+      "start_step": 59,
+      "row_index": 1618718,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424232,
+      "planner_sample_seed": 74,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_013",
+      "episode_id": 18288,
+      "start_step": 40,
+      "row_index": 2298012,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424233,
+      "planner_sample_seed": 75,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_014",
+      "episode_id": 4051,
+      "start_step": 3,
+      "row_index": 505307,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424234,
+      "planner_sample_seed": 76,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_015",
+      "episode_id": 11778,
+      "start_step": 16,
+      "row_index": 1475700,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424235,
+      "planner_sample_seed": 77,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_016",
+      "episode_id": 6979,
+      "start_step": 75,
+      "row_index": 867402,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424236,
+      "planner_sample_seed": 78,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_017",
+      "episode_id": 6270,
+      "start_step": 36,
+      "row_index": 787477,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424237,
+      "planner_sample_seed": 79,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_018",
+      "episode_id": 14706,
+      "start_step": 50,
+      "row_index": 1857866,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424238,
+      "planner_sample_seed": 80,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_validation_019",
+      "episode_id": 1577,
+      "start_step": 60,
+      "row_index": 193182,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424239,
+      "planner_sample_seed": 81,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    }
+  ],
+  "source_manifest_sha256": "e622347b69f9395543beecb5c32b1664c60de01532694e88e55424e7929c3f41",
+  "models": {
+    "official": {
+      "policy": "w4_pair_v1/official",
+      "weights_sha256": "184a65ad57f731814ae9798aab20c9b3a686a5aaad4f17a17486ca262b151ac4",
+      "config_sha256": "2564086e961e7b5c7c04dffc451091115b389a590645ff19653c64fd0bc16e09",
+      "parameter_count": 18034478,
+      "parameter_dtype": "torch.float32",
+      "input_pixels": [
+        224,
+        224
+      ],
+      "token_contract": "ViT-tiny patch14 encoder, CLS state embedding; architecture details in native config and config.json"
+    },
+    "trained": {
+      "policy": "w4_pair_v1/trained",
+      "weights_sha256": "fe464be68cf3b4507233e0e2f69066259321c195b09ceba2c58854518aae1b4e",
+      "config_sha256": "b3e53c5a848356632bb6738a731bf0b2386fb91f6f73c4efd67ed14d32afaa64",
+      "parameter_count": 18034478,
+      "parameter_dtype": "torch.float32",
+      "input_pixels": [
+        224,
+        224
+      ],
+      "token_contract": "ViT-tiny patch14 encoder, CLS state embedding; architecture details in native config and config.json"
+    }
+  },
+  "differences_from_w4": [
+    "one_environment_per_case",
+    "explicit_environment_seed",
+    "independent_planner_seed_per_case",
+    "video_disabled_for_measurement"
+  ],
+  "cem_iterations": 10,
+  "planner_seed_offset": 0,
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "gpu_total_memory_bytes": 33796456448,
+    "torch": "2.14.1+cu130",
+    "timing_scope": "CUDA-synchronized native CEM.solve; excludes policy preprocessing, environment and model loading"
+  }
+}

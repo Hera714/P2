@@ -1,0 +1,117 @@
+[
+  {
+    "run": "runs/week5_lewm/serial_v1/smoke",
+    "count": 40,
+    "episodes_sha256": "49517cee4388a3a1cade1ee51d299e4fea5195222b0a5c44868dd1d534278376"
+  },
+  {
+    "run": "runs/week5_lewm/serial_v1/validation",
+    "count": 100,
+    "episodes_sha256": "f7a3f9893e50ef2b0d3604f8d0898e9294da7253bdad133db1356e74774e52ab"
+  },
+  {
+    "run": "runs/week5_lewm/serial_v1/formal",
+    "count": 200,
+    "episodes_sha256": "34d39540035b1d971c266af85a5c2a848b1385fc042380e5b25994bac5e1d6ae"
+  },
+  {
+    "run": "runs/week5_dino/budget_v2_v1/iterations10_seedoffset0",
+    "count": 40,
+    "episodes_sha256": "348030b12d5761d372b85d23c16333c26ff7d6af11a2d0bc0b9a99de49b4082d"
+  },
+  {
+    "run": "runs/week5_dino/budget_v2_v1/iterations10_seedoffset100000",
+    "count": 40,
+    "episodes_sha256": "faeb1151b22acb24ffb0ba605461aefecdc9637c52c81dfa371150a134ad8d7a"
+  },
+  {
+    "run": "runs/week5_dino/budget_v2_v1/iterations10_seedoffset200000",
+    "count": 40,
+    "episodes_sha256": "f305409ab6ab99bfa882841235abc54bca83a3e514047aa84fe3afab99f02944"
+  },
+  {
+    "run": "runs/week5_dino/budget_v2_v1/iterations30_seedoffset0",
+    "count": 40,
+    "episodes_sha256": "e3ecc8fd3412088bd0bfa5c7d6fd68b7f5a902119fbec7a5200a85a3c23580a5"
+  },
+  {
+    "run": "runs/week5_dino/budget_v2_v1/iterations30_seedoffset100000",
+    "count": 40,
+    "episodes_sha256": "1aebe7d26bde14a9b6349cd5824016a36a25ee17fdcd7af924646cb1856dbc51"
+  },
+  {
+    "run": "runs/week5_dino/budget_v2_v1/iterations30_seedoffset200000",
+    "count": 40,
+    "episodes_sha256": "f8c6cb98b5903a0327540ce7ad2f0388239244a746227f8d51963f79c50845e1"
+  },
+  {
+    "run": "runs/week5_dino/budget_v2_v1/iterations60_seedoffset0",
+    "count": 40,
+    "episodes_sha256": "e6b7273ce40cb6e69e5c4ba5a5df01562a1863b67ec66ffe5b74a9ca793b0843"
+  },
+  {
+    "run": "runs/week5_dino/budget_v2_v1/iterations60_seedoffset100000",
+    "count": 40,
+    "episodes_sha256": "46debb000b38279f5cc89ebf96c38d0923155307215e92745ad409858bce2a2a"
+  },
+  {
+    "run": "runs/week5_dino/budget_v2_v1/iterations60_seedoffset200000",
+    "count": 40,
+    "episodes_sha256": "775bd96d9b24860e9776569c15de5245ab3b731f586ffcefb0604e2b1f163ec5"
+  },
+  {
+    "run": "runs/week5_lewm/budget_v1/iterations10_seedoffset0",
+    "count": 40,
+    "episodes_sha256": "e20d8d65842493a18ded91a267df7da95cd5d366a0f2b73bff978fe4eeab284f"
+  },
+  {
+    "run": "runs/week5_lewm/budget_v1/iterations10_seedoffset100000",
+    "count": 40,
+    "episodes_sha256": "33b18b28501c6e2887a7b784383e1eaa174e94c8f2ad0bfa593d56c4cf873e1b"
+  },
+  {
+    "run": "runs/week5_lewm/budget_v1/iterations10_seedoffset200000",
+    "count": 40,
+    "episodes_sha256": "9f50bb392d9776fb7e05ddbe7929f98af631408e6be0ab3c2beceb4a5cd8886b"
+  },
+  {
+    "run": "runs/week5_lewm/budget_v1/iterations30_seedoffset0",
+    "count": 40,
+    "episodes_sha256": "274989dee1259fb0fcac4d6189634eadabf5da64ec6d2cf429348e05654a5c75"
+  },
+  {
+    "run": "runs/week5_lewm/budget_v1/iterations30_seedoffset100000",
+    "count": 40,
+    "episodes_sha256": "292c0fa82188292fd31e7f48247d978648dadee694470f580c6496f0157f16c6"
+  },
+  {
+    "run": "runs/week5_lewm/budget_v1/iterations30_seedoffset200000",
+    "count": 40,
+    "episodes_sha256": "230e9eda33f288fd24935e8dddc5bc54fe173d4e496c4dab89f80c86380dbb0d"
+  },
+  {
+    "run": "runs/week5_lewm/budget_v1/iterations60_seedoffset0",
+    "count": 40,
+    "episodes_sha256": "b49a7139ff09a34f81679aebb7ad56e8aa465850db9ba747c0fe0ed3a00e230b"
+  },
+  {
+    "run": "runs/week5_lewm/budget_v1/iterations60_seedoffset100000",
+    "count": 40,
+    "episodes_sha256": "08f40a2f89a8b8841f2a42070e1b87717d7e2e12af6005e006ee3c805cb776b2"
+  },
+  {
+    "run": "runs/week5_lewm/budget_v1/iterations60_seedoffset200000",
+    "count": 40,
+    "episodes_sha256": "f388d37981e980c8642a8cbde3feb1e7c2abdf5aba301cd548c4801c9ee10f04"
+  },
+  {
+    "run": "runs/week5_lewm/common_smoke20_v1",
+    "count": 40,
+    "episodes_sha256": "d9f77dd9d08a36505364547fae0c7e8a92b4759d32f39e0a3b63a704aaa942db"
+  },
+  {
+    "run": "runs/week5_jepa/smoke_reference_v1",
+    "count": 20,
+    "episodes_sha256": "e83875514af091b7b823a8feac5609fc6c740b0acc1e09b153d24930ce05e12d"
+  }
+]

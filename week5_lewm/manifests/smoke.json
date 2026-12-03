@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "split": "smoke",
+  "cases": [
+    {
+      "case_id": "lewm_smoke_000",
+      "episode_id": 4988,
+      "start_step": 13,
+      "row_index": 621375,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424200,
+      "planner_sample_seed": 42,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_001",
+      "episode_id": 6164,
+      "start_step": 7,
+      "row_index": 772878,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424201,
+      "planner_sample_seed": 43,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_002",
+      "episode_id": 2812,
+      "start_step": 53,
+      "row_index": 326634,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424202,
+      "planner_sample_seed": 44,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_003",
+      "episode_id": 1087,
+      "start_step": 16,
+      "row_index": 134568,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424203,
+      "planner_sample_seed": 45,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_004",
+      "episode_id": 9413,
+      "start_step": 35,
+      "row_index": 1154831,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424204,
+      "planner_sample_seed": 46,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_005",
+      "episode_id": 14859,
+      "start_step": 31,
+      "row_index": 1872995,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424205,
+      "planner_sample_seed": 47,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_006",
+      "episode_id": 7728,
+      "start_step": 18,
+      "row_index": 958514,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424206,
+      "planner_sample_seed": 48,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_007",
+      "episode_id": 17521,
+      "start_step": 0,
+      "row_index": 2201035,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424207,
+      "planner_sample_seed": 49,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_008",
+      "episode_id": 11845,
+      "start_step": 24,
+      "row_index": 1482459,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424208,
+      "planner_sample_seed": 50,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_009",
+      "episode_id": 15975,
+      "start_step": 82,
+      "row_index": 1997858,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424209,
+      "planner_sample_seed": 51,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_010",
+      "episode_id": 11818,
+      "start_step": 32,
+      "row_index": 1480658,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424210,
+      "planner_sample_seed": 52,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_011",
+      "episode_id": 4273,
+      "start_step": 43,
+      "row_index": 530209,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424211,
+      "planner_sample_seed": 53,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_012",
+      "episode_id": 15333,
+      "start_step": 11,
+      "row_index": 1925551,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424212,
+      "planner_sample_seed": 54,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_013",
+      "episode_id": 6509,
+      "start_step": 60,
+      "row_index": 811063,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424213,
+      "planner_sample_seed": 55,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_014",
+      "episode_id": 18204,
+      "start_step": 52,
+      "row_index": 2289645,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424214,
+      "planner_sample_seed": 56,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_015",
+      "episode_id": 3555,
+      "start_step": 35,
+      "row_index": 433643,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424215,
+      "planner_sample_seed": 57,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_016",
+      "episode_id": 3067,
+      "start_step": 45,
+      "row_index": 372404,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424216,
+      "planner_sample_seed": 58,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_017",
+      "episode_id": 14199,
+      "start_step": 117,
+      "row_index": 1789625,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424217,
+      "planner_sample_seed": 59,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_018",
+      "episode_id": 12783,
+      "start_step": 92,
+      "row_index": 1603445,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424218,
+      "planner_sample_seed": 60,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    },
+    {
+      "case_id": "lewm_smoke_019",
+      "episode_id": 17996,
+      "start_step": 61,
+      "row_index": 2270224,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424219,
+      "planner_sample_seed": 61,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    }
+  ],
+  "selection": "one_window_per_distinct_episode; disjoint_across_eval_splits; exclude_W4_sources",
+  "limitation": "Model training used clip-level random_split of this training source. These evaluation names denote workflow stages, not independent held-out generalization."
+}

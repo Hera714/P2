@@ -1,0 +1,59 @@
+{
+  "manifest": {
+    "schema_version": 1,
+    "split": "smoke",
+    "selection_seed": 20261201,
+    "source_split": "pusht_noise/val",
+    "source_lengths_sha256": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f",
+    "episode_ids_reserved": [
+      12,
+      13,
+      16,
+      8,
+      9,
+      10,
+      18
+    ],
+    "num_unique_episodes": 7,
+    "cases": [
+      {
+        "case_id": "smoke_000",
+        "episode_id": 18,
+        "start_offset": 85,
+        "goal_offset_steps": 25,
+        "environment_seed": 20261201,
+        "planner_seed": 20271201
+      }
+    ],
+    "limitations": "Cases from the same episode are dependent; only seven source episodes reserved for this split. Goal is reconstructed by replay of the recorded 25-step action sequence. Simulator/version must be pinned and reconstruction verified."
+  },
+  "arguments": {
+    "split": "smoke",
+    "model": "both",
+    "max_mpc": 3,
+    "samples": 300,
+    "opt_steps": 30,
+    "topk": 30,
+    "output": "runs/week5_dino/v2_preflight_dino_v1/repeat1",
+    "worker": "worker_v2.py",
+    "limit": 1,
+    "manifest": null,
+    "planner_seed_offset": 0
+  },
+  "models": {
+    "official": {
+      "checkpoint": "/autodl-fs/data/data/IN-WM/checkpoints/outputs/pusht/checkpoints/model_latest.pth",
+      "checkpoint_sha256": "e909f0cec958fc0b49a79f2e85730ae6b5f83dee61a224705f91883eb3bb74c5",
+      "training_config": "/autodl-fs/data/data/IN-WM/checkpoints/outputs/pusht/hydra.yaml",
+      "training_config_sha256": "e4d7f21b85c778ab8b83c0bb83bc7625fdfb193a6a0619fef25f4a2afd7f8049"
+    },
+    "trained": {
+      "checkpoint": "/autodl-fs/data/data/IN-WM/runs/reproduction/dino/checkpoints/model_best.pth",
+      "checkpoint_sha256": "b8e830e96a1c7aff68e0378e9adbd99651f1fd27246cf5d923c029771c336806",
+      "training_config": "/autodl-fs/data/data/IN-WM/runs/reproduction/dino/hydra.yaml",
+      "training_config_sha256": "13273075b883b5000604f4c46a17c9936d8178bdcd4a17f7eaf70ef175d01598"
+    }
+  },
+  "git_commit": "0a9492fa12044b852ae9e001cc74604b79c8bb0c",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER, 595.91.07, 32760 MiB"
+}

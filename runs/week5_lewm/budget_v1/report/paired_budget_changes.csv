@@ -1,0 +1,5 @@
+model,compared_budget,baseline_budget,n,rescued,lost,success_rate_delta,cluster_ci_low,cluster_ci_high
+lewm_official,10,30,60,1,3,-0.03333333333333333,-0.1,0.03333333333333333
+lewm_trained,10,30,60,4,7,-0.05,-0.2,0.08333333333333333
+lewm_official,60,30,60,2,2,0.0,-0.06666666666666667,0.06666666666666667
+lewm_trained,60,30,60,1,3,-0.03333333333333333,-0.1,0.03333333333333333

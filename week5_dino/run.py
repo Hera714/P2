@@ -22,11 +22,21 @@ def main():
     p.add_argument('--opt-steps', type=int, default=30)
     p.add_argument('--topk', type=int, default=30)
     p.add_argument('--output', required=True)
+    p.add_argument('--worker', choices=['worker.py','worker_v2.py'], default='worker.py')
+    p.add_argument('--limit', type=int, help='First N cases for preflight only')
+    p.add_argument('--manifest', help='Explicit frozen case manifest')
+    p.add_argument('--planner-seed-offset', type=int, default=0)
     args = p.parse_args()
     if args.max_mpc < 0 or not 0 < args.topk <= args.samples or args.opt_steps < 1:
         p.error('Invalid MPC or CEM budget')
-    manifest = json.loads((HERE / 'manifests' / (args.split+'.json')).read_text())
+    manifest = json.loads(Path(args.manifest or HERE / 'manifests' / (args.split+'.json')).read_text())
+    if args.limit is not None:
+        if args.limit < 1: p.error('limit must be positive')
+        manifest['cases']=manifest['cases'][:args.limit]
+    for case in manifest['cases']: case['planner_seed']+=args.planner_seed_offset
+    if not manifest['cases']: p.error('Empty manifest')
     out = Path(args.output).resolve(); out.mkdir(parents=True, exist_ok=True)
+    if any(out.iterdir()): p.error('Output directory must be empty; use a new run directory')
     models = ['official','trained'] if args.model == 'both' else [args.model]
     def sha256(path):
         h = hashlib.sha256()
@@ -59,7 +69,7 @@ def main():
             env['W5_CASE_JSON'] = json.dumps(case)
             epoch = 'latest' if model == 'official' else 'best'
             limit = 'null' if args.max_mpc == 0 else str(args.max_mpc)
-            cmd = [sys.executable, '-u', str(HERE/'worker.py'),
+            cmd = [sys.executable, '-u', str(HERE/args.worker),
                    f'ckpt_base_path={MODELS}', f'model_name={model}', f'model_epoch={epoch}',
                    'n_evals=1', 'goal_source=dset', f'planner.max_iter={limit}',
                    f'planner.sub_planner.num_samples={args.samples}',

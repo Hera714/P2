@@ -1,0 +1,24 @@
+{
+  "protocol": "lewm_cem_budget_dev_v1",
+  "case_count": 20,
+  "source": "week5_lewm/manifests/validation.json",
+  "iterations": [
+    10,
+    30,
+    60
+  ],
+  "planner_seed_offsets": [
+    0,
+    100000,
+    200000
+  ],
+  "fixed": {
+    "candidates": 300,
+    "elites": 30,
+    "horizon": 5,
+    "replan_control_steps": 25,
+    "eval_budget": 50
+  },
+  "notes": "Development-only exploration. Same model, cases and seeds across budgets. 30 iterations baseline; 60 stronger CEM. No formal-test tuning or retraining.",
+  "status": "completed_W5_scope_2026-12-03"
+}

@@ -1,0 +1,41 @@
+{
+  "models": [
+    {
+      "model": "lewm_official",
+      "n": 20,
+      "valid": 20,
+      "successes": 14,
+      "success_rate": 0.7,
+      "cluster_ci_low": 0.5,
+      "cluster_ci_high": 0.9,
+      "mean_plan_time": 1.0050821104377974,
+      "p50_plan_time": 0.7477015409967862,
+      "p95_plan_time": 1.52832841690979,
+      "mean_steps": 33.05,
+      "mean_mpc_iterations": 1.4,
+      "mean_model_rollout_calls": 42.0,
+      "mean_candidate_sequences": 12600.0
+    },
+    {
+      "model": "lewm_trained",
+      "n": 20,
+      "valid": 20,
+      "successes": 4,
+      "success_rate": 0.2,
+      "cluster_ci_low": 0.05,
+      "cluster_ci_high": 0.4,
+      "mean_plan_time": 2.2818870994786264,
+      "p50_plan_time": 2.395104238996282,
+      "p95_plan_time": 2.4505735554150307,
+      "mean_steps": 45.55,
+      "mean_mpc_iterations": 1.9,
+      "mean_model_rollout_calls": 57.0,
+      "mean_candidate_sequences": 17100.0
+    }
+  ],
+  "pair_check": {
+    "paired_cases": 20,
+    "state_mismatches": []
+  },
+  "limitation": "Training-source evaluation, not held-out generalization"
+}

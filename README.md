@@ -59,3 +59,11 @@ Historical paths in these files point to the original AutoDL server layout, not 
 ## Week 4 Gate G4
 
 Both self-trained models completed environment planning with successful cases. [Gate checklist](docs/w4_gate_g4.md) and [LeWM fidelity](reports/lewm_w4_fidelity.md) document evidence and limits. LeWM official/self-trained: 19/20 vs 5/20 on matched training-source windows; protocols differ from DINO, so no cross-model ranking.
+
+## Week 5 evaluation suite (2026-12-03)
+
+- [Complete results and seven figures](reports/w5_final/W5_results.md)
+- [W5 status and protocol limits](docs/w5_status.md)
+- [Core metric CSV](reports/w5_final/all_metrics.csv)
+
+DINO/LeWM: 20/50/100 paired evaluation stages and 360 budget runs per family. JEPA official checkpoint: 20 task-reference cases; LeWM additionally evaluated the same DINO-source 20 cases. 1,460 main run records include repeated budgets and seeds, not independent trajectories. Native timing, resets, representations and stopping differ; results do not establish a strictly fair cross-model ranking. Weights/data/NPZ trajectories stay on the server.

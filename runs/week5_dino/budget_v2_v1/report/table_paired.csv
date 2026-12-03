@@ -1,0 +1,10 @@
+run,n,trained_minus_official,cluster_ci_low,cluster_ci_high,both_success,official_only,trained_only,both_fail
+/autodl-fs/data/data/IN-WM/runs/week5_dino/budget_v2_v1/iterations10_seedoffset0,20,-0.1,-0.23809523809523808,0.0,16,2,0,2
+/autodl-fs/data/data/IN-WM/runs/week5_dino/budget_v2_v1/iterations10_seedoffset100000,20,-0.1,-0.23809523809523808,0.0,16,2,0,2
+/autodl-fs/data/data/IN-WM/runs/week5_dino/budget_v2_v1/iterations10_seedoffset200000,20,-0.1,-0.23809523809523808,0.0,16,2,0,2
+/autodl-fs/data/data/IN-WM/runs/week5_dino/budget_v2_v1/iterations30_seedoffset0,20,-0.05,-0.2,0.10526315789473684,16,2,1,1
+/autodl-fs/data/data/IN-WM/runs/week5_dino/budget_v2_v1/iterations30_seedoffset100000,20,-0.05,-0.15,0.0,17,1,0,2
+/autodl-fs/data/data/IN-WM/runs/week5_dino/budget_v2_v1/iterations30_seedoffset200000,20,0.0,0.0,0.0,16,1,1,2
+/autodl-fs/data/data/IN-WM/runs/week5_dino/budget_v2_v1/iterations60_seedoffset0,20,0.0,-0.14285714285714285,0.14285714285714285,17,1,1,1
+/autodl-fs/data/data/IN-WM/runs/week5_dino/budget_v2_v1/iterations60_seedoffset100000,20,-0.05,-0.15,0.0,17,1,0,2
+/autodl-fs/data/data/IN-WM/runs/week5_dino/budget_v2_v1/iterations60_seedoffset200000,20,0.0,0.0,0.0,16,1,1,2

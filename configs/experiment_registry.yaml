@@ -1,12 +1,13 @@
 schema_version: 1
 project_root: /autodl-fs/data/data/IN-WM
-scope: JEPA-WMs
+scope: DINO-WM, LeWM and JEPA-WMs reproduction and W5 evaluation
 gate_g3:
   status: passed_engineering_smoke
   training_200_steps_no_nonfinite: 200_per_step_losses_finite_and_checkpoint_tensors_finite
   checkpoint_resume_training: optimizer_loaded_and_one_finite_update_completed
   training_throughput_measured: true
-  caveat: Per-step gradients and all intermediate activations were not individually scanned; planned early exit produced worker cleanup warnings.
+  caveat: Per-step gradients and all intermediate activations were not individually
+    scanned; planned early exit produced worker cleanup warnings.
 dataset:
   name: pusht_noise
   root: data/pusht_noise
@@ -46,3 +47,13 @@ experiments:
     iterations_per_epoch: 200
     mean_updates_per_second_including_first_step: 3.1515
     gpu_peak_allocated_mib_approx: 8500
+w5_evaluation:
+  status: completed_engineering_and_task_reference_not_strict_cross_model_ranking
+  report: reports/w5_final/W5_results.md
+  gate: docs/w5_status.md
+  main_run_records: 1460
+  models:
+  - DINO-WM
+  - LeWM
+  - JEPA-WM
+  strict_cross_model_fairness: not_established

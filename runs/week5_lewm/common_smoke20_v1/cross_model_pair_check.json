@@ -1,0 +1,246 @@
+{
+  "checked": 40,
+  "state_mismatches": [
+    {
+      "case": "smoke_000",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 0.35228530883790654
+    },
+    {
+      "case": "smoke_001",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 0.8184859466553007
+    },
+    {
+      "case": "smoke_002",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 0.6565080261230491
+    },
+    {
+      "case": "smoke_003",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 0.173169403076173
+    },
+    {
+      "case": "smoke_004",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 0.36549972534180597
+    },
+    {
+      "case": "smoke_005",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 0.9701908111572379
+    },
+    {
+      "case": "smoke_006",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 0.4598777008056629
+    },
+    {
+      "case": "smoke_007",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 1.8919195556640602
+    },
+    {
+      "case": "smoke_008",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 0.827920684814444
+    },
+    {
+      "case": "smoke_009",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 0.1058682632446164
+    },
+    {
+      "case": "smoke_010",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 0.38976734161376925
+    },
+    {
+      "case": "smoke_011",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 1.5332435607909929
+    },
+    {
+      "case": "smoke_012",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 0.5849063644400303
+    },
+    {
+      "case": "smoke_013",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 1.1926182556152298
+    },
+    {
+      "case": "smoke_014",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 1.4776346765133326
+    },
+    {
+      "case": "smoke_015",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 0.5684471130371094
+    },
+    {
+      "case": "smoke_016",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 0.7203528594970976
+    },
+    {
+      "case": "smoke_017",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 0.9499400383193688
+    },
+    {
+      "case": "smoke_018",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 1.0532794952392521
+    },
+    {
+      "case": "smoke_019",
+      "model": "lewm_official",
+      "field": "initial_state",
+      "max_error": 0.5401969528198265
+    },
+    {
+      "case": "smoke_000",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 0.35228530883790654
+    },
+    {
+      "case": "smoke_001",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 0.8184859466553007
+    },
+    {
+      "case": "smoke_002",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 0.6565080261230491
+    },
+    {
+      "case": "smoke_003",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 0.173169403076173
+    },
+    {
+      "case": "smoke_004",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 0.36549972534180597
+    },
+    {
+      "case": "smoke_005",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 0.9701908111572379
+    },
+    {
+      "case": "smoke_006",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 0.4598777008056629
+    },
+    {
+      "case": "smoke_007",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 1.8919195556640602
+    },
+    {
+      "case": "smoke_008",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 0.827920684814444
+    },
+    {
+      "case": "smoke_009",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 0.1058682632446164
+    },
+    {
+      "case": "smoke_010",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 0.38976734161376925
+    },
+    {
+      "case": "smoke_011",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 1.5332435607909929
+    },
+    {
+      "case": "smoke_012",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 0.5849063644400303
+    },
+    {
+      "case": "smoke_013",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 1.1926182556152298
+    },
+    {
+      "case": "smoke_014",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 1.4776346765133326
+    },
+    {
+      "case": "smoke_015",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 0.5684471130371094
+    },
+    {
+      "case": "smoke_016",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 0.7203528594970976
+    },
+    {
+      "case": "smoke_017",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 0.9499400383193688
+    },
+    {
+      "case": "smoke_018",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 1.0532794952392521
+    },
+    {
+      "case": "smoke_019",
+      "model": "lewm_trained",
+      "field": "initial_state",
+      "max_error": 0.5401969528198265
+    }
+  ],
+  "interpretation": "Task reference only; mismatched states prohibit a strict paired model ranking"
+}

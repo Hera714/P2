@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "split": "w4_smoke",
+  "protocol": "lewm_common_task_goal25_budget75_native_planner",
+  "cases": [
+    {
+      "case_id": "smoke_000",
+      "episode_id": 0,
+      "start_step": 0,
+      "source_episode_id": 18,
+      "source_start_offset": 85,
+      "environment_seed": 20261201,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271201,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_001",
+      "episode_id": 1,
+      "start_step": 0,
+      "source_episode_id": 18,
+      "source_start_offset": 39,
+      "environment_seed": 20261202,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271202,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_002",
+      "episode_id": 2,
+      "start_step": 0,
+      "source_episode_id": 16,
+      "source_start_offset": 23,
+      "environment_seed": 20261203,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271203,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_003",
+      "episode_id": 3,
+      "start_step": 0,
+      "source_episode_id": 9,
+      "source_start_offset": 29,
+      "environment_seed": 20261204,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271204,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_004",
+      "episode_id": 4,
+      "start_step": 0,
+      "source_episode_id": 10,
+      "source_start_offset": 2,
+      "environment_seed": 20261205,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271205,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_005",
+      "episode_id": 5,
+      "start_step": 0,
+      "source_episode_id": 18,
+      "source_start_offset": 100,
+      "environment_seed": 20261206,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271206,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_006",
+      "episode_id": 6,
+      "start_step": 0,
+      "source_episode_id": 18,
+      "source_start_offset": 66,
+      "environment_seed": 20261207,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271207,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_007",
+      "episode_id": 7,
+      "start_step": 0,
+      "source_episode_id": 18,
+      "source_start_offset": 73,
+      "environment_seed": 20261208,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271208,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_008",
+      "episode_id": 8,
+      "start_step": 0,
+      "source_episode_id": 12,
+      "source_start_offset": 108,
+      "environment_seed": 20261209,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271209,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_009",
+      "episode_id": 9,
+      "start_step": 0,
+      "source_episode_id": 10,
+      "source_start_offset": 47,
+      "environment_seed": 20261210,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271210,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_010",
+      "episode_id": 10,
+      "start_step": 0,
+      "source_episode_id": 8,
+      "source_start_offset": 65,
+      "environment_seed": 20261211,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271211,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_011",
+      "episode_id": 11,
+      "start_step": 0,
+      "source_episode_id": 18,
+      "source_start_offset": 36,
+      "environment_seed": 20261212,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271212,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_012",
+      "episode_id": 12,
+      "start_step": 0,
+      "source_episode_id": 9,
+      "source_start_offset": 75,
+      "environment_seed": 20261213,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271213,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_013",
+      "episode_id": 13,
+      "start_step": 0,
+      "source_episode_id": 12,
+      "source_start_offset": 28,
+      "environment_seed": 20261214,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271214,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_014",
+      "episode_id": 14,
+      "start_step": 0,
+      "source_episode_id": 16,
+      "source_start_offset": 37,
+      "environment_seed": 20261215,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271215,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_015",
+      "episode_id": 15,
+      "start_step": 0,
+      "source_episode_id": 8,
+      "source_start_offset": 11,
+      "environment_seed": 20261216,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271216,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_016",
+      "episode_id": 16,
+      "start_step": 0,
+      "source_episode_id": 13,
+      "source_start_offset": 44,
+      "environment_seed": 20261217,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271217,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_017",
+      "episode_id": 17,
+      "start_step": 0,
+      "source_episode_id": 9,
+      "source_start_offset": 59,
+      "environment_seed": 20261218,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271218,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_018",
+      "episode_id": 18,
+      "start_step": 0,
+      "source_episode_id": 12,
+      "source_start_offset": 35,
+      "environment_seed": 20261219,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271219,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    },
+    {
+      "case_id": "smoke_019",
+      "episode_id": 19,
+      "start_step": 0,
+      "source_episode_id": 9,
+      "source_start_offset": 34,
+      "environment_seed": 20261220,
+      "episode_generation_seed": 20261201,
+      "planner_sample_seed": 20271220,
+      "source_split": "pusht_noise/val",
+      "source_role": "common_DINO_smoke_task_reference"
+    }
+  ],
+  "source_manifest_sha256": "1c42797f942b8729322106ec11cfd773e00050dec996b00bcfde5eec755c922f",
+  "models": {
+    "official": {
+      "policy": "w4_pair_v1/official",
+      "weights_sha256": "184a65ad57f731814ae9798aab20c9b3a686a5aaad4f17a17486ca262b151ac4",
+      "config_sha256": "2564086e961e7b5c7c04dffc451091115b389a590645ff19653c64fd0bc16e09",
+      "parameter_count": 18034478,
+      "parameter_dtype": "torch.float32",
+      "input_pixels": [
+        224,
+        224
+      ],
+      "token_contract": "ViT-tiny patch14 encoder, CLS state embedding; architecture details in native config and config.json"
+    },
+    "trained": {
+      "policy": "w4_pair_v1/trained",
+      "weights_sha256": "fe464be68cf3b4507233e0e2f69066259321c195b09ceba2c58854518aae1b4e",
+      "config_sha256": "b3e53c5a848356632bb6738a731bf0b2386fb91f6f73c4efd67ed14d32afaa64",
+      "parameter_count": 18034478,
+      "parameter_dtype": "torch.float32",
+      "input_pixels": [
+        224,
+        224
+      ],
+      "token_contract": "ViT-tiny patch14 encoder, CLS state embedding; architecture details in native config and config.json"
+    }
+  },
+  "differences_from_w4": [
+    "one_environment_per_case",
+    "explicit_environment_seed",
+    "independent_planner_seed_per_case",
+    "video_disabled_for_measurement"
+  ],
+  "cem_iterations": 30,
+  "planner_seed_offset": 0,
+  "eval_budget": 75,
+  "case_dataset": "data/common_smoke20_dino/lewm_common20.h5",
+  "case_dataset_sha256": "4e67565d2dc038751a4b86736ff3566228ae716db6dbf4f8bce7e530ca6e73aa",
+  "normalization_source": "pusht_expert_train unchanged",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "gpu_total_memory_bytes": 33796456448,
+    "torch": "2.14.1+cu130",
+    "timing_scope": "CUDA-synchronized native CEM.solve; excludes policy preprocessing, environment and model loading"
+  }
+}

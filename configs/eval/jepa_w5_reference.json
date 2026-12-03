@@ -1,0 +1,23 @@
+{
+  "protocol_id": "jepa_taskaligned_goal25_budget75_nativeplanner",
+  "base_config": "runs/week3/jepa/image_only_eval.yaml",
+  "environment_prefix": "envs/jepa_wms",
+  "server_port": 34354,
+  "checkpoint_source": "official-pretrained",
+  "training_data_comparability": "different-training-data",
+  "state_decoder": false,
+  "image_decoder": true,
+  "decode_each_iteration": true,
+  "cem_samples": 300,
+  "cem_elites": 10,
+  "cem_iterations": 30,
+  "planner_horizon_model_steps": 6,
+  "replan_model_steps": 6,
+  "frameskip": 5,
+  "goal_replay_control_steps": 25,
+  "execution_budget_control_steps": 75,
+  "done_at_success": false,
+  "strict_cross_model_pairing": "not_established; task-level reference only",
+  "stage": "repeated_single_case_preflight_then_smoke20",
+  "status": "completed_W5_scope_2026-12-03"
+}

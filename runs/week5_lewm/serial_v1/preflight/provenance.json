@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "split": "smoke",
+  "protocol": "lewm_native_algorithms_single_case_seeded_v1",
+  "cases": [
+    {
+      "case_id": "lewm_smoke_000",
+      "episode_id": 4988,
+      "start_step": 13,
+      "row_index": 621375,
+      "episode_generation_seed": 20261202,
+      "environment_seed": 424200,
+      "planner_sample_seed": 42,
+      "source_split": "pusht_expert_train",
+      "source_role": "training_source_eval_not_heldout_generalization"
+    }
+  ],
+  "source_manifest_sha256": "4f622e464cd939312d1f357b941e4b6134fcdc71a1f847539e2d66036a5ccb3c",
+  "models": {
+    "official": {
+      "policy": "w4_pair_v1/official",
+      "weights_sha256": "184a65ad57f731814ae9798aab20c9b3a686a5aaad4f17a17486ca262b151ac4",
+      "config_sha256": "2564086e961e7b5c7c04dffc451091115b389a590645ff19653c64fd0bc16e09"
+    },
+    "trained": {
+      "policy": "w4_pair_v1/trained",
+      "weights_sha256": "fe464be68cf3b4507233e0e2f69066259321c195b09ceba2c58854518aae1b4e",
+      "config_sha256": "b3e53c5a848356632bb6738a731bf0b2386fb91f6f73c4efd67ed14d32afaa64"
+    }
+  },
+  "differences_from_w4": [
+    "one_environment_per_case",
+    "explicit_environment_seed",
+    "independent_planner_seed_per_case",
+    "video_disabled_for_measurement"
+  ]
+}

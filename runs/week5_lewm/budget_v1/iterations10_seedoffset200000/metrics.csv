@@ -1,0 +1,3 @@
+model,n,valid,successes,success_rate,cluster_ci_low,cluster_ci_high,mean_plan_time,p50_plan_time,p95_plan_time,mean_steps,mean_mpc_iterations,mean_model_rollout_calls,mean_candidate_sequences
+lewm_official,20,20,13,0.65,0.45,0.85,0.4076562722795643,0.38910090405261144,0.5480955847480803,35.25,1.5,15.0,4500.0
+lewm_trained,20,20,2,0.1,0.0,0.25,0.8413672546041198,0.842196540965233,0.9291815265256446,48.0,1.95,19.5,5850.0

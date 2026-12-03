@@ -1,0 +1,212 @@
+{
+  "manifest": {
+    "schema_version": 1,
+    "split": "validation",
+    "selection_seed": 20261201,
+    "source_split": "pusht_noise/val",
+    "source_lengths_sha256": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f",
+    "episode_ids_reserved": [
+      11,
+      17,
+      0,
+      15,
+      2,
+      3,
+      14
+    ],
+    "num_unique_episodes": 7,
+    "cases": [
+      {
+        "case_id": "validation_002",
+        "episode_id": 0,
+        "start_offset": 40,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262203,
+        "planner_seed": 20472203
+      },
+      {
+        "case_id": "validation_001",
+        "episode_id": 2,
+        "start_offset": 18,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262202,
+        "planner_seed": 20472202
+      },
+      {
+        "case_id": "validation_004",
+        "episode_id": 3,
+        "start_offset": 34,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262205,
+        "planner_seed": 20472205
+      },
+      {
+        "case_id": "validation_029",
+        "episode_id": 11,
+        "start_offset": 46,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262230,
+        "planner_seed": 20472230
+      },
+      {
+        "case_id": "validation_000",
+        "episode_id": 14,
+        "start_offset": 81,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262201,
+        "planner_seed": 20472201
+      },
+      {
+        "case_id": "validation_003",
+        "episode_id": 15,
+        "start_offset": 92,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262204,
+        "planner_seed": 20472204
+      },
+      {
+        "case_id": "validation_005",
+        "episode_id": 17,
+        "start_offset": 36,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262206,
+        "planner_seed": 20472206
+      },
+      {
+        "case_id": "validation_006",
+        "episode_id": 0,
+        "start_offset": 17,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262207,
+        "planner_seed": 20472207
+      },
+      {
+        "case_id": "validation_008",
+        "episode_id": 2,
+        "start_offset": 54,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262209,
+        "planner_seed": 20472209
+      },
+      {
+        "case_id": "validation_007",
+        "episode_id": 3,
+        "start_offset": 50,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262208,
+        "planner_seed": 20472208
+      },
+      {
+        "case_id": "validation_034",
+        "episode_id": 11,
+        "start_offset": 80,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262235,
+        "planner_seed": 20472235
+      },
+      {
+        "case_id": "validation_009",
+        "episode_id": 14,
+        "start_offset": 92,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262210,
+        "planner_seed": 20472210
+      },
+      {
+        "case_id": "validation_018",
+        "episode_id": 15,
+        "start_offset": 55,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262219,
+        "planner_seed": 20472219
+      },
+      {
+        "case_id": "validation_025",
+        "episode_id": 17,
+        "start_offset": 43,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262226,
+        "planner_seed": 20472226
+      },
+      {
+        "case_id": "validation_014",
+        "episode_id": 0,
+        "start_offset": 42,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262215,
+        "planner_seed": 20472215
+      },
+      {
+        "case_id": "validation_010",
+        "episode_id": 2,
+        "start_offset": 0,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262211,
+        "planner_seed": 20472211
+      },
+      {
+        "case_id": "validation_016",
+        "episode_id": 3,
+        "start_offset": 57,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262217,
+        "planner_seed": 20472217
+      },
+      {
+        "case_id": "validation_011",
+        "episode_id": 14,
+        "start_offset": 137,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262212,
+        "planner_seed": 20472212
+      },
+      {
+        "case_id": "validation_022",
+        "episode_id": 15,
+        "start_offset": 17,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262223,
+        "planner_seed": 20472223
+      },
+      {
+        "case_id": "validation_032",
+        "episode_id": 17,
+        "start_offset": 31,
+        "goal_offset_steps": 25,
+        "environment_seed": 20262233,
+        "planner_seed": 20472233
+      }
+    ],
+    "limitations": "Cases from the same episode are dependent; only seven source episodes reserved for this split. Goal is reconstructed by replay of the recorded 25-step action sequence. Simulator/version must be pinned and reconstruction verified.",
+    "selection": "round_robin_across_source_episodes_without_outcome_labels"
+  },
+  "arguments": {
+    "split": "validation",
+    "model": "both",
+    "max_mpc": 3,
+    "samples": 300,
+    "opt_steps": 30,
+    "topk": 30,
+    "output": "/autodl-fs/data/data/IN-WM/runs/week5_dino/budget_v2_v1/iterations30_seedoffset200000",
+    "worker": "worker_v2.py",
+    "limit": null,
+    "manifest": "/autodl-fs/data/data/IN-WM/runs/week5_dino/budget_v2_v1/cases.json",
+    "planner_seed_offset": 200000
+  },
+  "models": {
+    "official": {
+      "checkpoint": "/autodl-fs/data/data/IN-WM/checkpoints/outputs/pusht/checkpoints/model_latest.pth",
+      "checkpoint_sha256": "e909f0cec958fc0b49a79f2e85730ae6b5f83dee61a224705f91883eb3bb74c5",
+      "training_config": "/autodl-fs/data/data/IN-WM/checkpoints/outputs/pusht/hydra.yaml",
+      "training_config_sha256": "e4d7f21b85c778ab8b83c0bb83bc7625fdfb193a6a0619fef25f4a2afd7f8049"
+    },
+    "trained": {
+      "checkpoint": "/autodl-fs/data/data/IN-WM/runs/reproduction/dino/checkpoints/model_best.pth",
+      "checkpoint_sha256": "b8e830e96a1c7aff68e0378e9adbd99651f1fd27246cf5d923c029771c336806",
+      "training_config": "/autodl-fs/data/data/IN-WM/runs/reproduction/dino/hydra.yaml",
+      "training_config_sha256": "13273075b883b5000604f4c46a17c9936d8178bdcd4a17f7eaf70ef175d01598"
+    }
+  },
+  "git_commit": "0a9492fa12044b852ae9e001cc74604b79c8bb0c",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER, 595.91.07, 32760 MiB"
+}

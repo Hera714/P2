@@ -1,0 +1,27 @@
+{
+  "protocol_id": "custom_bounded_mpc_v2",
+  "model_versions": [
+    "official",
+    "trained"
+  ],
+  "source_split": "validation",
+  "case_count": 20,
+  "case_selection": "round_robin_across_source_episodes_without_outcome_labels",
+  "planner_seed_offsets": [
+    0,
+    100000,
+    200000
+  ],
+  "budgets": [
+    10,
+    30,
+    60
+  ],
+  "cem_samples": 300,
+  "cem_topk": 30,
+  "cem_max_iterations": 30,
+  "max_mpc": 3,
+  "worker": "worker_v2.py",
+  "notes": "Change maximum CEM iterations only (10/30/60); keep 300 candidates, model, seeds, cases and upstream early stop. Prior observed memory at 300 candidates ~24 GiB on 32 GiB GPU, so avoid doubling concurrent candidates. No mechanisms removed. New v2 baseline required; do not merge v1 timings.",
+  "status": "completed_W5_scope_2026-12-03"
+}

@@ -1,0 +1,15 @@
+{
+  "completed": [
+    "smoke_000",
+    "smoke_001",
+    "smoke_002"
+  ],
+  "change": "Use exact cached DINOv2 repository to avoid Github branch lookup",
+  "timestamp": 1796217055.9881136,
+  "runtime_sources": {
+    "run.py": "ff67c8cf7a50e67f50a3588e2412632f48a260235a4e97aad4655cea67399eae",
+    "worker.py": "047678baf2b3b7044f9a4dcd74ead1dfe65aee2b5f10db58ad9496a67317b952",
+    "adapters.py": "7e2c6d2e3b099a45e182e26ce4f6c5c4e572cdf084337a3769a4a73da22f92cb",
+    "runtime.py": "642480ca361ffd89f2817d7ba3392633aacb716d0abab467690d7221629ef86d"
+  }
+}

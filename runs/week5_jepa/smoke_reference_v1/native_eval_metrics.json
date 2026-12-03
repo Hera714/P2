@@ -1,0 +1,382 @@
+[
+  {
+    "path": "smoke_000/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "374.94017815589905",
+        "episode_reward": "48.097004",
+        "episode_success": "1.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "27.1352",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "374.88529896736145",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_001/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "376.36100339889526",
+        "episode_reward": "17.9376",
+        "episode_success": "1.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "5.6358585",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "376.1929280757904",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_002/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "370.05736660957336",
+        "episode_reward": "17.492905",
+        "episode_success": "1.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "16.415401",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "369.9816629886627",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_003/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "373.6363079547882",
+        "episode_reward": "0.16973633",
+        "episode_success": "1.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "7.0523067",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "373.13769340515137",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_004/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "369.6835253238678",
+        "episode_reward": "25.780537",
+        "episode_success": "1.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "19.975815",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "369.6117379665375",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_005/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "371.64867639541626",
+        "episode_reward": "53.7844",
+        "episode_success": "1.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "2.5765703",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "371.488644361496",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_006/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "368.3886287212372",
+        "episode_reward": "45.125317",
+        "episode_success": "1.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "12.717617",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "368.33616948127747",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_007/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "370.26430916786194",
+        "episode_reward": "44.23987",
+        "episode_success": "1.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "55.65487",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "370.06865429878235",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_008/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "368.31569361686707",
+        "episode_reward": "24.503422",
+        "episode_success": "1.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "4.9390154",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "368.25289702415466",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_009/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "370.9957950115204",
+        "episode_reward": "61.00789",
+        "episode_success": "1.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "12.906091",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "370.8413574695587",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_010/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "372.77233839035034",
+        "episode_reward": "39.309837",
+        "episode_success": "1.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "29.234795",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "372.53113770484924",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_011/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "373.61049604415894",
+        "episode_reward": "2.9975352",
+        "episode_success": "0.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "87.63595",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "373.4513545036316",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_012/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "374.479421377182",
+        "episode_reward": "1.6215402",
+        "episode_success": "1.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "12.094813",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "374.4087152481079",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_013/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "390.4176185131073",
+        "episode_reward": "28.83641",
+        "episode_success": "0.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "166.41728",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "390.13183975219727",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_014/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "394.654333114624",
+        "episode_reward": "35.666794",
+        "episode_success": "1.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "46.635284",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "394.19002890586853",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_015/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "371.0133752822876",
+        "episode_reward": "1.8807874",
+        "episode_success": "0.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "104.55738",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "370.94091725349426",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_016/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "375.20432448387146",
+        "episode_reward": "0.0",
+        "episode_success": "0.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "67.098694",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "375.0032639503479",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_017/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "370.3402862548828",
+        "episode_reward": "1.328642",
+        "episode_success": "1.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "12.1270275",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "370.23498606681824",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_018/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "373.6929831504822",
+        "episode_reward": "30.590778",
+        "episode_success": "0.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "133.52534",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "373.5292627811432",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "smoke_019/simu_env_planning/reference/eval.csv",
+    "rows": [
+      {
+        "total_time": "371.6675879955292",
+        "episode_reward": "0.038230162",
+        "episode_success": "1.0",
+        "ep_expert_succ": "1.0",
+        "ep_succ_dist": "0.0",
+        "ep_end_dist": "6.0287795",
+        "ep_end_dist_xyz": "-1.0",
+        "ep_end_dist_orientation": "-1.0",
+        "ep_end_dist_closure": "-1.0",
+        "ep_time": "371.6030366420746",
+        "ep_total_lpips": "0.0",
+        "ep_total_emb_l2": "0.0"
+      }
+    ]
+  }
+]
