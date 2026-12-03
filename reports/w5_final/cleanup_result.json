@@ -1,0 +1,7 @@
+{
+  "archive_commit": "d9961f45bc9dba1cb3e2b60b66892d52d53d4dfd",
+  "removed_files": 5115,
+  "removed_bytes": 809759466,
+  "skipped_files": [],
+  "preserved": "All training weights/data, NPZ state/action trajectories, numeric metrics/configs, final report figures, preflights and failed-attempt logs"
+}
