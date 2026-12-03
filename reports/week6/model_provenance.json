@@ -1,0 +1,85 @@
+{
+  "dino_official": {
+    "backend": "dino",
+    "label": "official",
+    "weights": "/autodl-fs/data/data/IN-WM/runs/reproduction/dino_pair_v1/models/outputs/official/checkpoints/model_latest.pth",
+    "sha256": "e909f0cec958fc0b49a79f2e85730ae6b5f83dee61a224705f91883eb3bb74c5",
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "torch": "2.3.0+cu121",
+    "dtype": "float32",
+    "original_config": "ckpt_base_path: /checkpoint/amaia/video/gzhou/exps/wm_robot\ntraining:\n  seed: 0\n  epochs: 100\n  batch_size: 32\n  save_every_x_epoch: 1\n  reconstruct_every_x_batch: 500\n  num_reconstruct_samples: 6\n  encoder_lr: 1.0e-06\n  decoder_lr: 0.0003\n  predictor_lr: 0.0005\n  action_encoder_lr: 0.0005\nimg_size: 224\nframeskip: 5\nconcat_dim: 1\nnormalize_action: true\naction_emb_dim: 10\nnum_action_repeat: 1\nproprio_emb_dim: 10\nnum_proprio_repeat: 1\nnum_hist: 3\nnum_pred: 1\nhas_predictor: true\nhas_decoder: true\nstate_based: false\nmodel:\n  _target_: models.visual_world_model.VWorldModel\n  image_size: 224\n  num_hist: 3\n  num_pred: 1\n  train_encoder: false\n  train_predictor: true\n  train_decoder: true\ndebug: false\nplan_settings:\n  plan_cfg_path: conf/plan.yaml\n  planner:\n  - cem\n  goal_source:\n  - dset\n  goal_H:\n  - 5\n  alpha:\n  - 0.1\n  - 1\nenv:\n  name: pusht\n  args: []\n  kwargs:\n    with_velocity: true\n    with_target: true\n  dataset:\n    _target_: datasets.pusht_dset.load_pusht_slice_train_val\n    with_velocity: true\n    n_rollout: null\n    normalize_action: true\n    data_path: ${oc.env:DATASET_DIR}/pusht_noise\n    split_ratio: 0.9\n    transform:\n      _target_: datasets.img_transforms.default_transform\n      img_size: 224\n  decoder_path: null\n  num_workers: 16\nencoder:\n  _target_: models.dino.DinoV2Encoder\n  name: dinov2_vits14\n  feature_key: x_norm_patchtokens\naction_encoder:\n  _target_: models.proprio.ProprioceptiveEmbedding\n  num_frames: 1\n  tubelet_size: 1\n  use_3d_pos: false\nproprio_encoder:\n  _target_: models.proprio.ProprioceptiveEmbedding\n  num_frames: 1\n  tubelet_size: 1\n  use_3d_pos: false\ndecoder:\n  _target_: models.vqvae.VQVAE\n  channel: 384\n  n_embed: 2048\n  n_res_block: 4\n  n_res_channel: 128\n  quantize: false\npredictor:\n  _target_: models.vit.ViTPredictor\n  depth: 6\n  heads: 16\n  mlp_dim: 2048\n  dropout: 0.1\n  emb_dropout: 0\n  pool: mean\nsaved_folder: /checkpoint/amaia/video/gzhou/exps/wm_robot/outputs/2025-01-03/05-23-18/0\neffective_batch_size: 32\ngpu_batch_size: 1\nwandb_run_id: 8ubvwpfb\n",
+    "history": 3,
+    "frameskip": 5,
+    "eval_source": "DINO validation video/state/actions",
+    "decoder": "not called; DINO allocation omitted in measurement config",
+    "action_normalization": "native planning normalizer; DINO fixed constants / LeWM training HDF5 StandardScaler",
+    "eval_isolation": "Probe fit/tuning source groups disjoint. World-model official training overlap unknown."
+  },
+  "dino_trained": {
+    "backend": "dino",
+    "label": "trained",
+    "weights": "/autodl-fs/data/data/IN-WM/runs/reproduction/dino_pair_v1/models/outputs/trained/checkpoints/model_best.pth",
+    "sha256": "b8e830e96a1c7aff68e0378e9adbd99651f1fd27246cf5d923c029771c336806",
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "torch": "2.3.0+cu121",
+    "dtype": "float32",
+    "original_config": "ckpt_base_path: ./\ntraining:\n  seed: 0\n  epochs: 100\n  batch_size: 8\n  save_every_x_epoch: 1\n  reconstruct_every_x_batch: 500\n  num_reconstruct_samples: 6\n  encoder_lr: 1.0e-06\n  decoder_lr: 0.0003\n  predictor_lr: 0.0005\n  action_encoder_lr: 0.0005\nimg_size: 224\nframeskip: 5\nconcat_dim: 1\nnormalize_action: true\naction_emb_dim: 10\nnum_action_repeat: 1\nproprio_emb_dim: 10\nnum_proprio_repeat: 1\nnum_hist: 3\nnum_pred: 1\nhas_predictor: true\nhas_decoder: false\nmodel:\n  _target_: models.visual_world_model.VWorldModel\n  image_size: 224\n  num_hist: 3\n  num_pred: 1\n  train_encoder: false\n  train_predictor: true\n  train_decoder: false\ndebug: false\nplan_settings:\n  plan_cfg_path: null\n  planner:\n  - gd\n  - cem\n  goal_source:\n  - dset\n  - random_state\n  goal_H:\n  - 5\n  alpha:\n  - 0.1\n  - 1\nenv:\n  name: pusht\n  args: []\n  kwargs:\n    with_velocity: true\n    with_target: true\n  dataset:\n    _target_: datasets.pusht_dset.load_pusht_slice_train_val\n    with_velocity: true\n    n_rollout: null\n    normalize_action: true\n    data_path: /autodl-fs/data/data/IN-WM/data/pusht_noise\n    split_ratio: 0.9\n    transform:\n      _target_: datasets.img_transforms.default_transform\n      img_size: 224\n  decoder_path: null\n  num_workers: 16\nencoder:\n  _target_: models.dino.DinoV2Encoder\n  name: dinov2_vits14\n  feature_key: x_norm_patchtokens\naction_encoder:\n  _target_: models.proprio.ProprioceptiveEmbedding\n  num_frames: 1\n  tubelet_size: 1\n  use_3d_pos: false\nproprio_encoder:\n  _target_: models.proprio.ProprioceptiveEmbedding\n  num_frames: 1\n  tubelet_size: 1\n  use_3d_pos: false\ndecoder:\n  _target_: models.vqvae.VQVAE\n  channel: 384\n  n_embed: 2048\n  n_res_block: 4\n  n_res_channel: 128\n  quantize: false\npredictor:\n  _target_: models.vit.ViTPredictor\n  depth: 6\n  heads: 16\n  mlp_dim: 2048\n  dropout: 0.1\n  emb_dropout: 0\n  pool: mean\nsaved_folder: /autodl-fs/data/data/IN-WM/runs/reproduction/dino\neffective_batch_size: 8\ngpu_batch_size: 8\nwandb_run_id: chZii3RyXaxvZPV49uYzvX\n",
+    "history": 3,
+    "frameskip": 5,
+    "eval_source": "DINO validation video/state/actions",
+    "decoder": "not called; DINO allocation omitted in measurement config",
+    "action_normalization": "native planning normalizer; DINO fixed constants / LeWM training HDF5 StandardScaler",
+    "eval_isolation": "Probe fit/tuning source groups disjoint. World-model official training overlap unknown."
+  },
+  "lewm_official": {
+    "backend": "lewm",
+    "label": "official",
+    "weights": "/autodl-fs/data/data/IN-WM/lewm_storage/checkpoints/w4_pair_v1/official/weights.pt",
+    "sha256": "184a65ad57f731814ae9798aab20c9b3a686a5aaad4f17a17486ca262b151ac4",
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "torch": "2.14.1+cu130",
+    "dtype": "float32",
+    "original_config": "{\n    \"_target_\": \"stable_worldmodel.wm.lewm.LeWM\",\n    \"encoder\": {\n        \"_target_\": \"stable_pretraining.backbone.utils.vit_hf\",\n        \"size\": \"tiny\",\n        \"patch_size\": 14,\n        \"image_size\": 224,\n        \"pretrained\": false,\n        \"use_mask_token\": false\n    },\n    \"predictor\": {\n        \"_target_\": \"stable_worldmodel.wm.lewm.module.Predictor\",\n        \"num_frames\": 3,\n        \"input_dim\": 192,\n        \"hidden_dim\": 192,\n        \"output_dim\": 192,\n        \"depth\": 6,\n        \"heads\": 16,\n        \"mlp_dim\": 2048,\n        \"dim_head\": 64,\n        \"dropout\": 0.1,\n        \"emb_dropout\": 0.0\n    },\n    \"action_encoder\": {\n        \"_target_\": \"stable_worldmodel.wm.lewm.module.Embedder\",\n        \"input_dim\": 10,\n        \"emb_dim\": 192\n    },\n    \"projector\": {\n        \"_target_\": \"stable_worldmodel.wm.lewm.module.MLP\",\n        \"input_dim\": 192,\n        \"output_dim\": 192,\n        \"hidden_dim\": 2048,\n        \"norm_fn\": {\n            \"_target_\": \"torch.nn.BatchNorm1d\",\n            \"_partial_\": true\n        }\n    },\n    \"pred_proj\": {\n        \"_target_\": \"stable_worldmodel.wm.lewm.module.MLP\",\n        \"input_dim\": 192,\n        \"output_dim\": 192,\n        \"hidden_dim\": 2048,\n        \"norm_fn\": {\n            \"_target_\": \"torch.nn.BatchNorm1d\",\n            \"_partial_\": true\n        }\n    }\n}\n",
+    "history": 3,
+    "frameskip": 5,
+    "eval_source": "DINO validation video/state/actions",
+    "decoder": "not called; DINO allocation omitted in measurement config",
+    "action_normalization": "native planning normalizer; DINO fixed constants / LeWM training HDF5 StandardScaler",
+    "eval_isolation": "Probe fit/tuning source groups disjoint. World-model official training overlap unknown."
+  },
+  "lewm_trained": {
+    "backend": "lewm",
+    "label": "trained",
+    "weights": "/autodl-fs/data/data/IN-WM/lewm_storage/checkpoints/w4_pair_v1/trained/weights.pt",
+    "sha256": "fe464be68cf3b4507233e0e2f69066259321c195b09ceba2c58854518aae1b4e",
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "torch": "2.14.1+cu130",
+    "dtype": "float32",
+    "original_config": "{\n  \"_target_\": \"jepa.JEPA\",\n  \"encoder\": {\n    \"_target_\": \"stable_pretraining.backbone.utils.vit_hf\",\n    \"size\": \"tiny\",\n    \"patch_size\": 14,\n    \"image_size\": 224,\n    \"pretrained\": false,\n    \"use_mask_token\": false\n  },\n  \"predictor\": {\n    \"_target_\": \"module.ARPredictor\",\n    \"num_frames\": 3,\n    \"input_dim\": 192,\n    \"hidden_dim\": 192,\n    \"output_dim\": 192,\n    \"depth\": 6,\n    \"heads\": 16,\n    \"mlp_dim\": 2048,\n    \"dim_head\": 64,\n    \"dropout\": 0.1,\n    \"emb_dropout\": 0.0\n  },\n  \"action_encoder\": {\n    \"_target_\": \"module.Embedder\",\n    \"input_dim\": 10,\n    \"emb_dim\": 192\n  },\n  \"projector\": {\n    \"_target_\": \"module.MLP\",\n    \"input_dim\": 192,\n    \"output_dim\": 192,\n    \"hidden_dim\": 2048,\n    \"norm_fn\": {\n      \"_target_\": \"torch.nn.BatchNorm1d\",\n      \"_partial_\": true\n    }\n  },\n  \"pred_proj\": {\n    \"_target_\": \"module.MLP\",\n    \"input_dim\": 192,\n    \"output_dim\": 192,\n    \"hidden_dim\": 2048,\n    \"norm_fn\": {\n      \"_target_\": \"torch.nn.BatchNorm1d\",\n      \"_partial_\": true\n    }\n  }\n}",
+    "history": 3,
+    "frameskip": 5,
+    "eval_source": "DINO validation video/state/actions",
+    "decoder": "not called; DINO allocation omitted in measurement config",
+    "action_normalization": "native planning normalizer; DINO fixed constants / LeWM training HDF5 StandardScaler",
+    "eval_isolation": "Probe fit/tuning source groups disjoint. World-model official training overlap unknown."
+  },
+  "action_normalizers": {
+    "lewm_mean": [
+      -0.007812564379916172,
+      0.006860687229453032
+    ],
+    "lewm_scale": [
+      0.20846744284501714,
+      0.20674862637362224
+    ],
+    "dino_mean": [
+      -0.0087,
+      0.0068
+    ],
+    "dino_std": [
+      0.2019,
+      0.2002
+    ],
+    "lewm_scope": "Fit to native entire training HDF5 action column, matching official planning; no eval fitting."
+  }
+}

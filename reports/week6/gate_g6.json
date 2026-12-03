@@ -1,0 +1,14 @@
+[
+  {
+    "backend": "dino",
+    "gate": "local_prediction_vs_search_diagnostic_passed",
+    "evidence": "Known reachable reference vs executed first-MPC-block actions; native predicted and realized costs compared; ranking inversion under the actual source model proves local forward-cost ranking error. DINO additionally has a known lower-predicted-cost feasible candidate missed by bounded CEM.",
+    "unresolved": "Prediction residual does not establish it is the sole cause of planning failure. Goal representation and CEM contribution remain uncertain; physical probes have material error."
+  },
+  {
+    "backend": "lewm",
+    "gate": "local_prediction_vs_search_diagnostic_passed",
+    "evidence": "Known reachable reference vs executed first-MPC-block actions; native predicted and realized costs compared; ranking inversion under the actual source model proves local forward-cost ranking error. DINO additionally has a known lower-predicted-cost feasible candidate missed by bounded CEM.",
+    "unresolved": "Prediction residual does not establish it is the sole cause of planning failure. Goal representation and CEM contribution remain uncertain; physical probes have material error."
+  }
+]

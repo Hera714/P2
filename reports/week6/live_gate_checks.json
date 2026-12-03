@@ -1,0 +1,29 @@
+{
+  "dino_official": {
+    "weights": "/autodl-fs/data/data/IN-WM/runs/reproduction/dino_pair_v1/models/outputs/official/checkpoints/model_latest.pth",
+    "sha256": "e909f0cec958fc0b49a79f2e85730ae6b5f83dee61a224705f91883eb3bb74c5",
+    "config_matches": true
+  },
+  "dino_trained": {
+    "weights": "/autodl-fs/data/data/IN-WM/runs/reproduction/dino_pair_v1/models/outputs/trained/checkpoints/model_best.pth",
+    "sha256": "b8e830e96a1c7aff68e0378e9adbd99651f1fd27246cf5d923c029771c336806",
+    "config_matches": true
+  },
+  "lewm_official": {
+    "weights": "/autodl-fs/data/data/IN-WM/lewm_storage/checkpoints/w4_pair_v1/official/weights.pt",
+    "sha256": "184a65ad57f731814ae9798aab20c9b3a686a5aaad4f17a17486ca262b151ac4",
+    "config_matches": true
+  },
+  "lewm_trained": {
+    "weights": "/autodl-fs/data/data/IN-WM/lewm_storage/checkpoints/w4_pair_v1/trained/weights.pt",
+    "sha256": "fe464be68cf3b4507233e0e2f69066259321c195b09ceba2c58854518aae1b4e",
+    "config_matches": true
+  },
+  "native_lewm_cost": {
+    "zero_goal_ones_prediction_cost": 192.0,
+    "embedding_dim": 192,
+    "source": "/root/envs/lewm/lib/python3.10/site-packages/stable_worldmodel/wm/lewm/lewm.py",
+    "source_sha256": "ccc2ac2880880f85ea71a5baa2152ba97e3f6dc5cb546d27570795aa6020d3d2",
+    "reduction": "sum_over_embedding_dimensions"
+  }
+}

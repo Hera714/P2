@@ -1,0 +1,188 @@
+[
+  {
+    "backend": "dino",
+    "predicting_model": "official",
+    "case_id": "validation_000",
+    "source_model": "trained",
+    "diagnosis": "other_weight_counterfactual_lower_reference_cost; not_attributable_to_original_search",
+    "candidates": {
+      "selected": {
+        "predicted_native_cost": 1.0326476097106934,
+        "realized_native_cost": 0.9536755084991455,
+        "physical": {
+          "position": 24.912295011093608,
+          "angle_deg": 43.21203212472468,
+          "success": false
+        }
+      },
+      "reference": {
+        "predicted_native_cost": 0.12038424611091614,
+        "realized_native_cost": 0.0,
+        "physical": {
+          "position": 0.0,
+          "angle_deg": 0.0,
+          "success": true
+        }
+      }
+    },
+    "horizon": 5,
+    "history": 1,
+    "limitation": "Post-hoc CPU diagnostic; only the first executed MPC block, no claim of exclusive full-episode cause or global CEM optimality. Native alpha=1 for DINO. Reference actions never supplied to the original planner.",
+    "search_attribution_valid": false
+  },
+  {
+    "backend": "dino",
+    "predicting_model": "official",
+    "case_id": "validation_006",
+    "source_model": "official",
+    "diagnosis": "known_feasible_reference_has_lower_predicted_cost; search_gap_for_this_executed_prefix",
+    "candidates": {
+      "selected": {
+        "predicted_native_cost": 0.8422384858131409,
+        "realized_native_cost": 0.9706147313117981,
+        "physical": {
+          "position": 38.16689668347264,
+          "angle_deg": 42.71094159284734,
+          "success": false
+        }
+      },
+      "reference": {
+        "predicted_native_cost": 0.48243647813796997,
+        "realized_native_cost": 0.0,
+        "physical": {
+          "position": 0.0,
+          "angle_deg": 1.0672170578144923e-07,
+          "success": true
+        }
+      }
+    },
+    "horizon": 5,
+    "history": 1,
+    "limitation": "Post-hoc CPU diagnostic; only the first executed MPC block, no claim of exclusive full-episode cause or global CEM optimality. Native alpha=1 for DINO. Reference actions never supplied to the original planner.",
+    "search_attribution_valid": true
+  },
+  {
+    "backend": "dino",
+    "predicting_model": "official",
+    "case_id": "validation_009",
+    "source_model": "official",
+    "diagnosis": "known_feasible_reference_has_lower_predicted_cost; search_gap_for_this_executed_prefix",
+    "candidates": {
+      "selected": {
+        "predicted_native_cost": 0.2669098377227783,
+        "realized_native_cost": 0.4687177240848541,
+        "physical": {
+          "position": 51.69620959474585,
+          "angle_deg": 101.46228959318127,
+          "success": false
+        }
+      },
+      "reference": {
+        "predicted_native_cost": 0.13984167575836182,
+        "realized_native_cost": 0.0,
+        "physical": {
+          "position": 0.0,
+          "angle_deg": 0.0,
+          "success": true
+        }
+      }
+    },
+    "horizon": 5,
+    "history": 1,
+    "limitation": "Post-hoc CPU diagnostic; only the first executed MPC block, no claim of exclusive full-episode cause or global CEM optimality. Native alpha=1 for DINO. Reference actions never supplied to the original planner.",
+    "search_attribution_valid": true
+  },
+  {
+    "backend": "dino",
+    "predicting_model": "trained",
+    "case_id": "validation_000",
+    "source_model": "trained",
+    "diagnosis": "predicted_cost_ranking_reverses_realized_cost_ranking; forward_model_ranking_error",
+    "candidates": {
+      "selected": {
+        "predicted_native_cost": 0.24870926141738892,
+        "realized_native_cost": 0.9574124813079834,
+        "physical": {
+          "position": 24.912295011093608,
+          "angle_deg": 43.21203212472468,
+          "success": false
+        }
+      },
+      "reference": {
+        "predicted_native_cost": 0.4972376525402069,
+        "realized_native_cost": 0.0,
+        "physical": {
+          "position": 0.0,
+          "angle_deg": 0.0,
+          "success": true
+        }
+      }
+    },
+    "horizon": 5,
+    "history": 1,
+    "limitation": "Post-hoc CPU diagnostic; only the first executed MPC block, no claim of exclusive full-episode cause or global CEM optimality. Native alpha=1 for DINO. Reference actions never supplied to the original planner.",
+    "search_attribution_valid": true
+  },
+  {
+    "backend": "dino",
+    "predicting_model": "trained",
+    "case_id": "validation_006",
+    "source_model": "official",
+    "diagnosis": "other_weight_counterfactual_lower_reference_cost; not_attributable_to_original_search",
+    "candidates": {
+      "selected": {
+        "predicted_native_cost": 0.9780631065368652,
+        "realized_native_cost": 0.9716986417770386,
+        "physical": {
+          "position": 38.16689668347264,
+          "angle_deg": 42.71094159284734,
+          "success": false
+        }
+      },
+      "reference": {
+        "predicted_native_cost": 0.6786382794380188,
+        "realized_native_cost": 0.0,
+        "physical": {
+          "position": 0.0,
+          "angle_deg": 1.0672170578144923e-07,
+          "success": true
+        }
+      }
+    },
+    "horizon": 5,
+    "history": 1,
+    "limitation": "Post-hoc CPU diagnostic; only the first executed MPC block, no claim of exclusive full-episode cause or global CEM optimality. Native alpha=1 for DINO. Reference actions never supplied to the original planner.",
+    "search_attribution_valid": false
+  },
+  {
+    "backend": "dino",
+    "predicting_model": "trained",
+    "case_id": "validation_009",
+    "source_model": "official",
+    "diagnosis": "other_weight_counterfactual_lower_reference_cost; not_attributable_to_original_search",
+    "candidates": {
+      "selected": {
+        "predicted_native_cost": 0.882484495639801,
+        "realized_native_cost": 0.48329958319664,
+        "physical": {
+          "position": 51.69620959474585,
+          "angle_deg": 101.46228959318127,
+          "success": false
+        }
+      },
+      "reference": {
+        "predicted_native_cost": 0.5085558891296387,
+        "realized_native_cost": 0.0,
+        "physical": {
+          "position": 0.0,
+          "angle_deg": 0.0,
+          "success": true
+        }
+      }
+    },
+    "horizon": 5,
+    "history": 1,
+    "limitation": "Post-hoc CPU diagnostic; only the first executed MPC block, no claim of exclusive full-episode cause or global CEM optimality. Native alpha=1 for DINO. Reference actions never supplied to the original planner.",
+    "search_attribution_valid": false
+  }
+]

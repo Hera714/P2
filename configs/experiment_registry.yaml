@@ -57,3 +57,16 @@ w5_evaluation:
   - LeWM
   - JEPA-WM
   strict_cross_model_fairness: not_established
+w6_dynamics:
+  status: completed_individual_local_G6_diagnostics_not_exclusive_causality
+  report: reports/week6/README.md
+  gate: reports/week6/gate_g6_checklist.json
+  models: [DINO-WM, LeWM]
+  trained_best_steps: {dino: 9000, lewm: 9500}
+  training_update_budget: 10000
+  paired_rollout_windows: 30
+  rollout_source_episodes: 10
+  horizons: [1, 5, 10, 20]
+  verified_closed_loop_runs: 80
+  probe_metric_rows: 208
+  strict_cross_model_ranking: false

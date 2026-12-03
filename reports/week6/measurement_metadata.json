@@ -1,0 +1,411 @@
+{
+  "repo_commits": {
+    "dino_wm": "0a9492fa12044b852ae9e001cc74604b79c8bb0c",
+    "le-wm": "8edfeb336732b5f3ce7b8b210d0ba370a09e2cac"
+  },
+  "source_sha256": {
+    "dino_wm/models/visual_world_model.py": "931d44c0d541d95be8236f65247de9b40ac3843fe047c1a44d4a2482d1bf636f",
+    "dino_wm/datasets/pusht_dset.py": "7e630c07f34f83ed06d6ccd558d189679ab7869a4cd817ad0199d151ffe939e7",
+    "dino_wm/datasets/traj_dset.py": "cf9f538ad3d7a08768b75102df4c4be29149c6732a29845cb4f076a136cc028c",
+    "dino_wm/env/pusht/pusht_env.py": "1aaac87d49b619eed2370297d5393cd3e22e22f08bbfb2870ee1422e86ef4c3a",
+    "le-wm/jepa.py": "41bad7fd21e0f14aea4c9c3d39a9c87037e787746d953ab62cdc0677e938ce96",
+    "le-wm/train.py": "5d5666a785148635f8bcb50b49f98dd4527c5aba8a02d90206eb5d46406079d2",
+    "le-wm/eval.py": "6584f009b40550fa0df2f8dee22b9329fbfacdfaf74464aa4fd105f464795245",
+    "le-wm/utils.py": "b3e5cfce6d0eecd9510f06a7adc178edde86074e1474b899ff739ed8a5355b08"
+  },
+  "video_metadata": {
+    "train/1313": {
+      "fps": 30.0,
+      "decoded_frames": 159
+    },
+    "train/4343": {
+      "fps": 30.0,
+      "decoded_frames": 99
+    },
+    "train/2828": {
+      "fps": 30.0,
+      "decoded_frames": 143
+    },
+    "train/1919": {
+      "fps": 30.0,
+      "decoded_frames": 125
+    },
+    "train/11918": {
+      "fps": 30.0,
+      "decoded_frames": 131
+    },
+    "train/5353": {
+      "fps": 30.0,
+      "decoded_frames": 138
+    },
+    "train/14847": {
+      "fps": 30.0,
+      "decoded_frames": 69
+    },
+    "train/1212": {
+      "fps": 30.0,
+      "decoded_frames": 117
+    },
+    "train/4646": {
+      "fps": 30.0,
+      "decoded_frames": 160
+    },
+    "train/4949": {
+      "fps": 30.0,
+      "decoded_frames": 166
+    },
+    "train/12322": {
+      "fps": 30.0,
+      "decoded_frames": 145
+    },
+    "train/7272": {
+      "fps": 30.0,
+      "decoded_frames": 133
+    },
+    "train/10100": {
+      "fps": 30.0,
+      "decoded_frames": 186
+    },
+    "train/7777": {
+      "fps": 30.0,
+      "decoded_frames": 64
+    },
+    "train/9797": {
+      "fps": 30.0,
+      "decoded_frames": 127
+    },
+    "train/9090": {
+      "fps": 30.0,
+      "decoded_frames": 112
+    },
+    "train/16059": {
+      "fps": 30.0,
+      "decoded_frames": 197
+    },
+    "train/5959": {
+      "fps": 30.0,
+      "decoded_frames": 107
+    },
+    "train/14342": {
+      "fps": 30.0,
+      "decoded_frames": 106
+    },
+    "train/16463": {
+      "fps": 30.0,
+      "decoded_frames": 97
+    },
+    "train/5050": {
+      "fps": 30.0,
+      "decoded_frames": 188
+    },
+    "train/10201": {
+      "fps": 30.0,
+      "decoded_frames": 155
+    },
+    "train/12120": {
+      "fps": 30.0,
+      "decoded_frames": 131
+    },
+    "train/16665": {
+      "fps": 30.0,
+      "decoded_frames": 148
+    },
+    "train/3636": {
+      "fps": 30.0,
+      "decoded_frames": 146
+    },
+    "train/13736": {
+      "fps": 30.0,
+      "decoded_frames": 65
+    },
+    "train/11716": {
+      "fps": 30.0,
+      "decoded_frames": 125
+    },
+    "train/15453": {
+      "fps": 30.0,
+      "decoded_frames": 73
+    },
+    "train/3030": {
+      "fps": 30.0,
+      "decoded_frames": 133
+    },
+    "train/6161": {
+      "fps": 30.0,
+      "decoded_frames": 141
+    },
+    "train/9898": {
+      "fps": 30.0,
+      "decoded_frames": 141
+    },
+    "train/6262": {
+      "fps": 30.0,
+      "decoded_frames": 94
+    },
+    "train/18483": {
+      "fps": 30.0,
+      "decoded_frames": 105
+    },
+    "train/6565": {
+      "fps": 30.0,
+      "decoded_frames": 105
+    },
+    "train/10504": {
+      "fps": 30.0,
+      "decoded_frames": 68
+    },
+    "train/3535": {
+      "fps": 30.0,
+      "decoded_frames": 127
+    },
+    "train/12524": {
+      "fps": 30.0,
+      "decoded_frames": 205
+    },
+    "train/2525": {
+      "fps": 30.0,
+      "decoded_frames": 67
+    },
+    "train/4242": {
+      "fps": 30.0,
+      "decoded_frames": 82
+    },
+    "train/14039": {
+      "fps": 30.0,
+      "decoded_frames": 95
+    },
+    "train/16968": {
+      "fps": 30.0,
+      "decoded_frames": 67
+    },
+    "train/3737": {
+      "fps": 30.0,
+      "decoded_frames": 137
+    },
+    "train/13837": {
+      "fps": 30.0,
+      "decoded_frames": 113
+    },
+    "train/15251": {
+      "fps": 30.0,
+      "decoded_frames": 97
+    },
+    "train/3131": {
+      "fps": 30.0,
+      "decoded_frames": 142
+    },
+    "train/3232": {
+      "fps": 30.0,
+      "decoded_frames": 115
+    },
+    "train/16261": {
+      "fps": 30.0,
+      "decoded_frames": 103
+    },
+    "train/7373": {
+      "fps": 30.0,
+      "decoded_frames": 115
+    },
+    "train/11413": {
+      "fps": 30.0,
+      "decoded_frames": 149
+    },
+    "train/17170": {
+      "fps": 30.0,
+      "decoded_frames": 126
+    },
+    "train/7070": {
+      "fps": 30.0,
+      "decoded_frames": 107
+    },
+    "train/6060": {
+      "fps": 30.0,
+      "decoded_frames": 170
+    },
+    "train/5252": {
+      "fps": 30.0,
+      "decoded_frames": 110
+    },
+    "train/15756": {
+      "fps": 30.0,
+      "decoded_frames": 78
+    },
+    "train/17372": {
+      "fps": 30.0,
+      "decoded_frames": 102
+    },
+    "train/17271": {
+      "fps": 30.0,
+      "decoded_frames": 204
+    },
+    "train/12221": {
+      "fps": 30.0,
+      "decoded_frames": 159
+    },
+    "train/5151": {
+      "fps": 30.0,
+      "decoded_frames": 152
+    },
+    "train/11312": {
+      "fps": 30.0,
+      "decoded_frames": 186
+    },
+    "train/17574": {
+      "fps": 30.0,
+      "decoded_frames": 146
+    },
+    "train/5858": {
+      "fps": 30.0,
+      "decoded_frames": 148
+    },
+    "train/1818": {
+      "fps": 30.0,
+      "decoded_frames": 83
+    },
+    "train/1515": {
+      "fps": 30.0,
+      "decoded_frames": 137
+    },
+    "train/4545": {
+      "fps": 30.0,
+      "decoded_frames": 71
+    },
+    "train/2626": {
+      "fps": 30.0,
+      "decoded_frames": 141
+    },
+    "train/8989": {
+      "fps": 30.0,
+      "decoded_frames": 60
+    },
+    "train/1010": {
+      "fps": 30.0,
+      "decoded_frames": 117
+    },
+    "train/18281": {
+      "fps": 30.0,
+      "decoded_frames": 75
+    },
+    "train/808": {
+      "fps": 30.0,
+      "decoded_frames": 185
+    },
+    "train/7474": {
+      "fps": 30.0,
+      "decoded_frames": 165
+    },
+    "train/1717": {
+      "fps": 30.0,
+      "decoded_frames": 90
+    },
+    "train/9999": {
+      "fps": 30.0,
+      "decoded_frames": 92
+    },
+    "train/13635": {
+      "fps": 30.0,
+      "decoded_frames": 123
+    },
+    "train/2424": {
+      "fps": 30.0,
+      "decoded_frames": 107
+    },
+    "train/15958": {
+      "fps": 30.0,
+      "decoded_frames": 178
+    },
+    "train/12625": {
+      "fps": 30.0,
+      "decoded_frames": 56
+    },
+    "train/10706": {
+      "fps": 30.0,
+      "decoded_frames": 98
+    },
+    "train/101": {
+      "fps": 30.0,
+      "decoded_frames": 131
+    },
+    "train/2020": {
+      "fps": 30.0,
+      "decoded_frames": 140
+    },
+    "train/14645": {
+      "fps": 30.0,
+      "decoded_frames": 156
+    },
+    "val/2": {
+      "fps": 30.0,
+      "decoded_frames": 161
+    },
+    "val/4": {
+      "fps": 30.0,
+      "decoded_frames": 150
+    },
+    "val/7": {
+      "fps": 30.0,
+      "decoded_frames": 122
+    },
+    "val/9": {
+      "fps": 30.0,
+      "decoded_frames": 126
+    },
+    "val/12": {
+      "fps": 30.0,
+      "decoded_frames": 167
+    },
+    "val/13": {
+      "fps": 30.0,
+      "decoded_frames": 118
+    },
+    "val/14": {
+      "fps": 30.0,
+      "decoded_frames": 167
+    },
+    "val/15": {
+      "fps": 30.0,
+      "decoded_frames": 134
+    },
+    "val/18": {
+      "fps": 30.0,
+      "decoded_frames": 133
+    },
+    "val/20": {
+      "fps": 30.0,
+      "decoded_frames": 155
+    }
+  },
+  "time_contract": {
+    "control_hz": 10,
+    "control_dt_seconds": 0.1,
+    "physics_hz": 100,
+    "physics_dt_seconds": 0.01,
+    "physics_substeps_per_control": 10,
+    "model_frameskip": 5,
+    "model_dt_seconds": 0.5,
+    "horizons": [
+      1,
+      5,
+      10,
+      20
+    ],
+    "control_steps": [
+      5,
+      25,
+      50,
+      100
+    ],
+    "elapsed_seconds": [
+      0.5,
+      2.5,
+      5,
+      10
+    ]
+  },
+  "history_alignment": "Main initial frames at 0,5,10; target horizon h at control index 10+5*h; free feedback starts with prediction at index15.",
+  "window_length": "115 frames conservative native slicer rule; minimal exact endpoint requirement is 111. Exclusion counts describe the conservative native rule.",
+  "velocities": "State columns5:7 are agent velocity in native environment coordinate units per second; no object velocity head or metre calibration claimed.",
+  "data_sources": "Main rollout uses DINO original validation videos/state/actions for both backends, with native preprocessing and own action normalizer; LeWM is a task/data reference protocol, not its native training-HDF5 test split.",
+  "action_response_control": "All normalized action values replaced by zero, corresponding to native normalizer mean action, not physical zero action.",
+  "decoder": "Unused DINO image decoder allocation omitted only for latent measurement; no predictor/feedback mechanism changed."
+}

@@ -1,0 +1,31 @@
+{
+  "backend": "dino",
+  "device": "cpu",
+  "native_vs_shared_adapter_max_abs": 0.0,
+  "features": {
+    "visual": [
+      1,
+      23,
+      196,
+      384
+    ],
+    "proprio": [
+      1,
+      23,
+      10
+    ]
+  },
+  "rollout": {
+    "visual": [
+      1,
+      23,
+      196,
+      384
+    ],
+    "proprio": [
+      1,
+      23,
+      10
+    ]
+  }
+}

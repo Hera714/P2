@@ -1,0 +1,134 @@
+[
+  {
+    "backend": "lewm",
+    "predicting_model": "official",
+    "case_id": "smoke_000",
+    "source_model": "trained",
+    "diagnosis": "other_weight_counterfactual_lower_reference_cost; not_attributable_to_original_search",
+    "candidates": {
+      "selected": {
+        "predicted_native_cost": 190.56068801879883,
+        "realized_native_cost": 217.51036834716797,
+        "physical": {
+          "position": 139.24321824865163,
+          "angle_deg": 1.565708924100168,
+          "success": false
+        }
+      },
+      "reference": {
+        "predicted_native_cost": 3.367843508720398,
+        "realized_native_cost": 0.4527503103017807,
+        "physical": {
+          "position": 7.877255399226628e-06,
+          "angle_deg": 1.680187276939037e-06,
+          "success": true
+        }
+      }
+    },
+    "horizon": 5,
+    "history": 1,
+    "limitation": "Post-hoc CPU diagnostic; only the first executed MPC block, no claim of exclusive full-episode cause or global CEM optimality. Native alpha=1 for DINO. Reference actions never supplied to the original planner.",
+    "search_attribution_valid": false,
+    "native_cost_reduction": "sum_192",
+    "conversion": "Exact constant scaling of stored mean squared errors by native embedding dimension192; no inference rerun"
+  },
+  {
+    "backend": "lewm",
+    "predicting_model": "official",
+    "case_id": "smoke_010",
+    "source_model": "official",
+    "diagnosis": "predicted_cost_ranking_reverses_realized_cost_ranking; forward_model_ranking_error",
+    "candidates": {
+      "selected": {
+        "predicted_native_cost": 5.106894135475159,
+        "realized_native_cost": 317.8198928833008,
+        "physical": {
+          "position": 31.070644082505147,
+          "angle_deg": 9.56468239092314,
+          "success": false
+        }
+      },
+      "reference": {
+        "predicted_native_cost": 53.70491409301758,
+        "realized_native_cost": 0.26931852847337723,
+        "physical": {
+          "position": 1.716985519266661e-05,
+          "angle_deg": 4.811825638068144e-06,
+          "success": true
+        }
+      }
+    },
+    "horizon": 5,
+    "history": 1,
+    "limitation": "Post-hoc CPU diagnostic; only the first executed MPC block, no claim of exclusive full-episode cause or global CEM optimality. Native alpha=1 for DINO. Reference actions never supplied to the original planner.",
+    "search_attribution_valid": true,
+    "native_cost_reduction": "sum_192",
+    "conversion": "Exact constant scaling of stored mean squared errors by native embedding dimension192; no inference rerun"
+  },
+  {
+    "backend": "lewm",
+    "predicting_model": "trained",
+    "case_id": "smoke_000",
+    "source_model": "trained",
+    "diagnosis": "predicted_cost_ranking_reverses_realized_cost_ranking; forward_model_ranking_error",
+    "candidates": {
+      "selected": {
+        "predicted_native_cost": 11.935634851455688,
+        "realized_native_cost": 56.114410400390625,
+        "physical": {
+          "position": 139.24321824865163,
+          "angle_deg": 1.565708924100168,
+          "success": false
+        }
+      },
+      "reference": {
+        "predicted_native_cost": 13.561233043670654,
+        "realized_native_cost": 0.26531553268432617,
+        "physical": {
+          "position": 7.877255399226628e-06,
+          "angle_deg": 1.680187276939037e-06,
+          "success": true
+        }
+      }
+    },
+    "horizon": 5,
+    "history": 1,
+    "limitation": "Post-hoc CPU diagnostic; only the first executed MPC block, no claim of exclusive full-episode cause or global CEM optimality. Native alpha=1 for DINO. Reference actions never supplied to the original planner.",
+    "search_attribution_valid": true,
+    "native_cost_reduction": "sum_192",
+    "conversion": "Exact constant scaling of stored mean squared errors by native embedding dimension192; no inference rerun"
+  },
+  {
+    "backend": "lewm",
+    "predicting_model": "trained",
+    "case_id": "smoke_010",
+    "source_model": "official",
+    "diagnosis": "other_weight_counterfactual_lower_reference_cost; not_attributable_to_original_search",
+    "candidates": {
+      "selected": {
+        "predicted_native_cost": 106.0396614074707,
+        "realized_native_cost": 114.4500846862793,
+        "physical": {
+          "position": 31.070644082505147,
+          "angle_deg": 9.56468239092314,
+          "success": false
+        }
+      },
+      "reference": {
+        "predicted_native_cost": 57.80752944946289,
+        "realized_native_cost": 0.4285886585712433,
+        "physical": {
+          "position": 1.716985519266661e-05,
+          "angle_deg": 4.811825638068144e-06,
+          "success": true
+        }
+      }
+    },
+    "horizon": 5,
+    "history": 1,
+    "limitation": "Post-hoc CPU diagnostic; only the first executed MPC block, no claim of exclusive full-episode cause or global CEM optimality. Native alpha=1 for DINO. Reference actions never supplied to the original planner.",
+    "search_attribution_valid": false,
+    "native_cost_reduction": "sum_192",
+    "conversion": "Exact constant scaling of stored mean squared errors by native embedding dimension192; no inference rerun"
+  }
+]

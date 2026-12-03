@@ -1,0 +1,7 @@
+{
+  "main_cohort": "30 windows /10 episodes; complete1/5/10/20 horizons",
+  "excluded_short_val_episodes": 11,
+  "offline_short_sequence_supplement": "not_run; no short sequences represented as20-step results",
+  "closed_loop_supplement": "80 W5 executed trajectories; native history1/effective horizons<=15; separately in failure_episode_metrics.csv",
+  "comparison_boundary": "Do not merge single-frame executed-action diagnostics into three-frame offline main curve."
+}

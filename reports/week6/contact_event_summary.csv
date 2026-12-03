@@ -1,0 +1,5 @@
+backend,model,total,eligible,eligible_sources,increased,median_change,no_contact,no_pre_contact_prediction,contact_after_last_full_model_step
+dino,official,20,7,5,5,0.022533461451530457,5,8,0
+dino,trained,20,6,5,6,0.06432708725333214,6,8,0
+lewm,official,20,5,5,5,0.1699133664369583,0,14,1
+lewm,trained,20,3,2,1,-0.018509432673454285,1,16,0

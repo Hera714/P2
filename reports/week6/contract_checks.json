@@ -1,0 +1,30 @@
+{
+  "dino_official": {
+    "cases": 30,
+    "first_free_teacher_max_abs": 0,
+    "finite": true
+  },
+  "dino_trained": {
+    "cases": 30,
+    "first_free_teacher_max_abs": 0,
+    "finite": true
+  },
+  "lewm_official": {
+    "cases": 30,
+    "first_free_teacher_max_abs": 2.1457672119140625e-06,
+    "finite": true
+  },
+  "lewm_trained": {
+    "cases": 30,
+    "first_free_teacher_max_abs": 3.606081008911133e-06,
+    "finite": true
+  },
+  "dino_real_visual_shared_max_abs": 0,
+  "lewm_h5_matches_dino_train_sampled": {
+    "episodes": 32,
+    "max_state_abs": 1.8159577393817017e-05,
+    "all_episode_lengths_equal": true
+  },
+  "lewm_best_global_step": 9500,
+  "lewm_last_global_step": 10000
+}

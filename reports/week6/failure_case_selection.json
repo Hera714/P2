@@ -1,0 +1,44 @@
+[
+  {
+    "backend": "dino",
+    "category": "official1_trained0",
+    "case_id": "validation_000",
+    "rule": "lexicographically first case in each paired success category; no error-based selection"
+  },
+  {
+    "backend": "dino",
+    "category": "official1_trained1",
+    "case_id": "validation_001",
+    "rule": "lexicographically first case in each paired success category; no error-based selection"
+  },
+  {
+    "backend": "dino",
+    "category": "official0_trained1",
+    "case_id": "validation_006",
+    "rule": "lexicographically first case in each paired success category; no error-based selection"
+  },
+  {
+    "backend": "dino",
+    "category": "official0_trained0",
+    "case_id": "validation_009",
+    "rule": "lexicographically first case in each paired success category; no error-based selection"
+  },
+  {
+    "backend": "lewm",
+    "category": "official1_trained0",
+    "case_id": "smoke_000",
+    "rule": "lexicographically first case in each paired success category; no error-based selection"
+  },
+  {
+    "backend": "lewm",
+    "category": "official1_trained1",
+    "case_id": "smoke_001",
+    "rule": "lexicographically first case in each paired success category; no error-based selection"
+  },
+  {
+    "backend": "lewm",
+    "category": "official0_trained0",
+    "case_id": "smoke_010",
+    "rule": "lexicographically first case in each paired success category; no error-based selection"
+  }
+]

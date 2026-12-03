@@ -1,0 +1,42 @@
+[
+  {
+    "backend": "dino",
+    "model": "official",
+    "predictor": "first_step_latent_mse",
+    "outcome": "source_episode_mean_success",
+    "rho": -0.474341649025257,
+    "source_episodes": 7,
+    "windows": 20,
+    "limitation": "Exploratory grouped association; different native protocols and few sources; no causal interpretation."
+  },
+  {
+    "backend": "dino",
+    "model": "trained",
+    "predictor": "first_step_latent_mse",
+    "outcome": "source_episode_mean_success",
+    "rho": -0.668153104781061,
+    "source_episodes": 7,
+    "windows": 20,
+    "limitation": "Exploratory grouped association; different native protocols and few sources; no causal interpretation."
+  },
+  {
+    "backend": "lewm",
+    "model": "official",
+    "predictor": "first_step_latent_mse",
+    "outcome": "source_episode_mean_success",
+    "rho": -0.48997894350611143,
+    "source_episodes": 7,
+    "windows": 20,
+    "limitation": "Exploratory grouped association; different native protocols and few sources; no causal interpretation."
+  },
+  {
+    "backend": "lewm",
+    "model": "trained",
+    "predictor": "first_step_latent_mse",
+    "outcome": "source_episode_mean_success",
+    "rho": 0.2041241452319315,
+    "source_episodes": 7,
+    "windows": 20,
+    "limitation": "Exploratory grouped association; different native protocols and few sources; no causal interpretation."
+  }
+]

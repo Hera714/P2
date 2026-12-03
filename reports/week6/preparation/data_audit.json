@@ -1,0 +1,78 @@
+{
+  "source_counts": {
+    "train": 18685,
+    "val": 21
+  },
+  "source_proxy_groups": {
+    "train": 185,
+    "val": 21
+  },
+  "train_val_shared_initial_object_groups": 0,
+  "probe_train_dev_groups_disjoint": true,
+  "probe_excludes_all_eval_initial_object_groups": true,
+  "manifest_sha256": {
+    "probe_train": "bd8ae0f45164fb84bfd5b0ae764040723216653372dd2d7a5df6fc9e14efc01d",
+    "probe_dev": "dad5192517ae66266e5a10514e3139712613b6a7c0bdbc09795f5fc7fdcca499",
+    "rollout_eval": "9d25e2bd4cde2d33292b8ca052b1f66084fc1958749262c1c0a3834aa1dd1ef9"
+  },
+  "selected": {
+    "probe_train": {
+      "windows": 64,
+      "episodes": 64,
+      "groups": 64
+    },
+    "probe_dev": {
+      "windows": 16,
+      "episodes": 16,
+      "groups": 16
+    },
+    "rollout_eval": {
+      "windows": 30,
+      "episodes": 10,
+      "groups": 10
+    }
+  },
+  "length_filter": {
+    "1": {
+      "train": {
+        "eligible": 18685,
+        "excluded": 0
+      },
+      "val": {
+        "eligible": 21,
+        "excluded": 0
+      }
+    },
+    "5": {
+      "train": {
+        "eligible": 18685,
+        "excluded": 0
+      },
+      "val": {
+        "eligible": 21,
+        "excluded": 0
+      }
+    },
+    "10": {
+      "train": {
+        "eligible": 18180,
+        "excluded": 505
+      },
+      "val": {
+        "eligible": 21,
+        "excluded": 0
+      }
+    },
+    "20": {
+      "train": {
+        "eligible": 11009,
+        "excluded": 7676
+      },
+      "val": {
+        "eligible": 10,
+        "excluded": 11
+      }
+    }
+  },
+  "group_limit": "Pose grouping is conservative for exact initial-pose replicas; it does not establish independent demonstration provenance."
+}

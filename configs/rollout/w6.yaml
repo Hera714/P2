@@ -1,0 +1,55 @@
+protocol_id: w6_native_latent_rollout_v1
+date: 2026-12-03
+backends: [dino, lewm]
+weights: [official, trained_best]
+trained_checkpoint_steps: {dino: 9000, lewm: 9500}
+world_model_training_budget: 10000
+history_size: 3
+frameskip: 5
+horizons: [1, 5, 10, 20]
+control_steps: [5, 25, 50, 100]
+control_hz: 10
+physics_hz: 100
+source_video_encoding_fps: 30
+window_rule: conservative_native_slicer_115_frames
+eval_manifest: data/manifests/w6/rollout_eval.json
+probe_train_manifest: data/manifests/w6/probe_train.json
+probe_dev_manifest: data/manifests/w6/probe_dev.json
+seed: 20261203
+probe:
+  type: ridge
+  alpha_candidates: [0.01, 1.0, 100.0]
+  train_groups: 64
+  dev_groups: 16
+  frames_per_group: 8
+  fit_split: probe_train
+  selection_split: probe_dev
+  shared_dino_visual_probe: true
+latent_standardization:
+  fit_split: probe_train
+  channel_std_floor: 0.001
+bootstrap:
+  unit: source_episode
+  resamples: 2000
+  seed: 20261203
+closed_loop:
+  history_size: 1
+  max_horizon: 15
+  replay_absolute_tolerance: 0.001
+  dino_source: runs/week5_dino/budget_v2_v1/iterations30_seedoffset0
+  lewm_source: runs/week5_lewm/common_smoke20_v1
+  actions: actual_recorded_physical_control_actions
+  response_control: native_mean_action_normalized_zero
+ranking_diagnostic:
+  device: cpu
+  horizon: 5
+  history_size: 1
+  compare: [executed_first_mpc_block, reachable_original_reference]
+  rerun_cem: false
+  reference_actions_supplied_to_original_planner: false
+limitations:
+  - Pose grouping is a source proxy, not a proof of independent original demonstrations.
+  - Existing W5 sources were already inspected; not a newly sealed test.
+  - Different latent representations cannot be ranked by raw or standardized MSE.
+  - Physical probe error is material and is reported separately.
+  - Local ranking diagnostics do not establish exclusive full-episode causality.

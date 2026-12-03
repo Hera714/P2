@@ -1,0 +1,19 @@
+{
+  "lewm_mean": [
+    -0.007812564379916172,
+    0.006860687229453032
+  ],
+  "lewm_scale": [
+    0.20846744284501714,
+    0.20674862637362224
+  ],
+  "dino_mean": [
+    -0.0087,
+    0.0068
+  ],
+  "dino_std": [
+    0.2019,
+    0.2002
+  ],
+  "lewm_scope": "Fit to native entire training HDF5 action column, matching official planning; no eval fitting."
+}

@@ -1,0 +1,85 @@
+{
+  "requirements": [
+    {
+      "item": "manifest_and_screening",
+      "status": "passed",
+      "paths": [
+        "data/manifests/w6_rollout_eval.json",
+        "data/manifests/w6_rollout_probe_train.json",
+        "data/manifests/w6_rollout_probe_dev.json"
+      ]
+    },
+    {
+      "item": "versions_configs_time_feedback_replay_isolation",
+      "status": "passed",
+      "paths": [
+        "configs/rollout/",
+        "reports/w6_data_audit.md",
+        "reports/week6/contract_checks.json",
+        "reports/week6/model_provenance.json"
+      ]
+    },
+    {
+      "item": "paired_horizon_metrics",
+      "status": "passed",
+      "path": "reports/rollout_horizon.csv",
+      "rows": 288,
+      "windows": 30,
+      "sources": 10,
+      "horizons": [
+        1,
+        5,
+        10,
+        20
+      ],
+      "short_supplement": "explicitly not_run; separate status and closed-loop table"
+    },
+    {
+      "item": "probe_true_and_predicted",
+      "status": "passed",
+      "path": "reports/probe_metrics.csv",
+      "rows": 208,
+      "modes": [
+        "real_encoding",
+        "free",
+        "teacher_forced_one_step"
+      ]
+    },
+    {
+      "item": "figures_and_numeric_sources",
+      "status": "passed",
+      "paths": [
+        "figures/rollout_error_vs_horizon.png",
+        "figures/failure_case_*.png",
+        "reports/week6/rollout_per_window.csv",
+        "reports/week6/failure/"
+      ]
+    },
+    {
+      "item": "failure_evidence_and_alternatives",
+      "status": "passed",
+      "paths": [
+        "reports/w6_failure_analysis.md",
+        "reports/week6/candidate_ranking.csv",
+        "docs/w6_research_questions.md"
+      ]
+    }
+  ],
+  "dino_gate": {
+    "status": "passed_local_diagnostic",
+    "prediction_evidence": "trained/validation_000",
+    "search_gap_evidence": "official/validation_006"
+  },
+  "lewm_gate": {
+    "status": "passed_local_diagnostic",
+    "prediction_evidence": "official/smoke_010"
+  },
+  "cross_model_gate": "Both backends individually accepted; protocols/latent scales retained; no merged model ranking.",
+  "remaining_required_gpu_work": false,
+  "unresolved": [
+    "Exclusive full-episode failure cause",
+    "General goal representation adequacy",
+    "Probe physical precision",
+    "History-length causal ablation (discussion only)"
+  ]
+}

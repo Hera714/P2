@@ -1,0 +1,272 @@
+[
+  {
+    "figure": "figures\\candidate_cost_diagnostic.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\candidate_cost_diagnostic.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 8.0,
+      "text_run_count": 1,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\dino_physical_probe_error.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\dino_physical_probe_error.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 8.0,
+      "text_run_count": 5,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\failure_case_dino_official0_trained0_official.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\failure_case_dino_official0_trained0_official.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 7.0,
+      "text_run_count": 2,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\failure_case_dino_official0_trained0_trained.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\failure_case_dino_official0_trained0_trained.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 7.0,
+      "text_run_count": 2,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\failure_case_dino_official0_trained1_official.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\failure_case_dino_official0_trained1_official.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 7.0,
+      "text_run_count": 2,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\failure_case_dino_official0_trained1_trained.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\failure_case_dino_official0_trained1_trained.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 7.0,
+      "text_run_count": 2,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\failure_case_dino_official1_trained0_official.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\failure_case_dino_official1_trained0_official.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 7.0,
+      "text_run_count": 2,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\failure_case_dino_official1_trained0_trained.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\failure_case_dino_official1_trained0_trained.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 7.0,
+      "text_run_count": 2,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\failure_case_dino_official1_trained1_official.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\failure_case_dino_official1_trained1_official.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 7.0,
+      "text_run_count": 2,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\failure_case_dino_official1_trained1_trained.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\failure_case_dino_official1_trained1_trained.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 7.0,
+      "text_run_count": 2,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\failure_case_lewm_official0_trained0_official.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\failure_case_lewm_official0_trained0_official.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 7.0,
+      "text_run_count": 2,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\failure_case_lewm_official0_trained0_trained.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\failure_case_lewm_official0_trained0_trained.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 7.0,
+      "text_run_count": 2,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\failure_case_lewm_official1_trained0_official.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\failure_case_lewm_official1_trained0_official.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 7.0,
+      "text_run_count": 2,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\failure_case_lewm_official1_trained0_trained.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\failure_case_lewm_official1_trained0_trained.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 7.0,
+      "text_run_count": 2,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\failure_case_lewm_official1_trained1_official.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\failure_case_lewm_official1_trained1_official.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 7.0,
+      "text_run_count": 2,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\failure_case_lewm_official1_trained1_trained.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\failure_case_lewm_official1_trained1_trained.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 7.0,
+      "text_run_count": 2,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\lewm_physical_probe_error.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\lewm_physical_probe_error.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 8.0,
+      "text_run_count": 5,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "figure": "figures\\rollout_error_vs_horizon.pdf",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "text_audit": {
+      "pdf": "figures\\rollout_error_vs_horizon.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 8.0,
+      "text_run_count": 7,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  }
+]

@@ -1,0 +1,5 @@
+backend,model,sources,windows,rho,leave_one_source_min,leave_one_source_max,valid_leave_one_source,scope
+dino,official,7,20,-0.474341649025257,-0.8280786712108252,-0.39279220242478635,7,"source-level descriptive sensitivity, not confidence interval or causal effect"
+dino,trained,7,20,-0.668153104781061,-0.8451542547285166,-0.39279220242478635,7,"source-level descriptive sensitivity, not confidence interval or causal effect"
+lewm,official,7,20,-0.48997894350611143,-0.8451542547285166,-0.39279220242478635,7,"source-level descriptive sensitivity, not confidence interval or causal effect"
+lewm,trained,7,20,0.2041241452319315,0.13093073414159545,0.39279220242478635,6,"source-level descriptive sensitivity, not confidence interval or causal effect"

@@ -67,3 +67,9 @@ Both self-trained models completed environment planning with successful cases. [
 - [Core metric CSV](reports/w5_final/all_metrics.csv)
 
 DINO/LeWM: 20/50/100 paired evaluation stages and 360 budget runs per family. JEPA official checkpoint: 20 task-reference cases; LeWM additionally evaluated the same DINO-source 20 cases. 1,460 main run records include repeated budgets and seeds, not independent trajectories. Native timing, resets, representations and stopping differ; results do not establish a strictly fair cross-model ranking. Weights/data/NPZ trajectories stay on the server.
+
+## W6：预测与规划的局部诊断
+
+本轮旨在解释模型对未来的预测与真实执行在哪里不一致。两模型各官方/自训权重完成30窗口/10来源的1/5/10/20步固定动作预测，80条W5闭环轨迹重放匹配；可达参考动作对照分别定位了局部预测代价排序错误和已知候选搜索差距。Probe自身误差明显，物理细节与整条episode的唯一根因仍有限制，不作跨latent数值排名。
+
+[完整报告](reports/week6/README.md)按目的、方法、结果和结论组织；[Gate逐项核验](reports/week6/gate_g6_checklist.json)、[数据审计](reports/w6_data_audit.md)、[研究取舍](docs/w6_research_questions.md)、[运行手册](week6_rollout/RUNBOOK.md)和[核心指标](reports/rollout_horizon.csv)可独立复核。原始权重、数据与大缓存留服务器，Git只保存核心数值、轻量Probe、配置、代码和18组图。

@@ -1,0 +1,9 @@
+backend,model,before,after,paired_runs,source_episodes,successes_before,successes_after,gained,lost,net
+dino,official,10,30,60,7,54,53,0,1,-1
+dino,official,30,60,60,7,53,53,0,0,0
+dino,trained,10,30,60,7,48,51,3,0,3
+dino,trained,30,60,60,7,51,52,1,0,1
+lewm,official,10,30,60,20,41,43,3,1,2
+lewm,official,30,60,60,20,43,43,2,2,0
+lewm,trained,10,30,60,20,8,11,7,4,3
+lewm,trained,30,60,60,20,11,9,1,3,-2

@@ -1,0 +1,24 @@
+{
+  "extract_as_run.py": {
+    "bytes": 8255,
+    "sha256": "d946133b60453a742cab01eb60e34f2da7d30a15894200d8f6b88aa837452537"
+  },
+  "inventory.json": {
+    "bytes": 241450,
+    "sha256": "a3d0fa031360bfcb9b1607ad6407df975deb5d4d54b909ceb6bb04b48b81ce8c"
+  },
+  "data_audit.json": {
+    "bytes": 1673,
+    "sha256": "547cde0d7a91b427939f8f882ede0caf33fb1bc8a7126d7bfa03a3a57a7e0595"
+  },
+  "dino_replays": {
+    "n": 40,
+    "max_error": 0.0,
+    "matches": 40
+  },
+  "lewm_replays": {
+    "n": 40,
+    "max_error": 3.0511617410411418e-05,
+    "matches": 40
+  }
+}

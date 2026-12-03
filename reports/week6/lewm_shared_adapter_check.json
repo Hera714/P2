@@ -1,0 +1,19 @@
+{
+  "backend": "lewm",
+  "device": "cpu",
+  "native_vs_shared_adapter_max_abs": 0.0,
+  "features": {
+    "embedding": [
+      1,
+      23,
+      192
+    ]
+  },
+  "rollout": {
+    "embedding": [
+      1,
+      23,
+      192
+    ]
+  }
+}

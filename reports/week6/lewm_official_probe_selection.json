@@ -1,0 +1,22 @@
+{
+  "selection": [
+    {
+      "alpha": 0.01,
+      "dev_standardized_target_mse": 0.37424687667399487
+    },
+    {
+      "alpha": 1.0,
+      "dev_standardized_target_mse": 0.47933303426453056
+    },
+    {
+      "alpha": 100.0,
+      "dev_standardized_target_mse": 1.0095544899559221
+    }
+  ],
+  "chosen_alpha": 0.01,
+  "feature": "DINO spatial pooled 4x4 patch embeddings plus proprio embedding / LeWM native CLS embedding",
+  "train_frames": 512,
+  "dev_frames": 128,
+  "target": "agent/object coordinates; sin/cos angle; agent velocity",
+  "limitation": "Linear probe has no guarantee on predicted latent distribution; report real-encoding error separately."
+}
