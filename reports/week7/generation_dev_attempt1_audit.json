@@ -1,0 +1,25 @@
+{
+  "groups_done": 16,
+  "cases": 27,
+  "rejections": {
+    "ood_illegal_geometry_or_initial_penetration": 3769,
+    "id_illegal_geometry_or_initial_penetration": 1232
+  },
+  "failed_groups": [
+    {
+      "group": "245b92f119dd65ea",
+      "accepted": 0,
+      "candidate_windows": 2926
+    },
+    {
+      "group": "a367742ef9d7d502",
+      "accepted": 0,
+      "candidate_windows": 5218
+    },
+    {
+      "group": "7757724d701b27cf",
+      "accepted": 1,
+      "candidate_windows": 4873
+    }
+  ]
+}

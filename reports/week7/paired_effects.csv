@@ -1,0 +1,15 @@
+backend,model,condition,paired_cases,id_minus_intervention,ci_low,ci_high,interpretation
+dino,dino_cov100,ood,60,0.2,0.03333333333333333,0.36666666666666664,decline supported within this protocol
+dino,dino_cov30,ood,60,0.2833333333333333,0.11666666666666667,0.43333333333333335,decline supported within this protocol
+dino,dino_official,ood,60,-0.016666666666666666,-0.06666666666666667,0.03333333333333333,uncertain; interval includes zero
+dino,dino_official,appearance,60,0.0,-0.05,0.05,uncertain; interval includes zero
+dino,dino_official,execution,60,0.016666666666666666,-0.03333333333333333,0.08333333333333333,uncertain; interval includes zero
+dino,dino_trained,ood,60,0.06666666666666667,-0.03333333333333333,0.18333333333333332,uncertain; interval includes zero
+dino,dino_trained,appearance,60,0.016666666666666666,-0.06666666666666667,0.11666666666666667,uncertain; interval includes zero
+dino,dino_trained,execution,60,0.05,-0.03333333333333333,0.13333333333333333,uncertain; interval includes zero
+lewm,lewm_official,ood,60,0.016666666666666666,-0.11666666666666667,0.15,uncertain; interval includes zero
+lewm,lewm_official,appearance,60,-0.016666666666666666,-0.06666666666666667,0.03333333333333333,uncertain; interval includes zero
+lewm,lewm_official,execution,60,-0.016666666666666666,-0.05,0.0,uncertain; interval includes zero
+lewm,lewm_trained,ood,60,-0.03333333333333333,-0.11666666666666667,0.05,uncertain; interval includes zero
+lewm,lewm_trained,appearance,60,0.08333333333333333,0.0,0.16666666666666666,uncertain; interval includes zero
+lewm,lewm_trained,execution,60,0.0,0.0,0.0,uncertain; interval includes zero

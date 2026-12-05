@@ -1,0 +1,49 @@
+{
+  "dev_only": true,
+  "model_outcomes_used": false,
+  "color_candidates": [
+    {
+      "red_blue_gain": 0.95,
+      "mean_contrast_retention": 0.9622829504186742,
+      "min_contrast_retention": 0.9614781873567224,
+      "mean_rgb_rms_change": 0.039872243062576286
+    },
+    {
+      "red_blue_gain": 0.9,
+      "mean_contrast_retention": 0.9250163164928628,
+      "min_contrast_retention": 0.9233778409441717,
+      "mean_rgb_rms_change": 0.07974448612515248
+    },
+    {
+      "red_blue_gain": 0.85,
+      "mean_contrast_retention": 0.8882494598987514,
+      "min_contrast_retention": 0.8857452631024614,
+      "mean_rgb_rms_change": 0.11961672918772877
+    }
+  ],
+  "noise_candidates": [
+    {
+      "amplitude": 0.01,
+      "n": 40,
+      "reference_successes": 40,
+      "reference_success_rate": 1.0,
+      "mean_joint_position_error": 2.204410068690777,
+      "mean_angle_error_deg": 0.455490613832663
+    },
+    {
+      "amplitude": 0.02,
+      "n": 40,
+      "reference_successes": 39,
+      "reference_success_rate": 0.975,
+      "mean_joint_position_error": 4.28326618373394,
+      "mean_angle_error_deg": 1.1895971463579784
+    }
+  ],
+  "selection": {
+    "color_min_contrast_retention": 0.8,
+    "noise_min_reference_success_rate": 0.8,
+    "appearance_red_blue_gain": 0.85,
+    "execution_uniform_amplitude": 0.02
+  },
+  "selection_basis": "Largest predeclared perturbation passing pixel visibility / expert-reference feasibility; not chosen for model decline."
+}

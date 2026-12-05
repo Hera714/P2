@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "selection": "For each weight, lexicographically first pair in each observed ID/OOD success combination (00,01,10,11); include both ID and OOD rows. Also first official/trained outcome combination within each condition, including perturbations. Deduplicate selected rows. Missing combinations explicitly absent.",
+  "use": "descriptive diagnostic sample only, no population mechanism proportions",
+  "comparison": "same initial observation and fixed actual executed controls; equal25-control candidate ranking only when25 selected commands available",
+  "reference": "pre-frozen true reference commands; execution-noise replay uses same independent noise seed; reference feasibility checked, never assumed",
+  "thresholds": "native task position<20 and angle<20deg; replay max absolute state tolerance0.001; ranking numerical tie tolerance1e-8",
+  "attribution": "known candidate gap is not global CEM suboptimality, local ranking reversal is not sole episode cause; execution noise is not pure forward-model error"
+}

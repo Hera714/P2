@@ -1,0 +1,137 @@
+{
+  "B_complete": true,
+  "pending": [],
+  "checks": [
+    {
+      "requirement": "train/dev/formal source-proxy groups disjoint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "nested whole-group coverage pools",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "60 frozen paired tasks from30 formal groups",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "formal inputs unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "cov30 finished10000 updates",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "cov30 actual updates and accumulation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "cov30 best/last and reproducibility files",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "cov100 finished10000 updates",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "cov100 actual updates and accumulation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "cov100 best/last and reproducibility files",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "coverage initial tensors match",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "dino formal matrix completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "dino expected records",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "dino native planning and counters valid",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "dino actual starts/goals paired across weights",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "requirement": "dino command/executed action trace consistency",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "dino train/dev probe and fixed-action rollout completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "dino selected-case actual replay and native cost diagnostic completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "lewm formal matrix completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "lewm expected records",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "lewm native planning and counters valid",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "lewm actual starts/goals paired across weights",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "requirement": "lewm command/executed action trace consistency",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "lewm train/dev probe and fixed-action rollout completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "lewm selected-case actual replay and native cost diagnostic completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "requirement": "core tables and readable report exist",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "scope": "W7 B evaluation completion, not automatic G7 mechanism-discovery pass"
+}

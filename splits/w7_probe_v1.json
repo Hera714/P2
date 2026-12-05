@@ -1,0 +1,1520 @@
+{
+  "cases": [
+    {
+      "case_id": "probe_train_15352",
+      "role": "probe_train",
+      "source_group": "0116d406dcecea09",
+      "episode": 15352,
+      "frames": [
+        0,
+        9,
+        19,
+        29,
+        39,
+        49,
+        59,
+        69
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_15352.npz",
+      "sha256": "07017b81b0b958d5803bbb09e8782a37b32af83919fc3553ed5cba888dad0795"
+    },
+    {
+      "case_id": "probe_train_18281",
+      "role": "probe_train",
+      "source_group": "027cfe6ab4a553b0",
+      "episode": 18281,
+      "frames": [
+        0,
+        10,
+        21,
+        31,
+        42,
+        52,
+        63,
+        74
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_18281.npz",
+      "sha256": "6c3cc2baf20ead89b72017d1ddf56b818e59fbafe0f7fda54e0c96872d63dbe1"
+    },
+    {
+      "case_id": "probe_train_06060",
+      "role": "probe_train",
+      "source_group": "05fd377cfbe52f59",
+      "episode": 6060,
+      "frames": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120,
+        144,
+        169
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_06060.npz",
+      "sha256": "f19933b0ad23e387079d99bef22a5be7157bb4aca95ffb3abcc17e85a28a559c"
+    },
+    {
+      "case_id": "probe_train_11211",
+      "role": "probe_train",
+      "source_group": "063f67688538e2e5",
+      "episode": 11211,
+      "frames": [
+        0,
+        24,
+        49,
+        73,
+        98,
+        122,
+        147,
+        172
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_11211.npz",
+      "sha256": "7975a3d78cc2a02c217754b74272b0bc17f3bca6a7411041bc552630896145c9"
+    },
+    {
+      "case_id": "probe_train_16059",
+      "role": "probe_train",
+      "source_group": "0656c097d9507dd2",
+      "episode": 16059,
+      "frames": [
+        0,
+        28,
+        56,
+        84,
+        112,
+        140,
+        168,
+        196
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_16059.npz",
+      "sha256": "cc6616704c86528ba852ed315d5e9e7e750709025221a01e6fd7b8dfd64dd864"
+    },
+    {
+      "case_id": "probe_train_08383",
+      "role": "probe_train",
+      "source_group": "0c2c6a423d8e3f0c",
+      "episode": 8383,
+      "frames": [
+        0,
+        19,
+        39,
+        59,
+        78,
+        98,
+        118,
+        138
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_08383.npz",
+      "sha256": "930fd702077b79706ebd6a52cd2cd7e88a59e83a593aaf0291a9d45f28d672af"
+    },
+    {
+      "case_id": "probe_train_11918",
+      "role": "probe_train",
+      "source_group": "0ca80bd82efbada7",
+      "episode": 11918,
+      "frames": [
+        0,
+        18,
+        37,
+        55,
+        74,
+        92,
+        111,
+        130
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_11918.npz",
+      "sha256": "05bd528e93568fa4e861f5708437f62a6bf1551ee2ee2d51eae8826b3dffcd2d"
+    },
+    {
+      "case_id": "probe_train_15150",
+      "role": "probe_train",
+      "source_group": "11cd0f767a4c4cd7",
+      "episode": 15150,
+      "frames": [
+        0,
+        21,
+        43,
+        65,
+        87,
+        109,
+        131,
+        153
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_15150.npz",
+      "sha256": "022c1a349cc7fbfb05fd8c6b88c401f78ac7278b241a1986b61630169308d1a7"
+    },
+    {
+      "case_id": "probe_train_02424",
+      "role": "probe_train",
+      "source_group": "12cb55cb932c915d",
+      "episode": 2424,
+      "frames": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90,
+        106
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_02424.npz",
+      "sha256": "8f5aed85c521aa9618ab3d25e09f30ebd4b9b76e76f2a1eeabaeac5c67291df6"
+    },
+    {
+      "case_id": "probe_train_02020",
+      "role": "probe_train",
+      "source_group": "12cd30ad88e6fcd5",
+      "episode": 2020,
+      "frames": [
+        0,
+        19,
+        39,
+        59,
+        79,
+        99,
+        119,
+        139
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_02020.npz",
+      "sha256": "1f359bfb76fb79f50d5a3afbc3f6cfaf4bc0a5c480fd9761040d8ee7c8c1a66e"
+    },
+    {
+      "case_id": "probe_train_09191",
+      "role": "probe_train",
+      "source_group": "147b9cbc4ad1db5c",
+      "episode": 9191,
+      "frames": [
+        0,
+        16,
+        33,
+        50,
+        66,
+        83,
+        100,
+        117
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_09191.npz",
+      "sha256": "e8ab5b7b9564a75ea795074d124ccdaa336af925482913ad3be8cea9c3a7bf52"
+    },
+    {
+      "case_id": "probe_train_06161",
+      "role": "probe_train",
+      "source_group": "16a86c7140df52b0",
+      "episode": 6161,
+      "frames": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120,
+        140
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_06161.npz",
+      "sha256": "ddf3abd0733b8923235ead179fc1daf2c63a3162531e13c63f8a664ffb61f83d"
+    },
+    {
+      "case_id": "probe_train_14140",
+      "role": "probe_train",
+      "source_group": "18e6443912d83146",
+      "episode": 14140,
+      "frames": [
+        0,
+        26,
+        52,
+        78,
+        104,
+        130,
+        156,
+        182
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_14140.npz",
+      "sha256": "ea57db70caabcdcf73e7d1c09ea23b0f568bbfc1a5fd1f5d5699ac458fef669d"
+    },
+    {
+      "case_id": "probe_train_04343",
+      "role": "probe_train",
+      "source_group": "1e5e545681c3d679",
+      "episode": 4343,
+      "frames": [
+        0,
+        14,
+        28,
+        42,
+        56,
+        70,
+        84,
+        98
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_04343.npz",
+      "sha256": "405024684c4d511e1f37ab5f18594f45b0013f00d2ee89c2cbdf7f160cd97047"
+    },
+    {
+      "case_id": "probe_train_00505",
+      "role": "probe_train",
+      "source_group": "2037d8b2e15b9a86",
+      "episode": 505,
+      "frames": [
+        0,
+        17,
+        35,
+        53,
+        71,
+        89,
+        107,
+        125
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_00505.npz",
+      "sha256": "acc7d3276e7a6daf5f9154512289e334b84e96703f22152424770b923ef5a87c"
+    },
+    {
+      "case_id": "probe_train_01818",
+      "role": "probe_train",
+      "source_group": "208171b63fcd55b3",
+      "episode": 1818,
+      "frames": [
+        0,
+        11,
+        23,
+        35,
+        46,
+        58,
+        70,
+        82
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_01818.npz",
+      "sha256": "d57b08d7369287c4034c438c5119680d6e68477a1946a140b0be898db114e310"
+    },
+    {
+      "case_id": "probe_train_10807",
+      "role": "probe_train",
+      "source_group": "221f3ca78512f766",
+      "episode": 10807,
+      "frames": [
+        0,
+        24,
+        48,
+        72,
+        97,
+        121,
+        145,
+        170
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_10807.npz",
+      "sha256": "da2f9f48417035c27df77b083c8e085b2385685030c81d58879a599355ebd134"
+    },
+    {
+      "case_id": "probe_train_08181",
+      "role": "probe_train",
+      "source_group": "241be2c2c093a259",
+      "episode": 8181,
+      "frames": [
+        0,
+        23,
+        46,
+        69,
+        92,
+        115,
+        138,
+        161
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_08181.npz",
+      "sha256": "32a5e43f5e7a8899eeba63c3aea0c9e48159e33f947334b2253c507de0bb84e8"
+    },
+    {
+      "case_id": "probe_train_17069",
+      "role": "probe_train",
+      "source_group": "28e6dbfdb8ac9b4d",
+      "episode": 17069,
+      "frames": [
+        0,
+        22,
+        45,
+        67,
+        90,
+        112,
+        135,
+        158
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_17069.npz",
+      "sha256": "28542af6a907a91dce2162bac579ade8b6fe1edc1fad2832c55909b3ef8973e9"
+    },
+    {
+      "case_id": "probe_train_13130",
+      "role": "probe_train",
+      "source_group": "2918c6febd6c5f14",
+      "episode": 13130,
+      "frames": [
+        0,
+        21,
+        43,
+        64,
+        86,
+        107,
+        129,
+        151
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_13130.npz",
+      "sha256": "9d15a2b60bfe150f4224f7c11bd670c251a3cf6e64362da4dfbc63863be5d283"
+    },
+    {
+      "case_id": "probe_train_16463",
+      "role": "probe_train",
+      "source_group": "291aa047faf59b22",
+      "episode": 16463,
+      "frames": [
+        0,
+        13,
+        27,
+        41,
+        54,
+        68,
+        82,
+        96
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_16463.npz",
+      "sha256": "95deb044f686dde318f225c232e5d7c8913c5d99d6687b010abd004f8c22b3e4"
+    },
+    {
+      "case_id": "probe_train_17877",
+      "role": "probe_train",
+      "source_group": "2a480e51737f3f72",
+      "episode": 17877,
+      "frames": [
+        0,
+        19,
+        38,
+        57,
+        77,
+        96,
+        115,
+        135
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_17877.npz",
+      "sha256": "526003742f52660d0fa054abfbbddb4b2aba1cb58596d19348273e9bdb5dbb3c"
+    },
+    {
+      "case_id": "probe_train_10302",
+      "role": "probe_train",
+      "source_group": "2b97045cf26ea3a7",
+      "episode": 10302,
+      "frames": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120,
+        141
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_10302.npz",
+      "sha256": "81eb3239ffdda4c7d6597331a12e9c764556197e063b69b4d2f0a197a17feb6a"
+    },
+    {
+      "case_id": "probe_train_01414",
+      "role": "probe_train",
+      "source_group": "30e79f570a85d4de",
+      "episode": 1414,
+      "frames": [
+        0,
+        13,
+        26,
+        39,
+        52,
+        65,
+        78,
+        91
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_01414.npz",
+      "sha256": "d6f9d4699d73c3b46781d69d0463d82f1c5268ef6a6f91b7fade6c0db472db81"
+    },
+    {
+      "case_id": "probe_train_03737",
+      "role": "probe_train",
+      "source_group": "3239f03c4dad3ad3",
+      "episode": 3737,
+      "frames": [
+        0,
+        19,
+        38,
+        58,
+        77,
+        97,
+        116,
+        136
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_03737.npz",
+      "sha256": "bf7257f16da8fa8112c03d2b82883b0120f7d3eac9925b42b3eceb3340e21db3"
+    },
+    {
+      "case_id": "probe_train_01515",
+      "role": "probe_train",
+      "source_group": "35758c5fa8decdb2",
+      "episode": 1515,
+      "frames": [
+        0,
+        19,
+        38,
+        58,
+        77,
+        97,
+        116,
+        136
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_01515.npz",
+      "sha256": "17b2c498e2f129f48ae34275d2e91195e8706d58cddff73d78f4cfa7e2fd044f"
+    },
+    {
+      "case_id": "probe_train_16766",
+      "role": "probe_train",
+      "source_group": "38365e08fb6163ea",
+      "episode": 16766,
+      "frames": [
+        0,
+        6,
+        13,
+        20,
+        27,
+        34,
+        41,
+        48
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_16766.npz",
+      "sha256": "7dacdf61959cff6cd797b5d3c9f730fc7e6e5407813e3ad93c105e7748a5756b"
+    },
+    {
+      "case_id": "probe_train_05858",
+      "role": "probe_train",
+      "source_group": "3a76aac9a14fdcdd",
+      "episode": 5858,
+      "frames": [
+        0,
+        21,
+        42,
+        63,
+        84,
+        105,
+        126,
+        147
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_05858.npz",
+      "sha256": "c341ef82ab2d5ad31f8b7603e7982f831d1c30cb8a49e3d7c5521fb8c9b3f9d9"
+    },
+    {
+      "case_id": "probe_train_17372",
+      "role": "probe_train",
+      "source_group": "3b63f6486362e861",
+      "episode": 17372,
+      "frames": [
+        0,
+        14,
+        28,
+        43,
+        57,
+        72,
+        86,
+        101
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_17372.npz",
+      "sha256": "0e158b787ef3287727ba6435fea0878426987aa79af5e5093da5a99daa51b980"
+    },
+    {
+      "case_id": "probe_train_15857",
+      "role": "probe_train",
+      "source_group": "3d2c5597fa0acf11",
+      "episode": 15857,
+      "frames": [
+        0,
+        18,
+        36,
+        55,
+        73,
+        92,
+        110,
+        129
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_15857.npz",
+      "sha256": "765a44b180db21008005cc6fd0d1e0a794701767e3634b541689f52a199b27da"
+    },
+    {
+      "case_id": "probe_train_03636",
+      "role": "probe_train",
+      "source_group": "3e9452ebaa4bdeb2",
+      "episode": 3636,
+      "frames": [
+        0,
+        20,
+        41,
+        62,
+        82,
+        103,
+        124,
+        145
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_03636.npz",
+      "sha256": "af61f5611b56fdf8b39c7a49ad5ac11d239364476f81b92ec227c6db569608a6"
+    },
+    {
+      "case_id": "probe_train_08888",
+      "role": "probe_train",
+      "source_group": "3f3fbbc1080adbf2",
+      "episode": 8888,
+      "frames": [
+        0,
+        21,
+        42,
+        63,
+        85,
+        106,
+        127,
+        149
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_08888.npz",
+      "sha256": "2d12d516583f6546cdfff48dee220d7d7a23682274fddc2b93c00dc136749d48"
+    },
+    {
+      "case_id": "probe_train_08080",
+      "role": "probe_train",
+      "source_group": "416459cc14d9d613",
+      "episode": 8080,
+      "frames": [
+        0,
+        16,
+        33,
+        50,
+        67,
+        84,
+        101,
+        118
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_08080.npz",
+      "sha256": "d3fbf8dee51b45723337b2057b558575ff84533745359238eac3e19f78165aac"
+    },
+    {
+      "case_id": "probe_train_11817",
+      "role": "probe_train",
+      "source_group": "4217caedb9f6d5fe",
+      "episode": 11817,
+      "frames": [
+        0,
+        9,
+        18,
+        28,
+        37,
+        47,
+        56,
+        66
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_11817.npz",
+      "sha256": "ef319de97312f7e02238321bfaa6b3062461218cf6fc6906436ea4845f1a1c33"
+    },
+    {
+      "case_id": "probe_train_12423",
+      "role": "probe_train",
+      "source_group": "428b3ee7f4d6c470",
+      "episode": 12423,
+      "frames": [
+        0,
+        11,
+        23,
+        35,
+        46,
+        58,
+        70,
+        82
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_12423.npz",
+      "sha256": "f6f7816c9b3c27236a3a9cda39b2e496d0bf174e261be867cd7914a808c7ca90"
+    },
+    {
+      "case_id": "probe_train_04848",
+      "role": "probe_train",
+      "source_group": "436a68eda1d1a06b",
+      "episode": 4848,
+      "frames": [
+        0,
+        20,
+        41,
+        61,
+        82,
+        102,
+        123,
+        144
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_04848.npz",
+      "sha256": "08c0e2c79a34457e5cae9bf8b5a52a797ce14fdc37739d48e4e179f64a84ceff"
+    },
+    {
+      "case_id": "probe_train_15958",
+      "role": "probe_train",
+      "source_group": "43b284e594eb6977",
+      "episode": 15958,
+      "frames": [
+        0,
+        25,
+        50,
+        75,
+        101,
+        126,
+        151,
+        177
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_15958.npz",
+      "sha256": "7400a7ddd175e97a4ddc932ac02c3080d732203356c39bfd8d38b8805678d1a2"
+    },
+    {
+      "case_id": "probe_train_00606",
+      "role": "probe_train",
+      "source_group": "45667b4b2f56b5eb",
+      "episode": 606,
+      "frames": [
+        0,
+        22,
+        44,
+        67,
+        89,
+        112,
+        134,
+        157
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_00606.npz",
+      "sha256": "b8083c263d1ddf30c5819d6cfecd69ca40af73a6c09ab8ac67ade519a6482677"
+    },
+    {
+      "case_id": "probe_train_03030",
+      "role": "probe_train",
+      "source_group": "493773ebadf85d00",
+      "episode": 3030,
+      "frames": [
+        0,
+        18,
+        37,
+        56,
+        75,
+        94,
+        113,
+        132
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_03030.npz",
+      "sha256": "eb9db9622fda90bcc57216a7996ace1d039005d8586b11904beed38605702c74"
+    },
+    {
+      "case_id": "probe_train_14342",
+      "role": "probe_train",
+      "source_group": "49c913d16a2c2c26",
+      "episode": 14342,
+      "frames": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90,
+        105
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_14342.npz",
+      "sha256": "48865529a982b4fe887287616de13deb751b4e3d59269873b9708bc89fb0a973"
+    },
+    {
+      "case_id": "probe_train_02727",
+      "role": "probe_train",
+      "source_group": "4a61fd9aec34bb5d",
+      "episode": 2727,
+      "frames": [
+        0,
+        13,
+        27,
+        41,
+        55,
+        69,
+        83,
+        97
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_02727.npz",
+      "sha256": "2d5b0479b47512842c6dafa0cb98776508a4da735d8ac418331935d2503df62e"
+    },
+    {
+      "case_id": "probe_train_11312",
+      "role": "probe_train",
+      "source_group": "4c77a3a374d773c3",
+      "episode": 11312,
+      "frames": [
+        0,
+        26,
+        52,
+        79,
+        105,
+        132,
+        158,
+        185
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_11312.npz",
+      "sha256": "de065bab747328aecef34ffc9f8df280055c95541a437462348db5e12504bfba"
+    },
+    {
+      "case_id": "probe_train_04141",
+      "role": "probe_train",
+      "source_group": "53559d7ee0c1004d",
+      "episode": 4141,
+      "frames": [
+        0,
+        12,
+        25,
+        38,
+        50,
+        63,
+        76,
+        89
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_04141.npz",
+      "sha256": "80be3b987d8c8b43db8306fccd27175216ed4041b5dc1af45b43a61535023338"
+    },
+    {
+      "case_id": "probe_train_09696",
+      "role": "probe_train",
+      "source_group": "5424d210498c2659",
+      "episode": 9696,
+      "frames": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90,
+        106
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_09696.npz",
+      "sha256": "6dab01f0e80f94f8216bc059e369d0b9fd0eb6a2bc9158837b0c62185a674560"
+    },
+    {
+      "case_id": "probe_train_10605",
+      "role": "probe_train",
+      "source_group": "5b75ca9c76527434",
+      "episode": 10605,
+      "frames": [
+        0,
+        21,
+        42,
+        63,
+        85,
+        106,
+        127,
+        149
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_10605.npz",
+      "sha256": "f9ffa1a8f16783e9278fb85c20212153804ed5a8dfc96bc2443ec01ac75125a1"
+    },
+    {
+      "case_id": "probe_train_13938",
+      "role": "probe_train",
+      "source_group": "5c4d1a674babbea0",
+      "episode": 13938,
+      "frames": [
+        0,
+        25,
+        50,
+        75,
+        100,
+        125,
+        150,
+        175
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_13938.npz",
+      "sha256": "f4045ee6c36de8b5383610df66fad2e6c7a978be112ea292145246c11b73db2b"
+    },
+    {
+      "case_id": "probe_train_06666",
+      "role": "probe_train",
+      "source_group": "5e4b204870cb0082",
+      "episode": 6666,
+      "frames": [
+        0,
+        11,
+        23,
+        35,
+        46,
+        58,
+        70,
+        82
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_06666.npz",
+      "sha256": "95bc76420c53b43abab2c7835e6309daf136f455972e1076ab06c818e186ce08"
+    },
+    {
+      "case_id": "probe_train_05353",
+      "role": "probe_train",
+      "source_group": "5f638fc49d6a9772",
+      "episode": 5353,
+      "frames": [
+        0,
+        19,
+        39,
+        58,
+        78,
+        97,
+        117,
+        137
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_05353.npz",
+      "sha256": "2cb62dcf0afadf8364e431a3073a507a64cf4ee54c6600ec92ecf9185c011cc3"
+    },
+    {
+      "case_id": "probe_train_01717",
+      "role": "probe_train",
+      "source_group": "6320ce1f4c26a33a",
+      "episode": 1717,
+      "frames": [
+        0,
+        12,
+        25,
+        38,
+        50,
+        63,
+        76,
+        89
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_01717.npz",
+      "sha256": "3315aa2233fcbac160998cd0cca9e1f0310534d321782a4e24fa9b52314ef1e3"
+    },
+    {
+      "case_id": "probe_train_02626",
+      "role": "probe_train",
+      "source_group": "6421f9a520139e0c",
+      "episode": 2626,
+      "frames": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120,
+        140
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_02626.npz",
+      "sha256": "8a7359b32abda4a096aef50680db4bb80d22f3d87308796f87eb06a2d7d0bc5d"
+    },
+    {
+      "case_id": "probe_train_10403",
+      "role": "probe_train",
+      "source_group": "649195fe76df16a5",
+      "episode": 10403,
+      "frames": [
+        0,
+        27,
+        54,
+        81,
+        108,
+        135,
+        162,
+        189
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_10403.npz",
+      "sha256": "2e50048bcd24e92943fdcb0909bf51f915d441554ff800d52600619b4db04b42"
+    },
+    {
+      "case_id": "probe_train_17675",
+      "role": "probe_train",
+      "source_group": "652405d3e54de1ea",
+      "episode": 17675,
+      "frames": [
+        0,
+        19,
+        39,
+        59,
+        78,
+        98,
+        118,
+        138
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_17675.npz",
+      "sha256": "f8ebe2078acae959cd66183e79c37297609a7089d36484ad50ecbbd7300ce722"
+    },
+    {
+      "case_id": "probe_train_12625",
+      "role": "probe_train",
+      "source_group": "65b0199cc513384a",
+      "episode": 12625,
+      "frames": [
+        0,
+        7,
+        15,
+        23,
+        31,
+        39,
+        47,
+        55
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_12625.npz",
+      "sha256": "3f47f37217bfd1091560c95e487f798b1ba30b43f0529fb0d86ece96ee04af52"
+    },
+    {
+      "case_id": "probe_train_04444",
+      "role": "probe_train",
+      "source_group": "65f0c87da35281a3",
+      "episode": 4444,
+      "frames": [
+        0,
+        22,
+        45,
+        67,
+        90,
+        112,
+        135,
+        158
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_04444.npz",
+      "sha256": "54bf49d9ef18037c969dd81597af9728175f9db5fd8d1ee01635662575a5ba9a"
+    },
+    {
+      "case_id": "probe_train_07575",
+      "role": "probe_train",
+      "source_group": "66a97fd501a25535",
+      "episode": 7575,
+      "frames": [
+        0,
+        15,
+        30,
+        46,
+        61,
+        77,
+        92,
+        108
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_07575.npz",
+      "sha256": "81c771cfc440d4985a0bc7d94db7db9bbdeb3d3ca2a9d11bfb9f08908c4e6446"
+    },
+    {
+      "case_id": "probe_train_11514",
+      "role": "probe_train",
+      "source_group": "67dd01bf3efada60",
+      "episode": 11514,
+      "frames": [
+        0,
+        22,
+        44,
+        66,
+        89,
+        111,
+        133,
+        156
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_11514.npz",
+      "sha256": "2ee96aa8f47aa27862e38c4478da3c89ae2d250f1afe787acbc825964fe78735"
+    },
+    {
+      "case_id": "probe_train_09595",
+      "role": "probe_train",
+      "source_group": "69d43e8d756ca3ad",
+      "episode": 9595,
+      "frames": [
+        0,
+        15,
+        30,
+        46,
+        61,
+        77,
+        92,
+        108
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_09595.npz",
+      "sha256": "fa0381d3e4f319ca9fa9bf115b25489a5de2e17b848ed601a802bb9d9d3e381b"
+    },
+    {
+      "case_id": "probe_train_02525",
+      "role": "probe_train",
+      "source_group": "69e0d37f9800c7cf",
+      "episode": 2525,
+      "frames": [
+        0,
+        9,
+        18,
+        28,
+        37,
+        47,
+        56,
+        66
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_02525.npz",
+      "sha256": "dfc6653e3caf68931d0cdc8939a364c5e7be9765b7e78c095890817637d02214"
+    },
+    {
+      "case_id": "probe_train_13433",
+      "role": "probe_train",
+      "source_group": "6d83945fb64ebd28",
+      "episode": 13433,
+      "frames": [
+        0,
+        16,
+        33,
+        50,
+        66,
+        83,
+        100,
+        117
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_13433.npz",
+      "sha256": "7b0a5db037c2d0fa3186bc55b210c7beeeceb14f24ba8b9dc00360815179d401"
+    },
+    {
+      "case_id": "probe_train_13231",
+      "role": "probe_train",
+      "source_group": "6d9800cbcbba9033",
+      "episode": 13231,
+      "frames": [
+        0,
+        21,
+        43,
+        65,
+        86,
+        108,
+        130,
+        152
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_13231.npz",
+      "sha256": "099a6680ad5825972d957308ec834610591562b8a1c9f7a38ae3cd0c38989076"
+    },
+    {
+      "case_id": "probe_train_05656",
+      "role": "probe_train",
+      "source_group": "6fae7e1a04e3ac0e",
+      "episode": 5656,
+      "frames": [
+        0,
+        16,
+        32,
+        48,
+        65,
+        81,
+        97,
+        114
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_05656.npz",
+      "sha256": "1c88cca2d96d766698f0b43e3abfc55764acb10ddcaf2502c527034c96956296"
+    },
+    {
+      "case_id": "probe_train_10706",
+      "role": "probe_train",
+      "source_group": "702ddc7650df73d4",
+      "episode": 10706,
+      "frames": [
+        0,
+        13,
+        27,
+        41,
+        55,
+        69,
+        83,
+        97
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_10706.npz",
+      "sha256": "cd42e2e42cba3085324cf61342516cf044a00bed02634c9fc32d499f6d5ccbed"
+    },
+    {
+      "case_id": "probe_train_15453",
+      "role": "probe_train",
+      "source_group": "72e58bc35f05d7b2",
+      "episode": 15453,
+      "frames": [
+        0,
+        10,
+        20,
+        30,
+        41,
+        51,
+        61,
+        72
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_15453.npz",
+      "sha256": "185e00c0110ec277351a71b9a3b49ca255d022adb827184aa530824364b51fbb"
+    },
+    {
+      "case_id": "probe_train_07979",
+      "role": "probe_train",
+      "source_group": "72eaf31dad66250b",
+      "episode": 7979,
+      "frames": [
+        0,
+        19,
+        39,
+        58,
+        78,
+        97,
+        117,
+        137
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_train_07979.npz",
+      "sha256": "c8ce8011dcc7104b583f37c44932960d4fb767612c64b55439d028e0b6e1f26a"
+    },
+    {
+      "case_id": "probe_dev_01919",
+      "role": "probe_dev",
+      "source_group": "02173efb61e5ae91",
+      "episode": 1919,
+      "frames": [
+        0,
+        17,
+        35,
+        53,
+        70,
+        88,
+        106,
+        124
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_01919.npz",
+      "sha256": "88b34c2da61cd0228d92c00463a1be1140631dbd72b3365d401f5ce8cf4daf08"
+    },
+    {
+      "case_id": "probe_dev_15655",
+      "role": "probe_dev",
+      "source_group": "0ec21249c293cca4",
+      "episode": 15655,
+      "frames": [
+        0,
+        29,
+        58,
+        87,
+        116,
+        145,
+        174,
+        204
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_15655.npz",
+      "sha256": "9f2f4c1f5367e09b5a1040a600d0df13b912ea22714ec3bb98a03d3a976ebc4a"
+    },
+    {
+      "case_id": "probe_dev_15554",
+      "role": "probe_dev",
+      "source_group": "1357a34ea45df7cd",
+      "episode": 15554,
+      "frames": [
+        0,
+        15,
+        31,
+        47,
+        62,
+        78,
+        94,
+        110
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_15554.npz",
+      "sha256": "8a5c3390c8bb3c93597f58c0297070534ac3aca39cb462f5487851543f943705"
+    },
+    {
+      "case_id": "probe_dev_14948",
+      "role": "probe_dev",
+      "source_group": "14a3a0621188a7f8",
+      "episode": 14948,
+      "frames": [
+        0,
+        12,
+        24,
+        36,
+        48,
+        60,
+        72,
+        84
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_14948.npz",
+      "sha256": "70ecae5c4cd9603fff3953a661b011adfdc824c81affbbe993aacd11d226630d"
+    },
+    {
+      "case_id": "probe_dev_09494",
+      "role": "probe_dev",
+      "source_group": "196e3fb0247ed6bb",
+      "episode": 9494,
+      "frames": [
+        0,
+        19,
+        38,
+        57,
+        77,
+        96,
+        115,
+        135
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_09494.npz",
+      "sha256": "d41d7cf0db6054420f523d2a1a145fc48438d17b6948e236ecbc767ba01ecec3"
+    },
+    {
+      "case_id": "probe_dev_02323",
+      "role": "probe_dev",
+      "source_group": "245b92f119dd65ea",
+      "episode": 2323,
+      "frames": [
+        0,
+        11,
+        22,
+        33,
+        44,
+        55,
+        66,
+        77
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_02323.npz",
+      "sha256": "fa115d3aa1aed613fe6f89f6820564ee5b50991127f4290b869632faf0775680"
+    },
+    {
+      "case_id": "probe_dev_07676",
+      "role": "probe_dev",
+      "source_group": "449ffee18ee42708",
+      "episode": 7676,
+      "frames": [
+        0,
+        14,
+        29,
+        44,
+        59,
+        74,
+        89,
+        104
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_07676.npz",
+      "sha256": "056381f0687a80894d49cc1a2de8939579db7b43d25f72acabf083ea3bd92fec"
+    },
+    {
+      "case_id": "probe_dev_15049",
+      "role": "probe_dev",
+      "source_group": "4c64ca84c3c7f6a7",
+      "episode": 15049,
+      "frames": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120,
+        141
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_15049.npz",
+      "sha256": "5b0de02b602fd5f895450f12a3f93aa22d5015315074bbd55666dee426bc3694"
+    },
+    {
+      "case_id": "probe_dev_17170",
+      "role": "probe_dev",
+      "source_group": "5acf0b4fed687035",
+      "episode": 17170,
+      "frames": [
+        0,
+        17,
+        35,
+        53,
+        71,
+        89,
+        107,
+        125
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_17170.npz",
+      "sha256": "d929cb2163e0edfa7eff5226986e610c740d0553c519f668112a83c5f16b94a8"
+    },
+    {
+      "case_id": "probe_dev_04040",
+      "role": "probe_dev",
+      "source_group": "5eaa25401b18c123",
+      "episode": 4040,
+      "frames": [
+        0,
+        20,
+        41,
+        62,
+        83,
+        104,
+        125,
+        146
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_04040.npz",
+      "sha256": "c1e740e0d511eddb0b27a0af98967e924ee212261e148f19aa74a4e68889d7c4"
+    },
+    {
+      "case_id": "probe_dev_18584",
+      "role": "probe_dev",
+      "source_group": "6d1592ce10cc9a91",
+      "episode": 18584,
+      "frames": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_18584.npz",
+      "sha256": "64ff40e2ea035bcabe7f2f2a069adb70f2329ef81cc19405e23568f4eb2f3a1b"
+    },
+    {
+      "case_id": "probe_dev_11615",
+      "role": "probe_dev",
+      "source_group": "7757724d701b27cf",
+      "episode": 11615,
+      "frames": [
+        0,
+        13,
+        26,
+        39,
+        53,
+        66,
+        79,
+        93
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_11615.npz",
+      "sha256": "d189ea297324de65b66c8ae1c7a83f698b171e68a095b5b7e5acf635007081c2"
+    },
+    {
+      "case_id": "probe_dev_04949",
+      "role": "probe_dev",
+      "source_group": "7cf4eb3e68b04422",
+      "episode": 4949,
+      "frames": [
+        0,
+        23,
+        47,
+        70,
+        94,
+        117,
+        141,
+        165
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_04949.npz",
+      "sha256": "5d601fbc8d47b5bca9bda4fa325501e373c453ee32544297c660ee0af67f3ba1"
+    },
+    {
+      "case_id": "probe_dev_12120",
+      "role": "probe_dev",
+      "source_group": "906f9895ae18e574",
+      "episode": 12120,
+      "frames": [
+        0,
+        18,
+        37,
+        55,
+        74,
+        92,
+        111,
+        130
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_12120.npz",
+      "sha256": "cc2d31255f1e21154aeb3df842e956909a1100d365d530711538d8b32cb27ad9"
+    },
+    {
+      "case_id": "probe_dev_16362",
+      "role": "probe_dev",
+      "source_group": "a367742ef9d7d502",
+      "episode": 16362,
+      "frames": [
+        0,
+        14,
+        28,
+        42,
+        57,
+        71,
+        85,
+        100
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_16362.npz",
+      "sha256": "6028cb3d2b131f8e45b3e6af7287a7137a8d7482c584117f991383a13acf053a"
+    },
+    {
+      "case_id": "probe_dev_10504",
+      "role": "probe_dev",
+      "source_group": "b9e775e5caa641dc",
+      "episode": 10504,
+      "frames": [
+        0,
+        9,
+        19,
+        28,
+        38,
+        47,
+        57,
+        67
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_10504.npz",
+      "sha256": "6f26215efa32ca02462b9407e53b6f75fab1b4330400e295caf214d64680a2d6"
+    },
+    {
+      "case_id": "probe_dev_02121",
+      "role": "probe_dev",
+      "source_group": "d7ad81824539fded",
+      "episode": 2121,
+      "frames": [
+        0,
+        11,
+        22,
+        33,
+        44,
+        55,
+        66,
+        77
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_02121.npz",
+      "sha256": "4050de3f6edad6818c402bbe1e2553a4697b22b40775f622e82f036549ca449e"
+    },
+    {
+      "case_id": "probe_dev_03232",
+      "role": "probe_dev",
+      "source_group": "e3d191d0e7ceb557",
+      "episode": 3232,
+      "frames": [
+        0,
+        16,
+        32,
+        48,
+        65,
+        81,
+        97,
+        114
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_03232.npz",
+      "sha256": "99c597319aa17691a4befdc518255d94e44c7ea1121337303da7c29e01126525"
+    },
+    {
+      "case_id": "probe_dev_14645",
+      "role": "probe_dev",
+      "source_group": "ebf0c4dcc3992e45",
+      "episode": 14645,
+      "frames": [
+        0,
+        22,
+        44,
+        66,
+        88,
+        110,
+        132,
+        155
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_14645.npz",
+      "sha256": "69b9491f56b4ad080981bd6a298e2ace1705bfdd2710fa1c8e7a9ce106aa105e"
+    },
+    {
+      "case_id": "probe_dev_07474",
+      "role": "probe_dev",
+      "source_group": "fcada3387e863c66",
+      "episode": 7474,
+      "frames": [
+        0,
+        23,
+        46,
+        70,
+        93,
+        117,
+        140,
+        164
+      ],
+      "path": "/autodl-fs/data/data/IN-WM/runs/week7/probe_inputs/probe_dev_07474.npz",
+      "sha256": "43889327fa6e812bb5c1299e84dca1356a6486deb8d3bc1a54b9855a54ef2328"
+    }
+  ],
+  "train_groups": 64,
+  "dev_groups": 20,
+  "formal_groups_used": false,
+  "grouping": "initial object pose rounded0.001 proxy, not verified original demonstration identity"
+}

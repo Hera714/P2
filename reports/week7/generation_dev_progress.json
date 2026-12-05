@@ -1,0 +1,10 @@
+{
+  "groups_done": 20,
+  "cases": 40,
+  "rejections": {
+    "ood_illegal_geometry_or_initial_penetration": 54,
+    "id_illegal_geometry_or_initial_penetration": 39,
+    "insufficient_actual_object_goal_motion": 1
+  },
+  "failed_groups": []
+}

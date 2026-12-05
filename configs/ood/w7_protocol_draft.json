@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "protocol_id": "w7_initial_x_tail_translation_v1",
+  "seed": 20261207,
+  "support_reference": "One initial object pose per permitted train100 group; no dev/formal observations used to fit thresholds",
+  "feature": "T object initial x coordinate",
+  "train_initial_x_quantiles": {
+    "q05": 90.51703186035157,
+    "q25": 172.47179412841797,
+    "q50": 228.56092834472656,
+    "q75": 319.03009033203125,
+    "q95": 384.8794464111328
+  },
+  "id_interval": [
+    172.47179412841797,
+    319.03009033203125
+  ],
+  "ood_left_interval": [
+    60.517031860351565,
+    80.51703186035157
+  ],
+  "ood_right_interval": [
+    394.8794464111328,
+    414.8794464111328
+  ],
+  "definition": "Initial-coordinate tail support shift; original full trajectories visited x outside these initial support intervals, so NOT strictly unseen state region.",
+  "paired_intervention": "Translate agent and object in x by same offset; preserve y/angle/velocity, reference action sequence and target generation. Require reference trajectories differ only by translation and avoid boundaries.",
+  "reference_control_steps": 25,
+  "goal_object_min_translation": 25.0,
+  "goal_object_min_angle_deg": 25.0,
+  "generation_acceptance": "Legal geometry throughout reference; initial not already successful; object translation>=25 OR angle change>=25deg; ID/OOD reference state translation error<=0.001. No model success used.",
+  "dev_groups": 20,
+  "dev_pairs_per_group": 2,
+  "formal_groups": 30,
+  "formal_pairs_per_group": 2,
+  "formal_pairs": 60,
+  "formal_sampling_reason": "60 pairs from30 disjoint source proxies; group CI used; moderate/large effects can be assessed, small effects may remain uncertain. No outcome-driven extension.",
+  "planner": {
+    "cem_max_iterations": 30,
+    "candidates": 300,
+    "elite": 30,
+    "mpc_max_iterations": 3,
+    "model_horizon": 5,
+    "frameskip": 5,
+    "physical_control_budget": 75,
+    "simulator_assisted_early_stop": true,
+    "unchanged_from_w5": true
+  },
+  "candidate_perturbations": {
+    "appearance": {
+      "type": "red_blue_channel_gain",
+      "dev_candidate_gains": [
+        0.95,
+        0.9,
+        0.85
+      ],
+      "selection": "Choose largest dev gain change keeping object/background distinction; do not choose by formal model decline",
+      "formal_apply": "same pixel transform on all current/future/goal encoder inputs"
+    },
+    "execution": {
+      "type": "bounded_uniform_physical_action_addition",
+      "dev_candidate_amplitudes": [
+        0.01,
+        0.02
+      ],
+      "selection": "Use dev command/noise and reference feasibility only; independent seed; no search for decline",
+      "clipping": "Noise bounded; preserve native action execution, no new baseline clipping"
+    }
+  },
+  "comparison": {
+    "main": "four DINO versions each ID/OOD",
+    "perturbations": "official and W6_best9000 on ID+appearance and ID+execution noise; clean ID shared baseline",
+    "lewm": "official and best9500 corresponding ID/OOD and independent appearance/execution conditions; native protocol retained"
+  },
+  "temporal_scope": "control10Hz, physics100Hz; source MP4 encoding30fps is not physical control rate",
+  "status": "source partitions and support thresholds frozen; dev perturbation calibration and engineering smoke pending; formal model outputs not inspected"
+}

@@ -1,0 +1,10 @@
+{
+  "planning": {
+    "dino": "complete",
+    "lewm": "complete"
+  },
+  "formal_episodes": 1200,
+  "rollout_rows": 232,
+  "probe_rows": 24,
+  "selected_diagnostics": 90
+}

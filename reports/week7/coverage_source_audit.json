@@ -1,0 +1,79 @@
+{
+  "rows": [
+    {
+      "coverage": "30",
+      "episodes": 4040,
+      "initial_pose_groups": 40,
+      "occupied_xy_angle_cells": 33,
+      "object_x_quantiles": [
+        86.3160629272461,
+        122.89674110412598,
+        175.9513702392578,
+        220.33311462402344,
+        318.23213958740234,
+        393.4805801391601,
+        439.9153137207031
+      ],
+      "object_y_quantiles": [
+        119.51517486572266,
+        132.86445007324218,
+        201.24334335327148,
+        270.0596466064453,
+        353.60160064697266,
+        435.03112335205066,
+        485.6640930175781
+      ],
+      "planned_optimizer_updates": 10000,
+      "effective_batch": 32,
+      "planned_sample_presentations": 320000
+    },
+    {
+      "coverage": "100",
+      "episodes": 13635,
+      "initial_pose_groups": 135,
+      "occupied_xy_angle_cells": 79,
+      "object_x_quantiles": [
+        66.3914794921875,
+        90.51703186035157,
+        172.47179412841797,
+        228.56092834472656,
+        319.03009033203125,
+        384.8794464111328,
+        439.9153137207031
+      ],
+      "object_y_quantiles": [
+        116.07593536376953,
+        136.21541900634764,
+        211.50152587890625,
+        286.3423156738281,
+        368.7946472167969,
+        439.269448852539,
+        485.6640930175781
+      ],
+      "planned_optimizer_updates": 10000,
+      "effective_batch": 32,
+      "planned_sample_presentations": 320000
+    }
+  ],
+  "bin_definition": {
+    "x_train100_quartile_edges": [
+      66.3914794921875,
+      172.47179412841797,
+      228.56092834472656,
+      319.03009033203125,
+      439.9153137207031
+    ],
+    "y_train100_quartile_edges": [
+      116.07593536376953,
+      211.50152587890625,
+      286.3423156738281,
+      368.7946472167969,
+      485.6640930175781
+    ],
+    "angle_bins": 8,
+    "angle_period": 6.283185307179586
+  },
+  "diagnostic_only": true,
+  "formal_outcomes_used": false,
+  "interpretation": "30% removes whole initial-pose proxy groups and reduces observed occupied configuration cells; this is not proof that all removed physical state regions disappear from remaining full trajectories."
+}

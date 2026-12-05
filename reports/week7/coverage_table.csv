@@ -1,0 +1,3 @@
+model,status,budget_updates,micro_batch,accumulation,effective_batch,source_episodes,train_windows,sample_presentations,equivalent_window_epochs,seed,elapsed_seconds,peak_allocated_GiB,protocol
+cov30,complete,10000,8,4,32,4040,403899,320000,0.7922772772401021,0,7615.200789266964,3.9809184074401855,/autodl-fs/data/data/IN-WM/runs/week7/coverage_v1/cov30/training_protocol.json
+cov100,complete,10000,8,4,32,13635,1446320,320000,0.2212511753968693,0,8103.050832673092,3.9809184074401855,/autodl-fs/data/data/IN-WM/runs/week7/coverage_v1/cov100/training_protocol.json
